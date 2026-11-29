@@ -1,78 +1,139 @@
 # Statistik-Projekt-Nicole
- individuelle Projektarbeit Statistik 2
-# Vorhersage der Einzeleintritte bei der Bergbahn Sattel Hochstuckli
+
+Individuelle Projektarbeit Statistik 2 (Hochschule Luzern)
+
+# Vorhersage der Ersteintritte bei der Bergbahn Sattel Hochstuckli
 
 ## Kurzbeschreibung
 
-Dieses Projekt untersucht, wie zuverlässig ein Prognoseprogramm die Anzahl der Einzeleintritte bei der Bergbahn Sattel Hochstuckli vorhersagt. Dazu werden die prognostizierten Werte mit den tatsächlich gezählten Einzeleintritten verglichen.
+Dieses Projekt untersucht, wie zuverlässig ein Prognoseprogramm die Anzahl der Ersteintritte bei der Bergbahn Sattel Hochstuckli vorhersagt. Dazu werden die prognostizierten Werte mit den tatsächlich gezählten Ersteintritten verglichen.
 
-Im Zentrum steht die Frage, ob die Vorhersage systematisch von der Realität abweicht. Die Analyse kombiniert einen Hypothesentest mit Regressionsmodellen (OLS und GLM) und ordnet das Projekt damit thematisch in die Vorlesung ein.
+Im Zentrum steht die Frage, ob die Vorhersage systematisch von der Realität abweicht. Die Analyse kombiniert einen Hypothesentest mit Regressionsmodellen (OLS und GLM).
 
 ## Fragestellung
 
-Die Arbeit geht von folgenden Fragen aus:
-
-1. Unterscheidet sich die vorhergesagte Anzahl Einzeleintritte systematisch von der tatsächlich beobachteten Anzahl?
+1. Unterscheidet sich die vorhergesagte Anzahl Ersteintritte systematisch von der tatsächlich beobachteten Anzahl?
 2. Wie gross sind die Abweichungen im Durchschnitt, und streuen sie stark?
-3. Welche Faktoren erklären die Abweichungen, zum Beispiel Wochentag, Ferien, Feiertage, Wetter oder Saison?
+3. Welche Faktoren erklären die Abweichungen, zum Beispiel Wochentag, Temperatur, Wetter oder Reservationen?
 4. Eignet sich ein GLM für Zähldaten besser als ein klassisches OLS-Modell?
 
 ## Hypothesen
 
-Für den Hypothesentest wird die Differenz zwischen Vorhersage und tatsächlichem Wert betrachtet:
+- **Nullhypothese \(H_0\):** Der mittlere Unterschied zwischen Prognose und tatsächlichem Wert ist null (Vorhersage im Mittel unverzerrt).
+- **Alternativhypothese \(H_1\):** Der mittlere Unterschied ist ungleich null (systematische Abweichung).
 
-- **Nullhypothese \(H_0\):** Der mittlere Unterschied zwischen Prognose und tatsächlichem Wert ist null. Die Vorhersage ist also im Mittel unverzerrt.
-- **Alternativhypothese \(H_1\):** Der mittlere Unterschied ist ungleich null. Die Vorhersage weicht systematisch vom tatsächlichen Wert ab.
+Je nach Verteilung der Differenzen wird ein gepaarter t-Test oder ein Wilcoxon-Vorzeichen-Rang-Test verwendet. Zusätzlich werden Bias, MAE und RMSE berechnet.
 
-Je nach Verteilung der Differenzen wird ein gepaarter t-Test oder ein Wilcoxon-Vorzeichen-Rang-Test verwendet. Zusätzlich werden Bias, MAE und RMSE berechnet, um die Prognosegüte zu beschreiben.
+## Daten und Datenaufbereitung
 
-## Daten
+### Rohdaten (lokal gespeichert)
 
-Der Datensatz enthält pro Tag mindestens folgende Variablen:
+Die Rohdaten bestehen aus **106 JSON-Dateien** (`Untitled-1` bis `Untitled-106`). Jede Datei enthält eine Prognose-Abfrage mit Wetterprognose, Standort (Mostelberg) und Tagesprognosen.
+
+**Die Untitled-Dateien sind nicht im Repository enthalten.** Sie liegen nur lokal bei mir im Ordner `Projekt Dateien`. Grund: Es sind viele Einzeldateien, und der bereinigte Datensatz enthält bereits alle relevanten Informationen. Der Ordner steht in der `.gitignore`.
+
+### Verarbeitung mit `Daten.py`
+
+Das Skript `Daten.py` erledigt folgende Schritte:
+
+1. Alle `Untitled-*`-Dateien aus `Projekt Dateien` einlesen
+2. Die verschachtelten Tagesprognosen in eine flache Tabelle umwandeln
+3. Nur die benötigten Spalten behalten
+4. Tage mit `keinBetrieb = true` entfernen, da die Bahn an diesen Tagen nicht gefahren ist
+5. Prognose und tatsächlichen Wert gegenüberstellen und die Abweichungen berechnen
+6. Das Ergebnis als `prognose_vs_tatsaechlich.csv` speichern
+
+### Kennzahlen zur Datenaufbereitung
+
+| Schritt | Wert |
+|---|---|
+| Eingelesene Dateien | 106 |
+| Entfernte Zeilen mit `keinBetrieb = true` | 77 |
+| Gespeicherte Betriebstage | 665 |
+| Tage mit tatsächlichem Wert | 665 |
+
+### Variablen im Datensatz
 
 | Variable | Beschreibung |
 |---|---|
 | `datum` | Tag der Beobachtung |
-| `prognose` | Vom Programm vorhergesagte Anzahl Einzeleintritte |
-| `ist` | Tatsächlich gezählte Anzahl Einzeleintritte |
-| `differenz` | Differenz zwischen Prognose und IST |
-| `wochentag` | Wochentag |
-| `ferien` | Ferienzeit ja/nein |
-| `feiertag` | Feiertag ja/nein |
-| `wetter` | Wetterkategorie oder Wetterindikator |
-| `saison` | Saison oder Monat |
+| `bezeichnung` | Bezeichnung der Kennzahl (hier: Ersteintritte) |
+| `ort` | Wetterort der Prognose (Mostelberg) |
+| `prognose` | Vom Programm vorhergesagte Anzahl Ersteintritte |
+| `tatsaechlicherWert` | Tatsächlich gezählte Anzahl Ersteintritte |
+| `prognoseZeit` | Zeitpunkt, zu dem die Prognose erstellt wurde |
+| `temperaturMax` | Maximale Tagestemperatur |
+| `temperaturMin` | Minimale Tagestemperatur |
+| `wetter` | Wetterkategorie |
+| `anzahlReservationen` | Anzahl Reservationen |
+| `anzahlReservationPersonen` | Anzahl reservierter Personen |
+| `fehler` | Prognose minus tatsächlicher Wert (positiv = Prognose zu hoch) |
+| `abweichung_abs` | Absoluter Prognosefehler |
+| `abweichung_prozent` | Absoluter Fehler in Prozent des tatsächlichen Werts |
 
-Die Daten stammen aus dem Prognoseprogramm der Bergbahn sowie aus den tatsächlichen Zählungen.
+Der Wochentag wird bei Bedarf aus `datum` abgeleitet.
 
 ## Methoden
 
-Die Analyse erfolgt in drei Schritten:
-
-1. **Deskriptive Auswertung:** Vergleich von Prognose und IST, Berechnung von Bias, MAE und RMSE sowie grafische Darstellung der Zeitreihen und Differenzen.
-2. **Hypothesentest:** Prüfung, ob die mittlere Differenz signifikant von null abweicht. Vor dem Test wird geprüft, ob die Differenzen normalverteilt sind.
+1. **Deskriptive Auswertung:** Vergleich von Prognose und tatsächlichem Wert, Bias, MAE, RMSE, grafische Darstellung.
+2. **Hypothesentest:** Prüfung, ob die mittlere Differenz von null abweicht. Vorher wird die Normalverteilung geprüft.
 3. **Regressionsmodelle:**
-   - **OLS:** Die Differenz oder der tatsächliche Wert wird durch Wochentag, Ferien, Feiertage, Wetter und Saison erklärt.
-   - **GLM:** Da es sich bei den Einzeleintritten um Zähldaten handelt, wird ein Poisson- oder Negativ-Binomial-Modell geschätzt. Eine Überdispersion wird geprüft und bei Bedarf durch ein Negativ-Binomial-Modell berücksichtigt.
+   - **OLS:** Der Fehler oder der tatsächliche Wert wird durch Wochentag, Temperatur, Wetter und Anzahl Reservationen erklärt.
+   - **GLM:** Poisson- oder Negativ-Binomial-Modell für Zähldaten, mit Prüfung auf Überdispersion.
 
 Die Modelle werden anhand von Residualdiagnostik, Signifikanz der Koeffizienten und Modellgüte verglichen.
 
-## Ergebnisse
+## Zwischenergebnisse (Stand Woche 1)
 
-Die zentralen Ergebnisse werden hier nach Abschluss der Analyse ergänzt:
+| Kennzahl | Wert |
+|---|---|
+| Bias (mittlerer Fehler) | -15.4 |
+| MAE | 232.2 |
+| Median der absoluten Abweichung | 147.0 |
+| RMSE | 337.7 |
+| MAPE | 96.6 % |
+| Korrelation Prognose / Ist | 0.721 |
 
-- Mittlere Differenz zwischen Prognose und IST
+**Interpretation:** Der Bias von -15.4 heisst, dass die Prognose im Mittel leicht unter dem tatsächlichen Wert liegt. Die Prognose ist also kaum verzerrt, weicht aber an einzelnen Tagen deutlich ab (MAE 232.2). Die Korrelation zeigt einen klaren, aber nicht engen Zusammenhang.
+
+Noch offen:
+
 - p-Wert des Hypothesentests und Interpretation
-- MAE und RMSE der Prognose
 - Signifikante Einflussfaktoren im OLS-Modell
 - Vergleich zwischen Poisson-, Negativ-Binomial- und OLS-Modell
+- Untersuchung, ob die Prognose näher am Tag genauer wird (`prognoseZeit`)
+
+## Projektstruktur
+
+```text
+Statistik-Projekt-Nicole/
+├── Daten.py                        # Datenaufbereitung und Kennzahlen
+├── prognose_vs_tatsaechlich.csv    # bereinigter Datensatz (665 Tage)
+├── README.md
+└── .gitignore                      # schliesst die lokalen Rohdaten aus
+```
+
+## Reproduzierbarkeit
+
+Um `Daten.py` selbst auszuführen, braucht man die lokalen Rohdaten. Sie liegen nicht im Repository.
+
+1. Die 106 Dateien in einen Ordner `Projekt Dateien` neben `Daten.py` legen
+2. `pip install pandas`
+3. `python Daten.py`
+
+Ohne Rohdaten kann die Analyse direkt mit `prognose_vs_tatsaechlich.csv` nachvollzogen werden. Die CSV verwendet Kommas als Trennzeichen. In Excel daher über `Daten` → `Aus Text/CSV` importieren.
+
+## Arbeitsweise
+
+Ab dem Zusammenfügen der Daten arbeite ich mit Git. Jede Woche hat einen eigenen Branch (aktuell `woche-1`). Die Commits dokumentieren die einzelnen Arbeitsschritte. Die Schritte davor, das Einlesen und Zusammenfügen der Rohdaten, geschahen lokal und sind in `Daten.py` festgehalten.
 
 ## Limitationen
 
-Die Analyse ist beobachtend. Wetter, kurzfristige Events, Ausfälle von Anlagen oder Änderungen am Prognoseprogramm können die tatsächlichen Einzeleintritte beeinflussen und die Ergebnisse verzerren. Zudem hängt die Aussagekraft davon ab, wie vollständig und konsistent die Prognose- und Zähldaten vorliegen.
+Die Analyse ist beobachtend. Wetter, kurzfristige Events, Ausfälle von Anlagen oder Änderungen am Prognoseprogramm können die Ersteintritte beeinflussen. Die Aussagekraft hängt zudem von der Vollständigkeit und Konsistenz der Prognose- und Zähldaten ab.
 
 ## Kontext
 
-Das Projekt entsteht im Rahmen des Moduls Statistik 2 an der Hochschule Luzern. Es ist thematisch in den Bereichen Hypothesentest, OLS und GLM verankert.
+Das Projekt entsteht im Rahmen des Moduls Statistik 2 an der Hochschule Luzern (Hypothesentest, OLS, GLM).
 
 ## Autorinnen und Autoren
 
