@@ -40,8 +40,11 @@ Das Skript `Daten.py` erledigt folgende Schritte:
 2. Die verschachtelten Tagesprognosen in eine flache Tabelle umwandeln
 3. Nur die benötigten Spalten behalten
 4. Tage mit `keinBetrieb = true` entfernen, da die Bahn an diesen Tagen nicht gefahren ist
-5. Prognose und tatsächlichen Wert gegenüberstellen und die Abweichungen berechnen
-6. Das Ergebnis als `prognose_vs_tatsaechlich.csv` speichern
+5. Pro Tag und Ort nur die neueste Prognose behalten
+6. Prognose und tatsächlichen Wert gegenüberstellen und die Abweichungen berechnen
+7. Zeitmerkmale (Wochentag, Wochenende, Monat) und Wettermerkmale ableiten
+8. Externe Daten (Feiertage und Schulferien der Kantone SZ, ZH, ZG, LU) per Datum dazufügen
+9. Das Ergebnis als `prognose_vs_tatsaechlich.csv` speichern
 
 ### Kennzahlen zur Datenaufbereitung
 
@@ -61,10 +64,9 @@ Das Skript `Daten.py` erledigt folgende Schritte:
 | `ort` | Wetterort der Prognose (Mostelberg) |
 | `prognose` | Vom Programm vorhergesagte Anzahl Ersteintritte |
 | `tatsaechlicherWert` | Tatsächlich gezählte Anzahl Ersteintritte |
-| `prognoseZeit` | Zeitpunkt, zu dem die Prognose erstellt wurde |
 | `temperaturMax` | Maximale Tagestemperatur |
 | `temperaturMin` | Minimale Tagestemperatur |
-| `wetter` | Wetterkategorie |
+| `wetter` | Wettertext aus der Prognose |
 | `anzahlReservationen` | Anzahl Reservationen |
 | `anzahlReservationPersonen` | Anzahl reservierter Personen |
 | `fehler` | Prognose minus tatsächlicher Wert (positiv = Prognose zu hoch) |
@@ -73,8 +75,20 @@ Das Skript `Daten.py` erledigt folgende Schritte:
 | `wochentag` | Wochentag aus `datum` abgeleitet (Montag bis Sonntag) |
 | `wochenende` | `True` für Samstag und Sonntag, sonst `False` |
 | `monat` | Monat aus `datum` abgeleitet (1 bis 12) |
+| `wetter_kategorie` | Wetter in fünf Gruppen: Klar, Wolkig, Bedeckt/Nebel, Wechselhaft, Niederschlag |
+| `wetter_gewitter_moeglich` | 1, wenn der Wettertext ein Gewitter nennt, sonst 0 |
+| `temperatur_mittel` | Mittel aus `temperaturMax` und `temperaturMin` |
+| `temperatur_spanne` | Differenz zwischen `temperaturMax` und `temperaturMin` |
+| `feiertag_sz` | 1, wenn der Tag ein Feiertag im Kanton Schwyz ist, sonst 0 |
+| `feiertag_zh` | 1, wenn der Tag ein Feiertag im Kanton Zürich ist, sonst 0 |
+| `feiertag_zg` | 1, wenn der Tag ein Feiertag im Kanton Zug ist, sonst 0 |
+| `feiertag_lu` | 1, wenn der Tag ein Feiertag im Kanton Luzern ist, sonst 0 |
+| `schulferien_sz` | 1, wenn der Tag in den Schulferien des Kantons Schwyz liegt, sonst 0 |
+| `schulferien_zh` | 1, wenn der Tag in den Schulferien des Kantons Zürich liegt, sonst 0 |
+| `schulferien_zg` | 1, wenn der Tag in den Schulferien des Kantons Zug liegt, sonst 0 |
+| `schulferien_lu` | 1, wenn der Tag in den Schulferien des Kantons Luzern liegt, sonst 0 |
 
-Wochentag, Wochenende und Monat werden im Skript direkt aus `datum` abgeleitet.
+Wochentag, Wochenende und Monat werden im Skript direkt aus `datum` abgeleitet. Die Wetterkategorie wird aus dem Wettertext zugeordnet. Die Feiertage und Schulferien stammen aus externen Tabellen, die über das Datum dazugefügt werden.
 
 ## Methoden
 
@@ -99,21 +113,27 @@ Die Modelle werden anhand von Residualdiagnostik, Signifikanz der Koeffizienten 
 
 **Interpretation:** Der Bias von -15.4 heisst, dass die Prognose im Mittel leicht unter dem tatsächlichen Wert liegt. Die Prognose ist also kaum verzerrt, weicht aber an einzelnen Tagen deutlich ab (MAE 232.2). Die Korrelation zeigt einen klaren, aber nicht engen Zusammenhang.
 
+Zusätzlich gibt das Skript den Bias und den MAE pro Wetterkategorie aus. So zeigt sich, ob die Prognose bei bestimmten Wetterlagen systematisch schlechter abschneidet.
+
 Noch offen:
 
 - p-Wert des Hypothesentests und Interpretation
 - Signifikante Einflussfaktoren im OLS-Modell
 - Vergleich zwischen Poisson-, Negativ-Binomial- und OLS-Modell
-- Untersuchung, ob die Prognose näher am Tag genauer wird (`prognoseZeit`)
+- Untersuchung, ob die Prognose näher am Tag genauer wird
 
 ## Projektstruktur
 
 ```text
 Statistik-Projekt-Nicole/
 ├── Daten/
-│   └── prognose_vs_tatsaechlich.csv
+│   ├── prognose_vs_tatsaechlich.csv
+│   ├── feiertage_kantone.csv
+│   ├── schulferien_kantone.csv
+│   └── externe_daten.csv
 ├── Skripte/
-│   └── Daten.py
+│   ├── Daten.py
+│   └── externe_daten.py
 ├── Projekt Dateien/        (lokal, nicht im Repository)
 ├── .gitignore
 └── README.md
@@ -121,13 +141,16 @@ Statistik-Projekt-Nicole/
 
 `Projekt Dateien/` enthält die Rohdaten und wird über die `.gitignore` vom Repository ausgeschlossen.
 
+Die Dateien `feiertage_kantone.csv` und `schulferien_kantone.csv` enthalten die Feiertage und Schulferien der Kantone Schwyz, Zürich, Zug und Luzern. Die Schulferien wurden aus den offiziellen Ferienplänen (PDF) zusammengestellt. `externe_daten.py` führt beide Tabellen zu `externe_daten.csv` zusammen, die `Daten.py` einliest.
+
 ## Reproduzierbarkeit
 
-Um `Skripte/Daten.py` selbst auszuführen, braucht man die lokalen Rohdaten. Sie liegen nicht im Repository.
+Um die Skripte selbst auszuführen, braucht man die lokalen Rohdaten. Sie liegen nicht im Repository.
 
 1. Die 106 Dateien in einen Ordner `Projekt Dateien` im Hauptordner des Projekts legen (neben `Skripte/`)
-2. `pip install pandas`
-3. `python Skripte/Daten.py`
+2. `pip install pandas numpy`
+3. `python Skripte/externe_daten.py` ausführen (erzeugt `Daten/externe_daten.csv`)
+4. `python Skripte/Daten.py` ausführen
 
 Ohne Rohdaten kann die Analyse direkt mit `prognose_vs_tatsaechlich.csv` nachvollzogen werden. Die CSV verwendet Kommas als Trennzeichen. In Excel daher über `Daten` → `Aus Text/CSV` importieren.
 
