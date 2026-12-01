@@ -2,7 +2,9 @@ from pathlib import Path
 import json
 import pandas as pd
 
-basis_ordner = Path(__file__).parent
+basis_ordner = Path(__file__).parent.parent
+ausgabe_ordner = basis_ordner / "Daten"
+ausgabe_ordner.mkdir(exist_ok=True)
 ordner = basis_ordner / "Projekt Dateien"
 
 dateien = sorted(
@@ -60,7 +62,7 @@ df = (
       .sort_values("datum")
 )
 
-ausgabe = basis_ordner / "prognose_vs_tatsaechlich.csv"
+ausgabe = ausgabe_ordner / "prognose_vs_tatsaechlich.csv"
 df.to_csv(ausgabe, index=False, encoding="utf-8-sig")
 
 print(f"{len(dateien)} Dateien gelesen")

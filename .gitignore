@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Lokale Rohdaten (106 Untitled-Dateien), nicht im Repository
+Projekt Dateien/
