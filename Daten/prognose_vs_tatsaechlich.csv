@@ -1,666 +1,666 @@
-﻿datum,bezeichnung,ort,prognose,tatsaechlicherWert,prognoseZeit,temperaturMax,temperaturMin,wetter,anzahlReservationen,anzahlReservationPersonen,fehler,abweichung_abs,abweichung_prozent
-2024-09-02,Ersteintritte,Mostelberg,387,272.0,2026-11-29 10:15:23.926666700+00:00,20,15,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",3,75,115.0,115.0,42.3
-2024-09-03,Ersteintritte,Mostelberg,535,534.0,2026-11-29 10:15:23.926666700+00:00,21,13,Klar mit einigen niederen Wolken,12,318,1.0,1.0,0.2
-2024-09-04,Ersteintritte,Mostelberg,253,153.0,2026-11-29 10:15:23.926666700+00:00,18,13,"Leichter Regen, Gewitter möglich",1,15,100.0,100.0,65.4
-2024-09-05,Ersteintritte,Mostelberg,211,473.0,2026-11-29 10:15:23.926666700+00:00,19,14,Bedeckt,7,276,-262.0,262.0,-55.4
-2024-09-06,Ersteintritte,Mostelberg,594,375.0,2026-11-29 10:15:23.926666700+00:00,18,11,Wechselnd bewölkt,5,116,219.0,219.0,58.4
-2024-09-07,Ersteintritte,Mostelberg,1609,1334.0,2026-11-29 10:15:23.926666700+00:00,21,11,"Klar, wolkenlos",9,120,275.0,275.0,20.6
-2024-09-08,Ersteintritte,Mostelberg,327,616.0,2026-11-29 10:15:23.926666700+00:00,17,13,Teilweise bewölkt mit Cirrus-Wolken,6,119,-289.0,289.0,-46.9
-2024-09-09,Ersteintritte,Mostelberg,93,124.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt mit leichtem Regen,2,60,-31.0,31.0,-25.0
-2024-09-10,Ersteintritte,Mostelberg,200,166.0,2026-11-29 10:15:23.926666700+00:00,12,10,Überwiegend bewölkt,4,109,34.0,34.0,20.5
-2024-09-11,Ersteintritte,Mostelberg,122,127.0,2026-11-29 10:15:23.926666700+00:00,12,8,Bedeckt mit leichtem Regen,2,65,-5.0,5.0,-3.9
-2024-09-12,Ersteintritte,Mostelberg,116,137.0,2026-11-29 10:15:23.926666700+00:00,6,4,Bedeckt mit leichtem Regen,4,101,-21.0,21.0,-15.3
-2024-09-13,Ersteintritte,Mostelberg,86,113.0,2026-11-29 10:15:23.926666700+00:00,5,3,Bedeckt mit leichtem Regen,4,47,-27.0,27.0,-23.9
-2024-09-14,Ersteintritte,Mostelberg,548,275.0,2026-11-29 10:15:23.926666700+00:00,6,4,Bedeckt,4,140,273.0,273.0,99.3
-2024-09-15,Ersteintritte,Mostelberg,1333,1164.0,2026-11-29 10:15:23.926666700+00:00,8,3,Wechselnd bewölkt,4,118,169.0,169.0,14.5
-2024-09-16,Ersteintritte,Mostelberg,155,77.0,2026-11-29 10:15:23.926666700+00:00,8,2,Bedeckt mit leichtem Regen,2,50,78.0,78.0,101.3
-2024-09-17,Ersteintritte,Mostelberg,131,75.0,2026-11-29 10:15:23.926666700+00:00,11,6,Wechselnd bewölkt,0,0,56.0,56.0,74.7
-2024-09-18,Ersteintritte,Mostelberg,467,241.0,2026-11-29 10:15:23.926666700+00:00,13,5,Klar mit einigen niederen Wolken,2,53,226.0,226.0,93.8
-2024-09-19,Ersteintritte,Mostelberg,398,353.0,2026-11-29 10:15:23.926666700+00:00,14,6,Wechselnd bewölkt,6,166,45.0,45.0,12.7
-2024-09-20,Ersteintritte,Mostelberg,856,401.0,2026-11-29 10:15:23.926666700+00:00,16,7,Klar mit einigen niederen Wolken,2,46,455.0,455.0,113.5
-2024-09-21,Ersteintritte,Mostelberg,1575,1231.0,2026-11-29 10:15:23.926666700+00:00,16,8,Klar mit Cirrus-Wolken,9,123,344.0,344.0,27.9
-2024-09-22,Ersteintritte,Mostelberg,1480,1433.0,2026-11-29 10:15:23.926666700+00:00,16,9,Bedeckt,7,155,47.0,47.0,3.3
-2024-09-23,Ersteintritte,Mostelberg,125,84.0,2026-11-29 10:15:23.926666700+00:00,13,9,Bedeckt mit leichtem Regen,3,59,41.0,41.0,48.8
-2024-09-24,Ersteintritte,Mostelberg,149,154.0,2026-11-29 10:15:23.926666700+00:00,12,8,"Wechselhaft, Schauer möglich",4,92,-5.0,5.0,-3.2
-2024-09-25,Ersteintritte,Mostelberg,387,498.0,2026-11-29 10:15:23.926666700+00:00,14,5,Teilweise bewölkt mit Cirrus-Wolken,6,130,-111.0,111.0,-22.3
-2024-09-26,Ersteintritte,Mostelberg,179,58.0,2026-11-29 10:15:23.926666700+00:00,13,11,Bedeckt mit leichtem Regen,1,23,121.0,121.0,208.6
-2024-09-27,Ersteintritte,Mostelberg,201,204.0,2026-11-29 10:15:23.926666700+00:00,12,7,Bedeckt mit leichtem Regen,5,98,-3.0,3.0,-1.5
-2024-09-28,Ersteintritte,Mostelberg,470,99.0,2026-11-29 10:15:23.926666700+00:00,6,4,Bedeckt mit leichtem Regen,1,20,371.0,371.0,374.7
-2024-09-29,Ersteintritte,Mostelberg,1708,1226.0,2026-11-29 10:15:23.926666700+00:00,9,1,Teilweise bewölkt mit Cirrus-Wolken,6,42,482.0,482.0,39.3
-2024-09-30,Ersteintritte,Mostelberg,171,391.0,2026-11-29 10:15:23.926666700+00:00,12,6,Wechselnd bewölkt,0,0,-220.0,220.0,-56.3
-2024-10-01,Ersteintritte,Mostelberg,105,115.0,2026-11-29 10:15:23.926666700+00:00,9,7,Bedeckt mit leichtem Regen,3,103,-10.0,10.0,-8.7
-2024-10-02,Ersteintritte,Mostelberg,206,83.0,2026-11-29 10:15:23.926666700+00:00,9,6,Überwiegend bewölkt,1,15,123.0,123.0,148.2
-2024-10-03,Ersteintritte,Mostelberg,155,104.0,2026-11-29 10:15:23.926666700+00:00,7,3,Bedeckt,2,30,51.0,51.0,49.0
-2024-10-04,Ersteintritte,Mostelberg,85,24.0,2026-11-29 10:15:23.926666700+00:00,4,3,Bedeckt mit leichtem Regen,1,2,61.0,61.0,254.2
-2024-10-05,Ersteintritte,Mostelberg,373,475.0,2026-11-29 10:15:23.926666700+00:00,7,3,Überwiegend bewölkt,2,10,-102.0,102.0,-21.5
-2024-10-06,Ersteintritte,Mostelberg,725,832.0,2026-11-29 10:15:23.926666700+00:00,11,1,Bedeckt,1,11,-107.0,107.0,-12.9
-2024-10-07,Ersteintritte,Mostelberg,416,690.0,2026-11-29 10:15:23.926666700+00:00,16,8,Teilweise bewölkt mit Cirrus-Wolken,0,0,-274.0,274.0,-39.7
-2024-10-08,Ersteintritte,Mostelberg,238,14.0,2026-11-29 10:15:23.926666700+00:00,11,8,Bedeckt mit leichtem Regen,0,0,224.0,224.0,1600.0
-2024-10-09,Ersteintritte,Mostelberg,533,782.0,2026-11-29 10:15:23.926666700+00:00,15,5,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,1,5,-249.0,249.0,-31.8
-2024-10-10,Ersteintritte,Mostelberg,309,60.0,2026-11-29 10:15:23.926666700+00:00,14,9,Bedeckt mit leichtem Regen,0,0,249.0,249.0,415.0
-2024-10-11,Ersteintritte,Mostelberg,803,210.0,2026-11-29 10:15:23.926666700+00:00,8,5,Wechselnd bewölkt,1,20,593.0,593.0,282.4
-2024-10-12,Ersteintritte,Mostelberg,454,452.0,2026-11-29 10:15:23.926666700+00:00,12,2,Teilweise bewölkt mit Cirrus-Wolken,1,18,2.0,2.0,0.4
-2024-10-13,Ersteintritte,Mostelberg,419,244.0,2026-11-29 10:15:23.926666700+00:00,12,9,Bedeckt mit leichtem Regen,1,13,175.0,175.0,71.7
-2024-10-14,Ersteintritte,Mostelberg,247,125.0,2026-11-29 10:15:23.926666700+00:00,12,6,Bedeckt,0,0,122.0,122.0,97.6
-2024-10-15,Ersteintritte,Mostelberg,233,264.0,2026-11-29 10:15:23.926666700+00:00,14,9,"Leichter Regen, Gewitter möglich",0,0,-31.0,31.0,-11.7
-2024-10-16,Ersteintritte,Mostelberg,475,450.0,2026-11-29 10:15:23.926666700+00:00,15,10,Bedeckt,1,36,25.0,25.0,5.6
-2024-10-17,Ersteintritte,Mostelberg,385,621.0,2026-11-29 10:15:23.926666700+00:00,16,10,Teilweise bewölkt mit Cirrus-Wolken,0,0,-236.0,236.0,-38.0
-2024-10-18,Ersteintritte,Mostelberg,124,125.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt,2,36,-1.0,1.0,-0.8
-2024-10-19,Ersteintritte,Mostelberg,571,397.0,2026-11-29 10:15:23.926666700+00:00,10,5,Bedeckt,10,68,174.0,174.0,43.8
-2024-10-20,Ersteintritte,Mostelberg,1129,1118.0,2026-11-29 10:15:23.926666700+00:00,12,7,Teilweise bewölkt mit Cirrus-Wolken,4,9,11.0,11.0,1.0
-2024-10-21,Ersteintritte,Mostelberg,385,539.0,2026-11-29 10:15:23.926666700+00:00,14,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,-154.0,154.0,-28.6
-2024-10-22,Ersteintritte,Mostelberg,118,73.0,2026-11-29 10:15:23.926666700+00:00,11,9,Bedeckt mit leichtem Regen,1,10,45.0,45.0,61.6
-2024-10-23,Ersteintritte,Mostelberg,163,55.0,2026-11-29 10:15:23.926666700+00:00,9,8,Bedeckt,0,0,108.0,108.0,196.4
-2024-10-24,Ersteintritte,Mostelberg,350,226.0,2026-11-29 10:15:23.926666700+00:00,12,6,Klar mit einigen niederen Wolken,1,5,124.0,124.0,54.9
-2024-10-25,Ersteintritte,Mostelberg,851,477.0,2026-11-29 10:15:23.926666700+00:00,13,6,"Klar, aber dunstig mit Cirrus-Wolken",2,44,374.0,374.0,78.4
-2024-10-26,Ersteintritte,Mostelberg,475,817.0,2026-11-29 10:15:23.926666700+00:00,13,6,Bedeckt,2,6,-342.0,342.0,-41.9
-2024-10-27,Ersteintritte,Mostelberg,775,1410.0,2026-11-29 10:15:23.926666700+00:00,13,8,Überwiegend bewölkt mit Cirrus-Wolken,2,16,-635.0,635.0,-45.0
-2024-10-28,Ersteintritte,Mostelberg,363,430.0,2026-11-29 10:15:23.926666700+00:00,11,6,"Klar, aber dunstig",0,0,-67.0,67.0,-15.6
-2024-10-29,Ersteintritte,Mostelberg,562,554.0,2026-11-29 10:15:23.926666700+00:00,11,6,"Klar, aber dunstig",0,0,8.0,8.0,1.4
-2024-10-30,Ersteintritte,Mostelberg,491,649.0,2026-11-29 10:15:23.926666700+00:00,11,5,"Klar, aber dunstig",0,0,-158.0,158.0,-24.3
-2024-10-31,Ersteintritte,Mostelberg,372,681.0,2026-11-29 10:15:23.926666700+00:00,10,4,Klar mit einigen niederen Wolken,1,7,-309.0,309.0,-45.4
-2024-11-01,Ersteintritte,Mostelberg,623,1634.0,2026-11-29 10:15:23.926666700+00:00,11,4,"Klar, wolkenlos",1,12,-1011.0,1011.0,-61.9
-2024-11-02,Ersteintritte,Mostelberg,841,1498.0,2026-11-29 10:15:23.926666700+00:00,7,4,"Klar, aber dunstig",2,42,-657.0,657.0,-43.9
-2024-11-03,Ersteintritte,Mostelberg,1261,2486.0,2026-11-29 10:15:23.926666700+00:00,9,2,Klar mit einigen niederen Wolken,3,15,-1225.0,1225.0,-49.3
-2024-11-30,Ersteintritte,Mostelberg,854,465.0,2026-11-29 10:15:23.926666700+00:00,3,-2,"Klar, wolkenlos",3,7,389.0,389.0,83.7
-2024-12-01,Ersteintritte,Mostelberg,974,663.0,2026-11-29 10:15:23.926666700+00:00,4,-2,Wechselnd bewölkt,1,10,311.0,311.0,46.9
-2024-12-02,Ersteintritte,Mostelberg,55,43.0,2026-11-29 10:15:23.926666700+00:00,6,3,Bedeckt,0,0,12.0,12.0,27.9
-2024-12-03,Ersteintritte,Mostelberg,57,33.0,2026-11-29 10:15:23.926666700+00:00,1,-2,Bedeckt mit leichtem Schneefall,0,0,24.0,24.0,72.7
-2024-12-04,Ersteintritte,Mostelberg,154,52.0,2026-11-29 10:15:23.926666700+00:00,-2,-2,Überwiegend bewölkt,0,0,102.0,102.0,196.2
-2024-12-05,Ersteintritte,Mostelberg,179,124.0,2026-11-29 10:15:23.926666700+00:00,1,-5,"Klar, aber dunstig",0,0,55.0,55.0,44.4
-2024-12-06,Ersteintritte,Mostelberg,92,1.0,2026-11-29 10:15:23.926666700+00:00,4,0,Wechselhaft mit Schneeschauern,0,0,91.0,91.0,9100.0
-2024-12-07,Ersteintritte,Mostelberg,282,181.0,2026-11-29 10:15:23.926666700+00:00,3,0,Bedeckt mit leichtem Regen,7,29,101.0,101.0,55.8
-2024-12-08,Ersteintritte,Mostelberg,410,203.0,2026-11-29 10:15:23.926666700+00:00,0,-2,Bedeckt,1,5,207.0,207.0,102.0
-2024-12-09,Ersteintritte,Mostelberg,71,33.0,2026-11-29 10:15:23.926666700+00:00,-2,-3,Bedeckt mit leichtem Schneefall,0,0,38.0,38.0,115.2
-2024-12-10,Ersteintritte,Mostelberg,184,41.0,2026-11-29 10:15:23.926666700+00:00,-3,-4,Nebel/niedere Schichtwolken,0,0,143.0,143.0,348.8
-2024-12-11,Ersteintritte,Mostelberg,265,48.0,2026-11-29 10:15:23.926666700+00:00,-3,-6,Nebel/niedere Schichtwolken,0,0,217.0,217.0,452.1
-2024-12-12,Ersteintritte,Mostelberg,254,74.0,2026-11-29 10:15:23.926666700+00:00,-2,-5,Klar mit einigen niederen Wolken,2,16,180.0,180.0,243.2
-2024-12-13,Ersteintritte,Mostelberg,213,322.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",3,52,-109.0,109.0,-33.9
-2024-12-14,Ersteintritte,Mostelberg,287,329.0,2026-11-29 10:15:23.926666700+00:00,0,-1,Bedeckt mit leichtem Schneefall,3,6,-42.0,42.0,-12.8
-2024-12-15,Ersteintritte,Mostelberg,445,374.0,2026-11-29 10:15:23.926666700+00:00,-1,-2,Bedeckt mit leichtem Schneefall,0,0,71.0,71.0,19.0
-2024-12-16,Ersteintritte,Mostelberg,212,143.0,2026-11-29 10:15:23.926666700+00:00,2,-1,"Klar, aber dunstig",0,0,69.0,69.0,48.3
-2024-12-17,Ersteintritte,Mostelberg,178,130.0,2026-11-29 10:15:23.926666700+00:00,4,0,"Klar, wolkenlos",0,0,48.0,48.0,36.9
-2024-12-18,Ersteintritte,Mostelberg,116,130.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Überwiegend bewölkt, vereinzelt Cirrus-Wolken",0,0,-14.0,14.0,-10.8
-2024-12-19,Ersteintritte,Mostelberg,68,39.0,2026-11-29 10:15:23.926666700+00:00,4,0,Bedeckt,1,1,29.0,29.0,74.4
-2024-12-20,Ersteintritte,Mostelberg,199,92.0,2026-11-29 10:15:23.926666700+00:00,-3,-4,Bedeckt mit leichtem Schneefall,2,41,107.0,107.0,116.3
-2024-12-21,Ersteintritte,Mostelberg,483,588.0,2026-11-29 10:15:23.926666700+00:00,0,-6,Wechselnd bewölkt,6,17,-105.0,105.0,-17.9
-2024-12-22,Ersteintritte,Mostelberg,113,113.0,2026-11-29 10:15:23.926666700+00:00,2,-2,Bedeckt mit leichtem Schneefall,1,5,0.0,0.0,0.0
-2024-12-23,Ersteintritte,Mostelberg,689,212.0,2026-11-29 10:15:23.926666700+00:00,-3,-4,Bedeckt mit leichtem Schneefall,0,0,477.0,477.0,225.0
-2024-12-24,Ersteintritte,Mostelberg,746,281.0,2026-11-29 10:15:23.926666700+00:00,-3,-6,Bedeckt mit leichtem Schneefall,0,0,465.0,465.0,165.5
-2024-12-25,Ersteintritte,Mostelberg,1133,833.0,2026-11-29 10:15:23.926666700+00:00,-1,-6,"Klar, wolkenlos",1,4,300.0,300.0,36.0
-2024-12-26,Ersteintritte,Mostelberg,1262,1868.0,2026-11-29 10:15:23.926666700+00:00,-2,-6,"Klar, wolkenlos",2,29,-606.0,606.0,-32.4
-2024-12-27,Ersteintritte,Mostelberg,1307,1698.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",7,54,-391.0,391.0,-23.0
-2024-12-28,Ersteintritte,Mostelberg,1748,2490.0,2026-11-29 10:15:23.926666700+00:00,1,-2,"Klar, wolkenlos",17,96,-742.0,742.0,-29.8
-2024-12-29,Ersteintritte,Mostelberg,2257,2376.0,2026-11-29 10:15:23.926666700+00:00,1,-3,"Klar, wolkenlos",3,30,-119.0,119.0,-5.0
-2024-12-30,Ersteintritte,Mostelberg,1488,1683.0,2026-11-29 10:15:23.926666700+00:00,-1,-4,"Klar, wolkenlos",2,4,-195.0,195.0,-11.6
-2024-12-31,Ersteintritte,Mostelberg,2000,1278.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",10,44,722.0,722.0,56.5
-2025-01-01,Ersteintritte,Mostelberg,2531,1795.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",4,8,736.0,736.0,41.0
-2025-01-02,Ersteintritte,Mostelberg,1134,746.0,2026-11-29 10:15:23.926666700+00:00,-1,-2,Bedeckt,0,0,388.0,388.0,52.0
-2025-01-03,Ersteintritte,Mostelberg,947,675.0,2026-11-29 10:15:23.926666700+00:00,-5,-8,Bedeckt mit leichtem Schneefall,3,9,272.0,272.0,40.3
-2025-01-04,Ersteintritte,Mostelberg,1811,1163.0,2026-11-29 10:15:23.926666700+00:00,-4,-11,Bedeckt,7,34,648.0,648.0,55.7
-2025-01-05,Ersteintritte,Mostelberg,746,514.0,2026-11-29 10:15:23.926666700+00:00,4,1,Bedeckt mit leichtem Regen,1,7,232.0,232.0,45.1
-2025-01-06,Ersteintritte,Mostelberg,551,224.0,2026-11-29 10:15:23.926666700+00:00,2,-1,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,327.0,327.0,146.0
-2025-01-07,Ersteintritte,Mostelberg,378,129.0,2026-11-29 10:15:23.926666700+00:00,-1,-3,Wechselnd bewölkt,0,0,249.0,249.0,193.0
-2025-01-08,Ersteintritte,Mostelberg,158,49.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Bedeckt mit leichtem Regen,0,0,109.0,109.0,222.4
-2025-01-09,Ersteintritte,Mostelberg,85,99.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Bedeckt mit leichtem Regen,1,20,-14.0,14.0,-14.1
-2025-01-10,Ersteintritte,Mostelberg,243,115.0,2026-11-29 10:15:23.926666700+00:00,-3,-5,Bedeckt mit leichtem Schneefall,2,8,128.0,128.0,111.3
-2025-01-11,Ersteintritte,Mostelberg,1943,1083.0,2026-11-29 10:15:23.926666700+00:00,-3,-7,Nebel/niedere Schichtwolken,13,155,860.0,860.0,79.4
-2025-01-12,Ersteintritte,Mostelberg,2328,1506.0,2026-11-29 10:15:23.926666700+00:00,-5,-9,Wechselnd bewölkt,5,65,822.0,822.0,54.6
-2025-01-13,Ersteintritte,Mostelberg,529,259.0,2026-11-29 10:15:23.926666700+00:00,-6,-10,Klar mit einigen niederen Wolken,2,70,270.0,270.0,104.2
-2025-01-14,Ersteintritte,Mostelberg,623,364.0,2026-11-29 10:15:23.926666700+00:00,-3,-8,"Klar, wolkenlos",3,81,259.0,259.0,71.2
-2025-01-15,Ersteintritte,Mostelberg,768,560.0,2026-11-29 10:15:23.926666700+00:00,-1,-4,Überwiegend bewölkt,2,234,208.0,208.0,37.1
-2025-01-16,Ersteintritte,Mostelberg,455,253.0,2026-11-29 10:15:23.926666700+00:00,-2,-6,"Klar, aber dunstig",3,79,202.0,202.0,79.8
-2025-01-17,Ersteintritte,Mostelberg,535,342.0,2026-11-29 10:15:23.926666700+00:00,-2,-5,Klar mit einigen niederen Wolken,3,37,193.0,193.0,56.4
-2025-01-18,Ersteintritte,Mostelberg,2188,1147.0,2026-11-29 10:15:23.926666700+00:00,3,-3,"Klar, wolkenlos",17,38,1041.0,1041.0,90.8
-2025-01-19,Ersteintritte,Mostelberg,2461,1496.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Wechselnd bewölkt,3,4,965.0,965.0,64.5
-2025-01-20,Ersteintritte,Mostelberg,397,198.0,2026-11-29 10:15:23.926666700+00:00,5,0,Bedeckt,1,3,199.0,199.0,100.5
-2025-01-21,Ersteintritte,Mostelberg,872,341.0,2026-11-29 10:15:23.926666700+00:00,4,-1,"Klar, wolkenlos",1,44,531.0,531.0,155.7
-2025-01-22,Ersteintritte,Mostelberg,452,521.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Bedeckt,3,143,-69.0,69.0,-13.2
-2025-01-23,Ersteintritte,Mostelberg,212,98.0,2026-11-29 10:15:23.926666700+00:00,3,1,Bedeckt mit leichtem Schneefall,3,25,114.0,114.0,116.3
-2025-01-24,Ersteintritte,Mostelberg,255,184.0,2026-11-29 10:15:23.926666700+00:00,5,-2,Bedeckt,1,3,71.0,71.0,38.6
-2025-01-25,Ersteintritte,Mostelberg,2131,1074.0,2026-11-29 10:15:23.926666700+00:00,5,2,Klar mit Cirrus-Wolken,15,155,1057.0,1057.0,98.4
-2025-01-26,Ersteintritte,Mostelberg,1527,804.0,2026-11-29 10:15:23.926666700+00:00,3,0,Klar mit einigen niederen Wolken,5,45,723.0,723.0,89.9
-2025-01-27,Ersteintritte,Mostelberg,166,133.0,2026-11-29 10:15:23.926666700+00:00,5,2,Bedeckt,1,54,33.0,33.0,24.8
-2025-01-28,Ersteintritte,Mostelberg,438,117.0,2026-11-29 10:15:23.926666700+00:00,1,0,Bedeckt,1,53,321.0,321.0,274.4
-2025-01-29,Ersteintritte,Mostelberg,591,189.0,2026-11-29 10:15:23.926666700+00:00,2,-2,Wechselnd bewölkt,0,0,402.0,402.0,212.7
-2025-01-30,Ersteintritte,Mostelberg,324,241.0,2026-11-29 10:15:23.926666700+00:00,3,-1,Bedeckt,3,23,83.0,83.0,34.4
-2025-01-31,Ersteintritte,Mostelberg,161,138.0,2026-11-29 10:15:23.926666700+00:00,0,-1,Bedeckt mit leichtem Schneefall,3,26,23.0,23.0,16.7
-2025-02-01,Ersteintritte,Mostelberg,1553,519.0,2026-11-29 10:15:23.926666700+00:00,-1,-3,Nebel/niedere Schichtwolken,18,66,1034.0,1034.0,199.2
-2025-02-02,Ersteintritte,Mostelberg,1607,1830.0,2026-11-29 10:15:23.926666700+00:00,1,-3,Klar mit einigen niederen Wolken,2,2,-223.0,223.0,-12.2
-2025-02-03,Ersteintritte,Mostelberg,939,223.0,2026-11-29 10:15:23.926666700+00:00,1,-3,Klar mit einigen niederen Wolken,1,3,716.0,716.0,321.1
-2025-02-04,Ersteintritte,Mostelberg,1335,685.0,2026-11-29 10:15:23.926666700+00:00,1,-3,"Klar, vereinzelt Cirrus-Wolken",5,199,650.0,650.0,94.9
-2025-02-05,Ersteintritte,Mostelberg,1420,549.0,2026-11-29 10:15:23.926666700+00:00,0,-3,"Klar, wolkenlos",2,26,871.0,871.0,158.7
-2025-02-06,Ersteintritte,Mostelberg,771,220.0,2026-11-29 10:15:23.926666700+00:00,-3,-6,Nebel/niedere Schichtwolken,3,57,551.0,551.0,250.5
-2025-02-07,Ersteintritte,Mostelberg,588,330.0,2026-11-29 10:15:23.926666700+00:00,0,-4,Bedeckt,2,65,258.0,258.0,78.2
-2025-02-08,Ersteintritte,Mostelberg,1235,808.0,2026-11-29 10:15:23.926666700+00:00,2,-3,Bedeckt,18,73,427.0,427.0,52.8
-2025-02-09,Ersteintritte,Mostelberg,1456,680.0,2026-11-29 10:15:23.926666700+00:00,1,-2,Bedeckt,7,14,776.0,776.0,114.1
-2025-02-10,Ersteintritte,Mostelberg,467,174.0,2026-11-29 10:15:23.926666700+00:00,2,-1,Bedeckt,0,0,293.0,293.0,168.4
-2025-02-11,Ersteintritte,Mostelberg,772,249.0,2026-11-29 10:15:23.926666700+00:00,4,0,Bedeckt,1,24,523.0,523.0,210.0
-2025-02-12,Ersteintritte,Mostelberg,783,282.0,2026-11-29 10:15:23.926666700+00:00,4,0,Bedeckt,1,1,501.0,501.0,177.7
-2025-02-13,Ersteintritte,Mostelberg,415,106.0,2026-11-29 10:15:23.926666700+00:00,1,-2,Bedeckt mit leichtem Schneefall,1,20,309.0,309.0,291.5
-2025-02-14,Ersteintritte,Mostelberg,791,190.0,2026-11-29 10:15:23.926666700+00:00,-4,-7,Bedeckt mit leichtem Schneefall,0,0,601.0,601.0,316.3
-2025-02-15,Ersteintritte,Mostelberg,1989,1179.0,2026-11-29 10:15:23.926666700+00:00,-4,-11,Klar mit einigen niederen Wolken,27,278,810.0,810.0,68.7
-2025-02-16,Ersteintritte,Mostelberg,1330,1469.0,2026-11-29 10:15:23.926666700+00:00,0,-4,Überwiegend bewölkt,5,216,-139.0,139.0,-9.5
-2025-02-17,Ersteintritte,Mostelberg,841,215.0,2026-11-29 10:15:23.926666700+00:00,-2,-6,Klar mit einigen niederen Wolken,0,0,626.0,626.0,291.2
-2025-02-18,Ersteintritte,Mostelberg,979,401.0,2026-11-29 10:15:23.926666700+00:00,-1,-6,"Klar, aber dunstig",3,27,578.0,578.0,144.1
-2025-02-19,Ersteintritte,Mostelberg,693,389.0,2026-11-29 10:15:23.926666700+00:00,2,-5,Wechselnd bewölkt,3,47,304.0,304.0,78.1
-2025-02-20,Ersteintritte,Mostelberg,557,145.0,2026-11-29 10:15:23.926666700+00:00,4,0,Wechselnd bewölkt,1,2,412.0,412.0,284.1
-2025-02-21,Ersteintritte,Mostelberg,389,393.0,2026-11-29 10:15:23.926666700+00:00,5,1,"Klar, aber dunstig mit Cirrus-Wolken",1,4,-4.0,4.0,-1.0
-2025-02-22,Ersteintritte,Mostelberg,658,667.0,2026-11-29 10:15:23.926666700+00:00,6,1,Bedeckt,12,53,-9.0,9.0,-1.3
-2025-02-23,Ersteintritte,Mostelberg,846,346.0,2026-11-29 10:15:23.926666700+00:00,4,3,Wechselnd bewölkt,3,15,500.0,500.0,144.5
-2025-02-24,Ersteintritte,Mostelberg,261,142.0,2026-11-29 10:15:23.926666700+00:00,6,0,Bedeckt,1,20,119.0,119.0,83.8
-2025-02-25,Ersteintritte,Mostelberg,152,107.0,2026-11-29 10:15:23.926666700+00:00,4,2,Bedeckt,0,0,45.0,45.0,42.1
-2025-02-26,Ersteintritte,Mostelberg,153,79.0,2026-11-29 10:15:23.926666700+00:00,0,-2,Bedeckt mit leichtem Schneefall,1,1,74.0,74.0,93.7
-2025-02-27,Ersteintritte,Mostelberg,253,84.0,2026-11-29 10:15:23.926666700+00:00,-1,-3,Bedeckt mit leichtem Schneefall,1,15,169.0,169.0,201.2
-2025-02-28,Ersteintritte,Mostelberg,435,221.0,2026-11-29 10:15:23.926666700+00:00,0,-3,Wechselnd bewölkt,1,1,214.0,214.0,96.8
-2025-03-01,Ersteintritte,Mostelberg,726,445.0,2026-11-29 10:15:23.926666700+00:00,0,-3,Wechselnd bewölkt,9,23,281.0,281.0,63.1
-2025-03-02,Ersteintritte,Mostelberg,1384,696.0,2026-11-29 10:15:23.926666700+00:00,2,-4,Wechselnd bewölkt,4,9,688.0,688.0,98.9
-2025-03-03,Ersteintritte,Mostelberg,361,210.0,2026-11-29 10:15:23.926666700+00:00,5,-2,"Klar, wolkenlos",0,0,151.0,151.0,71.9
-2025-03-04,Ersteintritte,Mostelberg,299,230.0,2026-11-29 10:15:23.926666700+00:00,6,-1,Klar mit einigen niederen Wolken,1,3,69.0,69.0,30.0
-2025-03-05,Ersteintritte,Mostelberg,345,209.0,2026-11-29 10:15:23.926666700+00:00,8,-1,"Klar, wolkenlos",0,0,136.0,136.0,65.1
-2025-03-06,Ersteintritte,Mostelberg,307,247.0,2026-11-29 10:15:23.926666700+00:00,8,0,"Klar, wolkenlos",2,16,60.0,60.0,24.3
-2025-03-07,Ersteintritte,Mostelberg,286,248.0,2026-11-29 10:15:23.926666700+00:00,8,0,"Klar, wolkenlos",0,0,38.0,38.0,15.3
-2025-03-08,Ersteintritte,Mostelberg,1172,692.0,2026-11-29 10:15:23.926666700+00:00,10,1,"Klar, wolkenlos",11,23,480.0,480.0,69.4
-2025-03-09,Ersteintritte,Mostelberg,1174,657.0,2026-11-29 10:15:23.926666700+00:00,10,2,"Klar, wolkenlos",13,67,517.0,517.0,78.7
-2025-04-18,Ersteintritte,Mostelberg,204,315.0,2026-11-29 10:15:23.926666700+00:00,10,5,Bedeckt,0,0,-111.0,111.0,-35.2
-2025-04-19,Ersteintritte,Mostelberg,468,1135.0,2026-11-29 10:15:23.926666700+00:00,14,2,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,-667.0,667.0,-58.8
-2025-04-20,Ersteintritte,Mostelberg,413,333.0,2026-11-29 10:15:23.926666700+00:00,10,7,Teilweise bewölkt mit Cirrus-Wolken,11,36,80.0,80.0,24.0
-2025-04-21,Ersteintritte,Mostelberg,442,704.0,2026-11-29 10:15:23.926666700+00:00,10,3,Wechselnd bewölkt,5,54,-262.0,262.0,-37.2
-2025-04-22,Ersteintritte,Mostelberg,167,294.0,2026-11-29 10:15:23.926666700+00:00,11,4,Wechselnd bewölkt,1,2,-127.0,127.0,-43.2
-2025-04-23,Ersteintritte,Mostelberg,255,225.0,2026-11-29 10:15:23.926666700+00:00,11,6,Wechselnd bewölkt,0,0,30.0,30.0,13.3
-2025-04-24,Ersteintritte,Mostelberg,114,56.0,2026-11-29 10:15:23.926666700+00:00,8,5,Bedeckt mit leichtem Regen,0,0,58.0,58.0,103.6
-2025-04-25,Ersteintritte,Mostelberg,150,42.0,2026-11-29 10:15:23.926666700+00:00,7,4,Bedeckt mit leichtem Regen,0,0,108.0,108.0,257.1
-2025-04-26,Ersteintritte,Mostelberg,458,384.0,2026-11-29 10:15:23.926666700+00:00,12,2,Wechselnd bewölkt,1,50,74.0,74.0,19.3
-2025-04-27,Ersteintritte,Mostelberg,280,522.0,2026-11-29 10:15:23.926666700+00:00,13,5,Bedeckt,2,12,-242.0,242.0,-46.4
-2025-04-28,Ersteintritte,Mostelberg,181,324.0,2026-11-29 10:15:23.926666700+00:00,15,6,"Leichter Regen, Gewitter möglich",1,10,-143.0,143.0,-44.1
-2025-04-29,Ersteintritte,Mostelberg,283,396.0,2026-11-29 10:15:23.926666700+00:00,16,7,"Klar, wolkenlos",0,0,-113.0,113.0,-28.5
-2025-04-30,Ersteintritte,Mostelberg,296,448.0,2026-11-29 10:15:23.926666700+00:00,18,8,"Klar, wolkenlos",1,15,-152.0,152.0,-33.9
-2025-05-01,Ersteintritte,Mostelberg,357,1376.0,2026-11-29 10:15:23.926666700+00:00,19,9,"Klar, wolkenlos",3,61,-1019.0,1019.0,-74.1
-2025-05-02,Ersteintritte,Mostelberg,311,883.0,2026-11-29 10:15:23.926666700+00:00,21,10,"Klar, wolkenlos",0,0,-572.0,572.0,-64.8
-2025-05-03,Ersteintritte,Mostelberg,541,300.0,2026-11-29 10:15:23.926666700+00:00,18,12,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",1,1,241.0,241.0,80.3
-2025-05-04,Ersteintritte,Mostelberg,212,225.0,2026-11-29 10:15:23.926666700+00:00,13,10,"Leichter Regen, Gewitter möglich",1,3,-13.0,13.0,-5.8
-2025-05-05,Ersteintritte,Mostelberg,28,33.0,2026-11-29 10:15:23.926666700+00:00,5,4,Bedeckt mit leichtem Regen,1,18,-5.0,5.0,-15.2
-2025-05-06,Ersteintritte,Mostelberg,66,44.0,2026-11-29 10:15:23.926666700+00:00,6,3,Bedeckt mit leichtem Regen,1,25,22.0,22.0,50.0
-2025-05-07,Ersteintritte,Mostelberg,61,38.0,2026-11-29 10:15:23.926666700+00:00,7,2,Bedeckt mit leichtem Regen,1,23,23.0,23.0,60.5
-2025-05-08,Ersteintritte,Mostelberg,175,78.0,2026-11-29 10:15:23.926666700+00:00,9,4,Bedeckt,1,20,97.0,97.0,124.4
-2025-05-09,Ersteintritte,Mostelberg,162,40.0,2026-11-29 10:15:23.926666700+00:00,9,3,Bedeckt mit leichtem Regen,0,0,122.0,122.0,305.0
-2025-05-10,Ersteintritte,Mostelberg,448,751.0,2026-11-29 10:15:23.926666700+00:00,13,3,Klar mit einigen niederen Wolken,0,0,-303.0,303.0,-40.3
-2025-05-11,Ersteintritte,Mostelberg,765,1276.0,2026-11-29 10:15:23.926666700+00:00,14,5,"Klar, aber dunstig",5,28,-511.0,511.0,-40.0
-2025-05-12,Ersteintritte,Mostelberg,72,133.0,2026-11-29 10:15:23.926666700+00:00,12,7,Überwiegend bewölkt,1,41,-61.0,61.0,-45.9
-2025-05-13,Ersteintritte,Mostelberg,94,79.0,2026-11-29 10:15:23.926666700+00:00,12,8,Bedeckt,1,34,15.0,15.0,19.0
-2025-05-14,Ersteintritte,Mostelberg,218,297.0,2026-11-29 10:15:23.926666700+00:00,15,6,Klar mit einigen niederen Wolken,1,24,-79.0,79.0,-26.6
-2025-05-15,Ersteintritte,Mostelberg,295,287.0,2026-11-29 10:15:23.926666700+00:00,14,7,Wechselnd bewölkt,5,120,8.0,8.0,2.8
-2025-05-16,Ersteintritte,Mostelberg,319,247.0,2026-11-29 10:15:23.926666700+00:00,11,4,"Klar, wolkenlos",6,16,72.0,72.0,29.1
-2025-05-17,Ersteintritte,Mostelberg,452,808.0,2026-11-29 10:15:23.926666700+00:00,13,6,Wechselnd bewölkt,5,107,-356.0,356.0,-44.1
-2025-05-18,Ersteintritte,Mostelberg,1392,1426.0,2026-11-29 10:15:23.926666700+00:00,13,7,Wechselnd bewölkt,7,102,-34.0,34.0,-2.4
-2025-05-19,Ersteintritte,Mostelberg,552,318.0,2026-11-29 10:15:23.926666700+00:00,17,7,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,82,234.0,234.0,73.6
-2025-05-20,Ersteintritte,Mostelberg,192,293.0,2026-11-29 10:15:23.926666700+00:00,15,9,"Leichter Regen, Gewitter möglich",6,129,-101.0,101.0,-34.5
-2025-05-21,Ersteintritte,Mostelberg,157,45.0,2026-11-29 10:15:23.926666700+00:00,12,9,Bedeckt,0,0,112.0,112.0,248.9
-2025-05-22,Ersteintritte,Mostelberg,180,55.0,2026-11-29 10:15:23.926666700+00:00,8,6,Bedeckt mit leichtem Regen,1,33,125.0,125.0,227.3
-2025-05-23,Ersteintritte,Mostelberg,198,91.0,2026-11-29 10:15:23.926666700+00:00,8,4,Überwiegend bewölkt,1,4,107.0,107.0,117.6
-2025-05-24,Ersteintritte,Mostelberg,359,582.0,2026-11-29 10:15:23.926666700+00:00,11,4,Überwiegend bewölkt,3,42,-223.0,223.0,-38.3
-2025-05-25,Ersteintritte,Mostelberg,818,447.0,2026-11-29 10:15:23.926666700+00:00,13,6,Bedeckt,6,102,371.0,371.0,83.0
-2025-05-26,Ersteintritte,Mostelberg,223,91.0,2026-11-29 10:15:23.926666700+00:00,11,9,Bedeckt,1,10,132.0,132.0,145.1
-2025-05-27,Ersteintritte,Mostelberg,184,258.0,2026-11-29 10:15:23.926666700+00:00,12,8,Bedeckt,5,133,-74.0,74.0,-28.7
-2025-05-28,Ersteintritte,Mostelberg,167,114.0,2026-11-29 10:15:23.926666700+00:00,15,10,Bedeckt mit leichtem Regen,2,68,53.0,53.0,46.5
-2025-05-29,Ersteintritte,Mostelberg,1350,864.0,2026-11-29 10:15:23.926666700+00:00,14,8,Wechselnd bewölkt,1,14,486.0,486.0,56.2
-2025-05-30,Ersteintritte,Mostelberg,883,1432.0,2026-11-29 10:15:23.926666700+00:00,20,11,"Klar, wolkenlos",8,24,-549.0,549.0,-38.3
-2025-05-31,Ersteintritte,Mostelberg,1102,1372.0,2026-11-29 10:15:23.926666700+00:00,23,18,Klar mit Cirrus-Wolken,3,13,-270.0,270.0,-19.7
-2025-06-01,Ersteintritte,Mostelberg,997,717.0,2026-11-29 10:15:23.926666700+00:00,22,15,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",9,66,280.0,280.0,39.1
-2025-06-02,Ersteintritte,Mostelberg,246,75.0,2026-11-29 10:15:23.926666700+00:00,16,13,"Leichter Regen, Gewitter möglich",2,43,171.0,171.0,228.0
-2025-06-03,Ersteintritte,Mostelberg,305,135.0,2026-11-29 10:15:23.926666700+00:00,18,12,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",4,75,170.0,170.0,125.9
-2025-06-04,Ersteintritte,Mostelberg,225,118.0,2026-11-29 10:15:23.926666700+00:00,20,13,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",1,18,107.0,107.0,90.7
-2025-06-05,Ersteintritte,Mostelberg,270,119.0,2026-11-29 10:15:23.926666700+00:00,14,11,Bedeckt,5,120,151.0,151.0,126.9
-2025-06-06,Ersteintritte,Mostelberg,588,328.0,2026-11-29 10:15:23.926666700+00:00,19,14,Wechselnd bewölkt,8,196,260.0,260.0,79.3
-2025-06-07,Ersteintritte,Mostelberg,385,118.0,2026-11-29 10:15:23.926666700+00:00,15,13,Bedeckt mit leichtem Regen,3,21,267.0,267.0,226.3
-2025-06-08,Ersteintritte,Mostelberg,704,902.0,2026-11-29 10:15:23.926666700+00:00,12,10,Überwiegend bewölkt,6,38,-198.0,198.0,-22.0
-2025-06-09,Ersteintritte,Mostelberg,1113,2038.0,2026-11-29 10:15:23.926666700+00:00,16,7,Wechselnd bewölkt,3,50,-925.0,925.0,-45.4
-2025-06-10,Ersteintritte,Mostelberg,460,567.0,2026-11-29 10:15:23.926666700+00:00,20,13,"Klar, vereinzelt Cirrus-Wolken",7,180,-107.0,107.0,-18.9
-2025-06-11,Ersteintritte,Mostelberg,443,346.0,2026-11-29 10:15:23.926666700+00:00,21,13,Klar mit einigen niederen Wolken,2,67,97.0,97.0,28.0
-2025-06-12,Ersteintritte,Mostelberg,575,774.0,2026-11-29 10:15:23.926666700+00:00,25,15,"Klar, wolkenlos",20,575,-199.0,199.0,-25.7
-2025-06-13,Ersteintritte,Mostelberg,524,420.0,2026-11-29 10:15:23.926666700+00:00,27,21,"Klar, wolkenlos",10,167,104.0,104.0,24.8
-2025-06-14,Ersteintritte,Mostelberg,620,698.0,2026-11-29 10:15:23.926666700+00:00,28,22,"Klar, wolkenlos",7,198,-78.0,78.0,-11.2
-2025-06-15,Ersteintritte,Mostelberg,516,316.0,2026-11-29 10:15:23.926666700+00:00,26,16,Bedeckt,1,6,200.0,200.0,63.3
-2025-06-16,Ersteintritte,Mostelberg,586,299.0,2026-11-29 10:15:23.926666700+00:00,16,15,Wechselnd bewölkt,5,191,287.0,287.0,96.0
-2025-06-17,Ersteintritte,Mostelberg,535,546.0,2026-11-29 10:15:23.926666700+00:00,20,11,"Klar, wolkenlos",10,212,-11.0,11.0,-2.0
-2025-06-18,Ersteintritte,Mostelberg,493,383.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,4,86,110.0,110.0,28.7
-2025-06-19,Ersteintritte,Mostelberg,1031,880.0,2026-11-29 10:15:23.926666700+00:00,23,17,Klar mit einigen niederen Wolken,11,176,151.0,151.0,17.2
-2025-06-20,Ersteintritte,Mostelberg,398,471.0,2026-11-29 10:15:23.926666700+00:00,23,16,Klar mit einigen niederen Wolken,5,93,-73.0,73.0,-15.5
-2025-06-21,Ersteintritte,Mostelberg,858,784.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, wolkenlos",5,85,74.0,74.0,9.4
-2025-06-22,Ersteintritte,Mostelberg,1583,839.0,2026-11-29 10:15:23.926666700+00:00,25,19,"Klar, wolkenlos",2,5,744.0,744.0,88.7
-2025-06-23,Ersteintritte,Mostelberg,482,299.0,2026-11-29 10:15:23.926666700+00:00,25,18,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",7,162,183.0,183.0,61.2
-2025-06-24,Ersteintritte,Mostelberg,472,740.0,2026-11-29 10:15:23.926666700+00:00,23,16,"Klar, wolkenlos",19,486,-268.0,268.0,-36.2
-2025-06-25,Ersteintritte,Mostelberg,325,430.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",6,191,-105.0,105.0,-24.4
-2025-06-26,Ersteintritte,Mostelberg,278,127.0,2026-11-29 10:15:23.926666700+00:00,24,17,Bedeckt,4,89,151.0,151.0,118.9
-2025-06-27,Ersteintritte,Mostelberg,366,288.0,2026-11-29 10:15:23.926666700+00:00,21,16,Wechselnd bewölkt,11,60,78.0,78.0,27.1
-2025-06-28,Ersteintritte,Mostelberg,929,625.0,2026-11-29 10:15:23.926666700+00:00,24,16,Klar mit einigen niederen Wolken,4,104,304.0,304.0,48.6
-2025-06-29,Ersteintritte,Mostelberg,1269,888.0,2026-11-29 10:15:23.926666700+00:00,26,19,"Klar, wolkenlos",7,167,381.0,381.0,42.9
-2025-06-30,Ersteintritte,Mostelberg,538,390.0,2026-11-29 10:15:23.926666700+00:00,25,20,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,10,182,148.0,148.0,37.9
-2025-07-01,Ersteintritte,Mostelberg,911,486.0,2026-11-29 10:15:23.926666700+00:00,25,20,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",8,234,425.0,425.0,87.4
-2025-07-02,Ersteintritte,Mostelberg,565,231.0,2026-11-29 10:15:23.926666700+00:00,26,21,Klar mit einigen niederen Wolken,3,43,334.0,334.0,144.6
-2025-07-03,Ersteintritte,Mostelberg,281,391.0,2026-11-29 10:15:23.926666700+00:00,23,20,"Leichter Regen, Gewitter möglich",24,238,-110.0,110.0,-28.1
-2025-07-04,Ersteintritte,Mostelberg,490,259.0,2026-11-29 10:15:23.926666700+00:00,21,18,"Wechselhaft, vereinzelt Gewitter möglich",11,114,231.0,231.0,89.2
-2025-07-05,Ersteintritte,Mostelberg,1055,1539.0,2026-11-29 10:15:23.926666700+00:00,22,17,Klar mit einigen niederen Wolken,4,81,-484.0,484.0,-31.4
-2025-07-06,Ersteintritte,Mostelberg,1403,889.0,2026-11-29 10:15:23.926666700+00:00,21,14,Bedeckt,4,20,514.0,514.0,57.8
-2025-07-07,Ersteintritte,Mostelberg,196,63.0,2026-11-29 10:15:23.926666700+00:00,14,11,Bedeckt mit leichtem Regen,1,35,133.0,133.0,211.1
-2025-07-08,Ersteintritte,Mostelberg,135,43.0,2026-11-29 10:15:23.926666700+00:00,11,8,Bedeckt mit leichtem Regen,1,20,92.0,92.0,214.0
-2025-07-09,Ersteintritte,Mostelberg,569,645.0,2026-11-29 10:15:23.926666700+00:00,15,8,Wechselnd bewölkt,3,88,-76.0,76.0,-11.8
-2025-07-10,Ersteintritte,Mostelberg,578,660.0,2026-11-29 10:15:23.926666700+00:00,17,9,Klar mit einigen niederen Wolken,3,49,-82.0,82.0,-12.4
-2025-07-11,Ersteintritte,Mostelberg,715,551.0,2026-11-29 10:15:23.926666700+00:00,18,11,Wechselnd bewölkt,4,65,164.0,164.0,29.8
-2025-07-12,Ersteintritte,Mostelberg,1146,888.0,2026-11-29 10:15:23.926666700+00:00,20,12,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,12,258.0,258.0,29.1
-2025-07-13,Ersteintritte,Mostelberg,1047,1126.0,2026-11-29 10:15:23.926666700+00:00,21,16,"Leichter Regen, Gewitter möglich",3,130,-79.0,79.0,-7.0
-2025-07-14,Ersteintritte,Mostelberg,570,173.0,2026-11-29 10:15:23.926666700+00:00,21,16,"Leichter Regen, Gewitter möglich",1,14,397.0,397.0,229.5
-2025-07-15,Ersteintritte,Mostelberg,534,236.0,2026-11-29 10:15:23.926666700+00:00,20,17,Überwiegend bewölkt,1,16,298.0,298.0,126.3
-2025-07-16,Ersteintritte,Mostelberg,389,519.0,2026-11-29 10:15:23.926666700+00:00,16,14,Bedeckt mit leichtem Regen,3,87,-130.0,130.0,-25.0
-2025-07-17,Ersteintritte,Mostelberg,468,591.0,2026-11-29 10:15:23.926666700+00:00,17,12,Wechselnd bewölkt,4,126,-123.0,123.0,-20.8
-2025-07-18,Ersteintritte,Mostelberg,634,800.0,2026-11-29 10:15:23.926666700+00:00,22,12,Klar mit Cirrus-Wolken,3,43,-166.0,166.0,-20.8
-2025-07-19,Ersteintritte,Mostelberg,784,591.0,2026-11-29 10:15:23.926666700+00:00,24,15,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,2,14,193.0,193.0,32.7
-2025-07-20,Ersteintritte,Mostelberg,810,1034.0,2026-11-29 10:15:23.926666700+00:00,23,15,"Leichter Regen, Gewitter möglich",5,29,-224.0,224.0,-21.7
-2025-07-21,Ersteintritte,Mostelberg,412,112.0,2026-11-29 10:15:23.926666700+00:00,16,13,Bedeckt mit leichtem Regen,0,0,300.0,300.0,267.9
-2025-07-22,Ersteintritte,Mostelberg,570,816.0,2026-11-29 10:15:23.926666700+00:00,16,14,Wechselnd bewölkt,2,28,-246.0,246.0,-30.1
-2025-07-23,Ersteintritte,Mostelberg,520,776.0,2026-11-29 10:15:23.926666700+00:00,19,12,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",2,6,-256.0,256.0,-33.0
-2025-07-24,Ersteintritte,Mostelberg,349,47.0,2026-11-29 10:15:23.926666700+00:00,14,12,"Leichter Regen, Gewitter möglich",0,0,302.0,302.0,642.6
-2025-07-25,Ersteintritte,Mostelberg,446,153.0,2026-11-29 10:15:23.926666700+00:00,15,12,"Leichter Regen, Gewitter möglich",0,0,293.0,293.0,191.5
-2025-07-26,Ersteintritte,Mostelberg,348,92.0,2026-11-29 10:15:23.926666700+00:00,13,11,"Leichter Regen, Gewitter möglich",1,2,256.0,256.0,278.3
-2025-07-27,Ersteintritte,Mostelberg,398,218.0,2026-11-29 10:15:23.926666700+00:00,15,12,"Leichter Regen, Gewitter möglich",7,29,180.0,180.0,82.6
-2025-07-28,Ersteintritte,Mostelberg,256,7.0,2026-11-29 10:15:23.926666700+00:00,11,9,Bedeckt mit leichtem Regen,0,0,249.0,249.0,3557.1
-2025-07-29,Ersteintritte,Mostelberg,505,329.0,2026-11-29 10:15:23.926666700+00:00,14,9,"Wechselhaft, Schauer möglich",1,16,176.0,176.0,53.5
-2025-07-30,Ersteintritte,Mostelberg,446,591.0,2026-11-29 10:15:23.926666700+00:00,15,8,Bedeckt mit leichtem Regen,1,3,-145.0,145.0,-24.5
-2025-07-31,Ersteintritte,Mostelberg,708,415.0,2026-11-29 10:15:23.926666700+00:00,17,11,"Überwiegend bewölkt, vereinzelt Cirrus-Wolken",0,0,293.0,293.0,70.6
-2025-08-01,Ersteintritte,Mostelberg,865,577.0,2026-11-29 10:15:23.926666700+00:00,16,13,"Leichter Regen, Gewitter möglich",16,90,288.0,288.0,49.9
-2025-08-02,Ersteintritte,Mostelberg,265,59.0,2026-11-29 10:15:23.926666700+00:00,12,10,"Leichter Regen, Gewitter möglich",2,15,206.0,206.0,349.2
-2025-08-03,Ersteintritte,Mostelberg,378,653.0,2026-11-29 10:15:23.926666700+00:00,14,9,Bedeckt mit leichtem Regen,3,28,-275.0,275.0,-42.1
-2025-08-04,Ersteintritte,Mostelberg,678,433.0,2026-11-29 10:15:23.926666700+00:00,18,9,Bedeckt,1,2,245.0,245.0,56.6
-2025-08-05,Ersteintritte,Mostelberg,636,707.0,2026-11-29 10:15:23.926666700+00:00,23,15,Wechselnd bewölkt,1,14,-71.0,71.0,-10.0
-2025-08-06,Ersteintritte,Mostelberg,709,810.0,2026-11-29 10:15:23.926666700+00:00,18,12,Teilweise bewölkt mit Cirrus-Wolken,1,1,-101.0,101.0,-12.5
-2025-08-07,Ersteintritte,Mostelberg,824,1034.0,2026-11-29 10:15:23.926666700+00:00,22,14,Wechselnd bewölkt,2,54,-210.0,210.0,-20.3
-2025-08-08,Ersteintritte,Mostelberg,1198,756.0,2026-11-29 10:15:23.926666700+00:00,25,17,"Klar, wolkenlos",3,48,442.0,442.0,58.5
-2025-08-09,Ersteintritte,Mostelberg,1247,875.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",1,2,372.0,372.0,42.5
-2025-08-10,Ersteintritte,Mostelberg,1857,1092.0,2026-11-29 10:15:23.926666700+00:00,24,19,Klar mit einigen niederen Wolken,6,42,765.0,765.0,70.1
-2025-08-11,Ersteintritte,Mostelberg,704,456.0,2026-11-29 10:15:23.926666700+00:00,25,18,"Klar, wolkenlos",1,2,248.0,248.0,54.4
-2025-08-12,Ersteintritte,Mostelberg,840,516.0,2026-11-29 10:15:23.926666700+00:00,28,19,"Klar, wolkenlos",2,27,324.0,324.0,62.8
-2025-08-13,Ersteintritte,Mostelberg,951,511.0,2026-11-29 10:15:23.926666700+00:00,28,21,"Klar, wolkenlos",2,53,440.0,440.0,86.1
-2025-08-14,Ersteintritte,Mostelberg,759,551.0,2026-11-29 10:15:23.926666700+00:00,27,21,Klar mit Cirrus-Wolken,3,59,208.0,208.0,37.7
-2025-08-15,Ersteintritte,Mostelberg,898,753.0,2026-11-29 10:15:23.926666700+00:00,26,20,Klar mit einigen niederen Wolken,4,42,145.0,145.0,19.3
-2025-08-16,Ersteintritte,Mostelberg,846,899.0,2026-11-29 10:15:23.926666700+00:00,23,18,"Leichter Regen, Gewitter möglich",6,115,-53.0,53.0,-5.9
-2025-08-17,Ersteintritte,Mostelberg,1068,949.0,2026-11-29 10:15:23.926666700+00:00,19,17,"Wechselhaft, vereinzelt Gewitter möglich",3,8,119.0,119.0,12.5
-2025-08-18,Ersteintritte,Mostelberg,509,412.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit einigen niederen Wolken,1,17,97.0,97.0,23.5
-2025-08-19,Ersteintritte,Mostelberg,603,465.0,2026-11-29 10:15:23.926666700+00:00,23,16,Klar mit Cirrus-Wolken,2,79,138.0,138.0,29.7
-2025-08-20,Ersteintritte,Mostelberg,253,62.0,2026-11-29 10:15:23.926666700+00:00,16,14,"Leichter Regen, Gewitter möglich",0,0,191.0,191.0,308.1
-2025-08-21,Ersteintritte,Mostelberg,143,47.0,2026-11-29 10:15:23.926666700+00:00,14,13,Überwiegend bewölkt mit Cirrus-Wolken,10,33,96.0,96.0,204.3
-2025-08-22,Ersteintritte,Mostelberg,249,173.0,2026-11-29 10:15:23.926666700+00:00,16,13,Bedeckt mit leichtem Regen,12,42,76.0,76.0,43.9
-2025-08-23,Ersteintritte,Mostelberg,760,810.0,2026-11-29 10:15:23.926666700+00:00,13,11,Wechselnd bewölkt,5,94,-50.0,50.0,-6.2
-2025-08-24,Ersteintritte,Mostelberg,1294,2007.0,2026-11-29 10:15:23.926666700+00:00,16,9,Wechselnd bewölkt,4,35,-713.0,713.0,-35.5
-2025-08-25,Ersteintritte,Mostelberg,499,420.0,2026-11-29 10:15:23.926666700+00:00,19,10,"Klar, wolkenlos",1,20,79.0,79.0,18.8
-2025-08-26,Ersteintritte,Mostelberg,642,472.0,2026-11-29 10:15:23.926666700+00:00,22,13,"Klar, wolkenlos",6,99,170.0,170.0,36.0
-2025-08-27,Ersteintritte,Mostelberg,432,192.0,2026-11-29 10:15:23.926666700+00:00,21,16,"Leichter Regen, Gewitter möglich",0,0,240.0,240.0,125.0
-2025-08-28,Ersteintritte,Mostelberg,219,67.0,2026-11-29 10:15:23.926666700+00:00,16,13,Bedeckt mit Regen,3,78,152.0,152.0,226.9
-2025-08-29,Ersteintritte,Mostelberg,263,210.0,2026-11-29 10:15:23.926666700+00:00,15,11,"Leichter Regen, Gewitter möglich",3,45,53.0,53.0,25.2
-2025-08-30,Ersteintritte,Mostelberg,478,464.0,2026-11-29 10:15:23.926666700+00:00,13,10,"Wechselhaft, Schauer möglich",4,87,14.0,14.0,3.0
-2025-08-31,Ersteintritte,Mostelberg,1830,1857.0,2026-11-29 10:15:23.926666700+00:00,19,9,Klar mit einigen niederen Wolken,7,84,-27.0,27.0,-1.5
-2025-09-01,Ersteintritte,Mostelberg,205,49.0,2026-11-29 10:15:23.926666700+00:00,15,12,Bedeckt,1,1,156.0,156.0,318.4
-2025-09-02,Ersteintritte,Mostelberg,190,172.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt mit leichtem Regen,2,85,18.0,18.0,10.5
-2025-09-03,Ersteintritte,Mostelberg,655,436.0,2026-11-29 10:15:23.926666700+00:00,18,10,Klar mit einigen niederen Wolken,5,129,219.0,219.0,50.2
-2025-09-04,Ersteintritte,Mostelberg,281,382.0,2026-11-29 10:15:23.926666700+00:00,19,14,"Leichter Regen, Gewitter möglich",8,217,-101.0,101.0,-26.4
-2025-09-05,Ersteintritte,Mostelberg,257,110.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt mit Regen,3,56,147.0,147.0,133.6
-2025-09-06,Ersteintritte,Mostelberg,1300,1031.0,2026-11-29 10:15:23.926666700+00:00,17,7,"Klar, wolkenlos",5,79,269.0,269.0,26.1
-2025-09-07,Ersteintritte,Mostelberg,2013,1815.0,2026-11-29 10:15:23.926666700+00:00,21,12,"Klar, vereinzelt Cirrus-Wolken",8,132,198.0,198.0,10.9
-2025-09-08,Ersteintritte,Mostelberg,192,241.0,2026-11-29 10:15:23.926666700+00:00,18,14,"Leichter Regen, Gewitter möglich",4,87,-49.0,49.0,-20.3
-2025-09-09,Ersteintritte,Mostelberg,243,186.0,2026-11-29 10:15:23.926666700+00:00,15,12,"Leichter Regen, Gewitter möglich",5,135,57.0,57.0,30.6
-2025-09-10,Ersteintritte,Mostelberg,291,131.0,2026-11-29 10:15:23.926666700+00:00,15,10,Bedeckt,4,75,160.0,160.0,122.1
-2025-09-11,Ersteintritte,Mostelberg,217,156.0,2026-11-29 10:15:23.926666700+00:00,13,10,Bedeckt,2,31,61.0,61.0,39.1
-2025-09-12,Ersteintritte,Mostelberg,175,135.0,2026-11-29 10:15:23.926666700+00:00,11,10,Bedeckt,3,30,40.0,40.0,29.6
-2025-09-13,Ersteintritte,Mostelberg,649,653.0,2026-11-29 10:15:23.926666700+00:00,16,11,Bedeckt,7,106,-4.0,4.0,-0.6
-2025-09-14,Ersteintritte,Mostelberg,735,861.0,2026-11-29 10:15:23.926666700+00:00,14,10,"Wechselhaft, Schauer möglich",4,65,-126.0,126.0,-14.6
-2025-09-15,Ersteintritte,Mostelberg,357,575.0,2026-11-29 10:15:23.926666700+00:00,19,12,Klar mit einigen niederen Wolken,1,53,-218.0,218.0,-37.9
-2025-09-16,Ersteintritte,Mostelberg,202,250.0,2026-11-29 10:15:23.926666700+00:00,11,10,Bedeckt,5,181,-48.0,48.0,-19.2
-2025-09-17,Ersteintritte,Mostelberg,375,351.0,2026-11-29 10:15:23.926666700+00:00,14,8,Wechselnd bewölkt,3,96,24.0,24.0,6.8
-2025-09-18,Ersteintritte,Mostelberg,969,519.0,2026-11-29 10:15:23.926666700+00:00,21,13,"Klar, wolkenlos",3,55,450.0,450.0,86.7
-2025-09-19,Ersteintritte,Mostelberg,844,621.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",4,73,223.0,223.0,35.9
-2025-09-20,Ersteintritte,Mostelberg,1159,1461.0,2026-11-29 10:15:23.926666700+00:00,24,15,"Klar, vereinzelt Cirrus-Wolken",4,30,-302.0,302.0,-20.7
-2025-09-21,Ersteintritte,Mostelberg,1113,1476.0,2026-11-29 10:15:23.926666700+00:00,21,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,14,116,-363.0,363.0,-24.6
-2025-09-22,Ersteintritte,Mostelberg,94,69.0,2026-11-29 10:15:23.926666700+00:00,14,11,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,30,25.0,25.0,36.2
-2025-09-23,Ersteintritte,Mostelberg,143,66.0,2026-11-29 10:15:23.926666700+00:00,11,8,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,1,15,77.0,77.0,116.7
-2025-09-24,Ersteintritte,Mostelberg,120,75.0,2026-11-29 10:15:23.926666700+00:00,10,6,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,29,45.0,45.0,60.0
-2025-09-25,Ersteintritte,Mostelberg,82,106.0,2026-11-29 10:15:23.926666700+00:00,8,6,Nebel/niedere Schichtwolken,2,31,-24.0,24.0,-22.6
-2025-09-26,Ersteintritte,Mostelberg,198,129.0,2026-11-29 10:15:23.926666700+00:00,9,5,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",3,29,69.0,69.0,53.5
-2025-09-27,Ersteintritte,Mostelberg,184,201.0,2026-11-29 10:15:23.926666700+00:00,7,5,"Klar, aber dunstig mit einigen Cirrus-Wolken",3,88,-17.0,17.0,-8.5
-2025-09-28,Ersteintritte,Mostelberg,1247,1782.0,2026-11-29 10:15:23.926666700+00:00,11,5,Klar mit Cirrus-Wolken,5,1234,-535.0,535.0,-30.0
-2025-09-29,Ersteintritte,Mostelberg,181,355.0,2026-11-29 10:15:23.926666700+00:00,10,7,Klar mit Cirrus-Wolken,3,108,-174.0,174.0,-49.0
-2025-09-30,Ersteintritte,Mostelberg,320,209.0,2026-11-29 10:15:23.926666700+00:00,10,6,Nebel/niedere Schichtwolken,3,13,111.0,111.0,53.1
-2025-10-01,Ersteintritte,Mostelberg,352,241.0,2026-11-29 10:15:23.926666700+00:00,7,5,Klar mit Cirrus-Wolken,1,1,111.0,111.0,46.1
-2025-10-02,Ersteintritte,Mostelberg,441,693.0,2026-11-29 10:15:23.926666700+00:00,8,2,"Klar, vereinzelt Cirrus-Wolken",3,91,-252.0,252.0,-36.4
-2025-10-03,Ersteintritte,Mostelberg,176,432.0,2026-11-29 10:15:23.926666700+00:00,10,3,Klar mit Cirrus-Wolken,3,104,-256.0,256.0,-59.3
-2025-10-04,Ersteintritte,Mostelberg,191,305.0,2026-11-29 10:15:23.926666700+00:00,15,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,30,-114.0,114.0,-37.4
-2025-10-05,Ersteintritte,Mostelberg,210,190.0,2026-11-29 10:15:23.926666700+00:00,4,3,"Klar, aber dunstig mit einigen Cirrus-Wolken",2,16,20.0,20.0,10.5
-2025-10-06,Ersteintritte,Mostelberg,155,113.0,2026-11-29 10:15:23.926666700+00:00,6,4,Nebel/niedere Schichtwolken,1,20,42.0,42.0,37.2
-2025-10-07,Ersteintritte,Mostelberg,371,749.0,2026-11-29 10:15:23.926666700+00:00,12,6,Klar mit Cirrus-Wolken,0,0,-378.0,378.0,-50.5
-2025-10-08,Ersteintritte,Mostelberg,473,944.0,2026-11-29 10:15:23.926666700+00:00,13,7,Klar mit Cirrus-Wolken,0,0,-471.0,471.0,-49.9
-2025-10-09,Ersteintritte,Mostelberg,367,417.0,2026-11-29 10:15:23.926666700+00:00,12,8,Klar mit Cirrus-Wolken,3,21,-50.0,50.0,-12.0
-2025-10-10,Ersteintritte,Mostelberg,476,613.0,2026-11-29 10:15:23.926666700+00:00,12,7,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,-137.0,137.0,-22.3
-2025-10-11,Ersteintritte,Mostelberg,466,682.0,2026-11-29 10:15:23.926666700+00:00,13,7,Klar mit Cirrus-Wolken,9,80,-216.0,216.0,-31.7
-2025-10-12,Ersteintritte,Mostelberg,698,944.0,2026-11-29 10:15:23.926666700+00:00,11,6,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,2,48,-246.0,246.0,-26.1
-2025-10-13,Ersteintritte,Mostelberg,314,276.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,38.0,38.0,13.8
-2025-10-14,Ersteintritte,Mostelberg,399,291.0,2026-11-29 10:15:23.926666700+00:00,8,6,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,1,21,108.0,108.0,37.1
-2025-10-15,Ersteintritte,Mostelberg,338,378.0,2026-11-29 10:15:23.926666700+00:00,8,4,Klar mit Cirrus-Wolken,0,0,-40.0,40.0,-10.6
-2025-10-16,Ersteintritte,Mostelberg,195,218.0,2026-11-29 10:15:23.926666700+00:00,6,4,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,-23.0,23.0,-10.6
-2025-10-17,Ersteintritte,Mostelberg,347,291.0,2026-11-29 10:15:23.926666700+00:00,6,4,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,56.0,56.0,19.2
-2025-10-18,Ersteintritte,Mostelberg,540,922.0,2026-11-29 10:15:23.926666700+00:00,7,3,Klar mit Cirrus-Wolken,3,8,-382.0,382.0,-41.4
-2025-10-19,Ersteintritte,Mostelberg,860,1092.0,2026-11-29 10:15:23.926666700+00:00,10,5,Klar mit Cirrus-Wolken,5,60,-232.0,232.0,-21.2
-2025-10-20,Ersteintritte,Mostelberg,96,76.0,2026-11-29 10:15:23.926666700+00:00,9,7,Nebel/niedere Schichtwolken,1,2,20.0,20.0,26.3
-2025-10-21,Ersteintritte,Mostelberg,63,133.0,2026-11-29 10:15:23.926666700+00:00,10,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,-70.0,70.0,-52.6
-2025-10-22,Ersteintritte,Mostelberg,51,41.0,2026-11-29 10:15:23.926666700+00:00,9,9,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,10.0,10.0,24.4
-2025-10-23,Ersteintritte,Mostelberg,95,2.0,2026-11-29 10:15:23.926666700+00:00,12,4,"Klar, aber dunstig mit einigen Cirrus-Wolken",2,26,93.0,93.0,4650.0
-2025-10-24,Ersteintritte,Mostelberg,159,91.0,2026-11-29 10:15:23.926666700+00:00,3,2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,68.0,68.0,74.7
-2025-10-25,Ersteintritte,Mostelberg,194,107.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,2,87.0,87.0,81.3
-2025-10-26,Ersteintritte,Mostelberg,446,117.0,2026-11-29 10:15:23.926666700+00:00,4,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,20,329.0,329.0,281.2
-2025-10-27,Ersteintritte,Mostelberg,77,37.0,2026-11-29 10:15:23.926666700+00:00,4,2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,40.0,40.0,108.1
-2025-10-28,Ersteintritte,Mostelberg,389,116.0,2026-11-29 10:15:23.926666700+00:00,8,3,Wechselnd bewölkt,0,0,273.0,273.0,235.3
-2025-10-29,Ersteintritte,Mostelberg,583,229.0,2026-11-29 10:15:23.926666700+00:00,10,6,Wechselnd bewölkt,0,0,354.0,354.0,154.6
-2025-10-30,Ersteintritte,Mostelberg,61,66.0,2026-11-29 10:15:23.926666700+00:00,9,6,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,-5.0,5.0,-7.6
-2025-10-31,Ersteintritte,Mostelberg,669,368.0,2026-11-29 10:15:23.926666700+00:00,13,6,"Klar, vereinzelt Cirrus-Wolken",0,0,301.0,301.0,81.8
-2025-11-01,Ersteintritte,Mostelberg,678,859.0,2026-11-29 10:15:23.926666700+00:00,13,8,Klar mit Cirrus-Wolken,0,0,-181.0,181.0,-21.1
-2025-11-02,Ersteintritte,Mostelberg,346,99.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,6,44,247.0,247.0,249.5
-2025-11-08,Ersteintritte,Mostelberg,0,486.0,2026-11-29 10:15:23.926666700+00:00,8,5,"Klar, vereinzelt Cirrus-Wolken",0,0,-486.0,486.0,-100.0
-2025-11-09,Ersteintritte,Mostelberg,0,264.0,2026-11-29 10:15:23.926666700+00:00,7,4,Nebel/niedere Schichtwolken,0,0,-264.0,264.0,-100.0
-2025-11-29,Ersteintritte,Mostelberg,217,395.0,2026-11-29 10:15:23.926666700+00:00,5,2,Wechselnd bewölkt,1,4,-178.0,178.0,-45.1
-2025-11-30,Ersteintritte,Mostelberg,416,304.0,2026-11-29 10:15:23.926666700+00:00,7,2,"Klar, aber dunstig",2,17,112.0,112.0,36.8
-2025-12-01,Ersteintritte,Mostelberg,80,73.0,2026-11-29 10:15:23.926666700+00:00,1,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,1,3,7.0,7.0,9.6
-2025-12-02,Ersteintritte,Mostelberg,188,121.0,2026-11-29 10:15:23.926666700+00:00,5,0,"Klar, vereinzelt Cirrus-Wolken",0,0,67.0,67.0,55.4
-2025-12-03,Ersteintritte,Mostelberg,104,91.0,2026-11-29 10:15:23.926666700+00:00,5,0,Klar mit Cirrus-Wolken,0,0,13.0,13.0,14.3
-2025-12-04,Ersteintritte,Mostelberg,144,96.0,2026-11-29 10:15:23.926666700+00:00,4,-1,"Wechselhaft, vereinzelt Gewitter möglich",0,0,48.0,48.0,50.0
-2025-12-05,Ersteintritte,Mostelberg,43,118.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,2,73,-75.0,75.0,-63.6
-2025-12-06,Ersteintritte,Mostelberg,331,228.0,2026-11-29 10:15:23.926666700+00:00,6,1,Nebel/niedere Schichtwolken,3,79,103.0,103.0,45.2
-2025-12-07,Ersteintritte,Mostelberg,203,106.0,2026-11-29 10:15:23.926666700+00:00,7,3,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,0,0,97.0,97.0,91.5
-2025-12-08,Ersteintritte,Mostelberg,197,110.0,2026-11-29 10:15:23.926666700+00:00,10,6,Nebel/niedere Schichtwolken,1,2,87.0,87.0,79.1
-2025-12-09,Ersteintritte,Mostelberg,191,119.0,2026-11-29 10:15:23.926666700+00:00,12,6,"Klar, wolkenlos",0,0,72.0,72.0,60.5
-2025-12-10,Ersteintritte,Mostelberg,203,104.0,2026-11-29 10:15:23.926666700+00:00,10,5,"Klar, vereinzelt Cirrus-Wolken",0,0,99.0,99.0,95.2
-2025-12-11,Ersteintritte,Mostelberg,71,67.0,2026-11-29 10:15:23.926666700+00:00,9,4,Klar mit Cirrus-Wolken,1,3,4.0,4.0,6.0
-2025-12-12,Ersteintritte,Mostelberg,249,120.0,2026-11-29 10:15:23.926666700+00:00,10,5,"Klar, vereinzelt Cirrus-Wolken",2,24,129.0,129.0,107.5
-2025-12-13,Ersteintritte,Mostelberg,675,336.0,2026-11-29 10:15:23.926666700+00:00,7,3,"Klar, wolkenlos",3,13,339.0,339.0,100.9
-2025-12-14,Ersteintritte,Mostelberg,1030,973.0,2026-11-29 10:15:23.926666700+00:00,8,3,"Klar, wolkenlos",9,52,57.0,57.0,5.9
-2025-12-15,Ersteintritte,Mostelberg,148,140.0,2026-11-29 10:15:23.926666700+00:00,9,4,"Klar, vereinzelt Cirrus-Wolken",0,0,8.0,8.0,5.7
-2025-12-16,Ersteintritte,Mostelberg,146,52.0,2026-11-29 10:15:23.926666700+00:00,10,6,Klar mit Cirrus-Wolken,0,0,94.0,94.0,180.8
-2025-12-17,Ersteintritte,Mostelberg,146,80.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit Cirrus-Wolken,0,0,66.0,66.0,82.5
-2025-12-18,Ersteintritte,Mostelberg,164,121.0,2026-11-29 10:15:23.926666700+00:00,9,4,"Klar, wolkenlos",2,22,43.0,43.0,35.5
-2025-12-19,Ersteintritte,Mostelberg,92,195.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit Cirrus-Wolken,4,86,-103.0,103.0,-52.8
-2025-12-20,Ersteintritte,Mostelberg,481,389.0,2026-11-29 10:15:23.926666700+00:00,10,5,Klar mit Cirrus-Wolken,12,50,92.0,92.0,23.7
-2025-12-21,Ersteintritte,Mostelberg,231,491.0,2026-11-29 10:15:23.926666700+00:00,9,4,Klar mit Cirrus-Wolken,0,0,-260.0,260.0,-53.0
-2025-12-22,Ersteintritte,Mostelberg,310,257.0,2026-11-29 10:15:23.926666700+00:00,9,6,"Klar, vereinzelt Cirrus-Wolken",1,10,53.0,53.0,20.6
-2025-12-23,Ersteintritte,Mostelberg,313,226.0,2026-11-29 10:15:23.926666700+00:00,9,4,Klar mit Cirrus-Wolken,0,0,87.0,87.0,38.5
-2025-12-24,Ersteintritte,Mostelberg,256,167.0,2026-11-29 10:15:23.926666700+00:00,0,-4,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,0,0,89.0,89.0,53.3
-2025-12-25,Ersteintritte,Mostelberg,780,750.0,2026-11-29 10:15:23.926666700+00:00,2,-4,"Klar, vereinzelt Cirrus-Wolken",0,0,30.0,30.0,4.0
-2025-12-26,Ersteintritte,Mostelberg,1384,1575.0,2026-11-29 10:15:23.926666700+00:00,4,0,"Klar, vereinzelt Cirrus-Wolken",0,0,-191.0,191.0,-12.1
-2025-12-27,Ersteintritte,Mostelberg,1354,1842.0,2026-11-29 10:15:23.926666700+00:00,3,-4,"Klar, wolkenlos",11,33,-488.0,488.0,-26.5
-2025-12-28,Ersteintritte,Mostelberg,1727,2407.0,2026-11-29 10:15:23.926666700+00:00,3,-2,"Klar, vereinzelt Cirrus-Wolken",0,0,-680.0,680.0,-28.3
-2025-12-29,Ersteintritte,Mostelberg,1319,1621.0,2026-11-29 10:15:23.926666700+00:00,2,-2,"Klar, vereinzelt Cirrus-Wolken",4,6,-302.0,302.0,-18.6
-2025-12-30,Ersteintritte,Mostelberg,885,734.0,2026-11-29 10:15:23.926666700+00:00,-5,-6,Klar mit Cirrus-Wolken,1,4,151.0,151.0,20.6
-2025-12-31,Ersteintritte,Mostelberg,1362,949.0,2026-11-29 10:15:23.926666700+00:00,-4,-7,"Klar, vereinzelt Cirrus-Wolken",6,37,413.0,413.0,43.5
-2026-01-01,Ersteintritte,Mostelberg,1331,1100.0,2026-11-29 10:15:23.926666700+00:00,0,-4,"Klar, wolkenlos",6,26,231.0,231.0,21.0
-2026-01-02,Ersteintritte,Mostelberg,793,522.0,2026-11-29 10:15:23.926666700+00:00,-2,-4,Teilweise bewölkt mit Cirrus-Wolken,1,2,271.0,271.0,51.9
-2026-01-03,Ersteintritte,Mostelberg,1118,950.0,2026-11-29 10:15:23.926666700+00:00,-5,-8,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,18,53,168.0,168.0,17.7
-2026-01-04,Ersteintritte,Mostelberg,1462,1597.0,2026-11-29 10:15:23.926666700+00:00,-6,-11,"Klar, vereinzelt Cirrus-Wolken",4,11,-135.0,135.0,-8.5
-2026-01-05,Ersteintritte,Mostelberg,300,258.0,2026-11-29 10:15:23.926666700+00:00,-8,-11,"Klar, vereinzelt Cirrus-Wolken",1,1,42.0,42.0,16.3
-2026-01-06,Ersteintritte,Mostelberg,514,319.0,2026-11-29 10:15:23.926666700+00:00,-6,-10,Klar mit Cirrus-Wolken,1,2,195.0,195.0,61.1
-2026-01-07,Ersteintritte,Mostelberg,577,235.0,2026-11-29 10:15:23.926666700+00:00,-7,-11,"Wechselhaft, vereinzelt Gewitter möglich",0,0,342.0,342.0,145.5
-2026-01-08,Ersteintritte,Mostelberg,116,101.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,15,15.0,15.0,14.9
-2026-01-09,Ersteintritte,Mostelberg,115,3.0,2026-11-29 10:15:23.926666700+00:00,3,-2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,112.0,112.0,3733.3
-2026-01-10,Ersteintritte,Mostelberg,684,708.0,2026-11-29 10:15:23.926666700+00:00,-2,-5,Teilweise bewölkt mit Cirrus-Wolken,16,44,-24.0,24.0,-3.4
-2026-01-11,Ersteintritte,Mostelberg,1295,1479.0,2026-11-29 10:15:23.926666700+00:00,-4,-7,"Wechselhaft, vereinzelt Gewitter möglich",2,54,-184.0,184.0,-12.4
-2026-01-12,Ersteintritte,Mostelberg,116,134.0,2026-11-29 10:15:23.926666700+00:00,3,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,-18.0,18.0,-13.4
-2026-01-13,Ersteintritte,Mostelberg,365,372.0,2026-11-29 10:15:23.926666700+00:00,6,1,"Klar, vereinzelt Cirrus-Wolken",5,120,-7.0,7.0,-1.9
-2026-01-14,Ersteintritte,Mostelberg,548,725.0,2026-11-29 10:15:23.926666700+00:00,7,2,Klar mit Cirrus-Wolken,2,110,-177.0,177.0,-24.4
-2026-01-15,Ersteintritte,Mostelberg,432,188.0,2026-11-29 10:15:23.926666700+00:00,5,2,"Klar, vereinzelt Cirrus-Wolken",1,2,244.0,244.0,129.8
-2026-01-16,Ersteintritte,Mostelberg,413,306.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Klar, vereinzelt Cirrus-Wolken",1,46,107.0,107.0,35.0
-2026-01-17,Ersteintritte,Mostelberg,907,1250.0,2026-11-29 10:15:23.926666700+00:00,8,4,Klar mit Cirrus-Wolken,23,81,-343.0,343.0,-27.4
-2026-01-18,Ersteintritte,Mostelberg,1274,1801.0,2026-11-29 10:15:23.926666700+00:00,9,4,"Klar, vereinzelt Cirrus-Wolken",2,3,-527.0,527.0,-29.3
-2026-01-19,Ersteintritte,Mostelberg,412,288.0,2026-11-29 10:15:23.926666700+00:00,8,3,"Klar, vereinzelt Cirrus-Wolken",1,70,124.0,124.0,43.1
-2026-01-20,Ersteintritte,Mostelberg,611,283.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Klar, wolkenlos",1,14,328.0,328.0,115.9
-2026-01-21,Ersteintritte,Mostelberg,778,683.0,2026-11-29 10:15:23.926666700+00:00,8,2,"Klar, wolkenlos",4,175,95.0,95.0,13.9
-2026-01-22,Ersteintritte,Mostelberg,314,185.0,2026-11-29 10:15:23.926666700+00:00,7,3,Klar mit Cirrus-Wolken,2,32,129.0,129.0,69.7
-2026-01-23,Ersteintritte,Mostelberg,266,254.0,2026-11-29 10:15:23.926666700+00:00,6,2,Nebel/niedere Schichtwolken,0,0,12.0,12.0,4.7
-2026-01-24,Ersteintritte,Mostelberg,1354,1332.0,2026-11-29 10:15:23.926666700+00:00,5,0,"Wechselhaft, vereinzelt Gewitter möglich",18,218,22.0,22.0,1.7
-2026-01-25,Ersteintritte,Mostelberg,942,756.0,2026-11-29 10:15:23.926666700+00:00,4,-2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",6,15,186.0,186.0,24.6
-2026-01-26,Ersteintritte,Mostelberg,146,141.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,1,26,5.0,5.0,3.5
-2026-01-27,Ersteintritte,Mostelberg,315,199.0,2026-11-29 10:15:23.926666700+00:00,7,0,Nebel/niedere Schichtwolken,2,41,116.0,116.0,58.3
-2026-01-28,Ersteintritte,Mostelberg,175,168.0,2026-11-29 10:15:23.926666700+00:00,2,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,7.0,7.0,4.2
-2026-01-29,Ersteintritte,Mostelberg,97,173.0,2026-11-29 10:15:23.926666700+00:00,2,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,4,62,-76.0,76.0,-43.9
-2026-01-30,Ersteintritte,Mostelberg,240,120.0,2026-11-29 10:15:23.926666700+00:00,4,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,120.0,120.0,100.0
-2026-01-31,Ersteintritte,Mostelberg,1169,1087.0,2026-11-29 10:15:23.926666700+00:00,4,-1,"Klar, vereinzelt Cirrus-Wolken",17,49,82.0,82.0,7.5
-2026-02-01,Ersteintritte,Mostelberg,1156,1282.0,2026-11-29 10:15:23.926666700+00:00,3,-1,Klar mit Cirrus-Wolken,8,40,-126.0,126.0,-9.8
-2026-02-02,Ersteintritte,Mostelberg,1245,325.0,2026-11-29 10:15:23.926666700+00:00,6,0,Wechselnd bewölkt,0,0,920.0,920.0,283.1
-2026-02-03,Ersteintritte,Mostelberg,846,296.0,2026-11-29 10:15:23.926666700+00:00,8,1,Wechselnd bewölkt,1,39,550.0,550.0,185.8
-2026-02-04,Ersteintritte,Mostelberg,352,335.0,2026-11-29 10:15:23.926666700+00:00,7,2,Klar mit Cirrus-Wolken,1,1,17.0,17.0,5.1
-2026-02-05,Ersteintritte,Mostelberg,901,399.0,2026-11-29 10:15:23.926666700+00:00,8,3,Klar mit Cirrus-Wolken,1,15,502.0,502.0,125.8
-2026-02-06,Ersteintritte,Mostelberg,155,181.0,2026-11-29 10:15:23.926666700+00:00,7,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,-26.0,26.0,-14.4
-2026-02-07,Ersteintritte,Mostelberg,918,872.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Wechselhaft, vereinzelt Gewitter möglich",21,52,46.0,46.0,5.3
-2026-02-08,Ersteintritte,Mostelberg,983,1288.0,2026-11-29 10:15:23.926666700+00:00,5,1,Klar mit Cirrus-Wolken,3,8,-305.0,305.0,-23.7
-2026-02-09,Ersteintritte,Mostelberg,284,412.0,2026-11-29 10:15:23.926666700+00:00,6,1,Klar mit einigen niederen Wolken,0,0,-128.0,128.0,-31.1
-2026-02-10,Ersteintritte,Mostelberg,520,258.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,7,262.0,262.0,101.6
-2026-02-11,Ersteintritte,Mostelberg,233,122.0,2026-11-29 10:15:23.926666700+00:00,5,2,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,2,21,111.0,111.0,91.0
-2026-02-12,Ersteintritte,Mostelberg,278,108.0,2026-11-29 10:15:23.926666700+00:00,5,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,2,170.0,170.0,157.4
-2026-02-13,Ersteintritte,Mostelberg,639,313.0,2026-11-29 10:15:23.926666700+00:00,5,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",2,3,326.0,326.0,104.2
-2026-02-14,Ersteintritte,Mostelberg,597,351.0,2026-11-29 10:15:23.926666700+00:00,4,0,Teilweise bewölkt mit Cirrus-Wolken,19,44,246.0,246.0,70.1
-2026-02-15,Ersteintritte,Mostelberg,787,681.0,2026-11-29 10:15:23.926666700+00:00,1,-3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,23,106.0,106.0,15.6
-2026-02-16,Ersteintritte,Mostelberg,133,214.0,2026-11-29 10:15:23.926666700+00:00,2,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,23,-81.0,81.0,-37.9
-2026-02-17,Ersteintritte,Mostelberg,289,207.0,2026-11-29 10:15:23.926666700+00:00,0,-3,Teilweise bewölkt mit Cirrus-Wolken,1,3,82.0,82.0,39.6
-2026-02-18,Ersteintritte,Mostelberg,342,274.0,2026-11-29 10:15:23.926666700+00:00,2,-5,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",2,3,68.0,68.0,24.8
-2026-02-19,Ersteintritte,Mostelberg,125,223.0,2026-11-29 10:15:23.926666700+00:00,4,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",4,19,-98.0,98.0,-43.9
-2026-02-20,Ersteintritte,Mostelberg,124,236.0,2026-11-29 10:15:23.926666700+00:00,1,-1,Teilweise bewölkt mit Cirrus-Wolken,2,3,-112.0,112.0,-47.5
-2026-02-21,Ersteintritte,Mostelberg,367,421.0,2026-11-29 10:15:23.926666700+00:00,3,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",23,92,-54.0,54.0,-12.8
-2026-02-22,Ersteintritte,Mostelberg,740,1014.0,2026-11-29 10:15:23.926666700+00:00,7,2,Klar mit Cirrus-Wolken,4,13,-274.0,274.0,-27.0
-2026-02-23,Ersteintritte,Mostelberg,170,161.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,9.0,9.0,5.6
-2026-02-24,Ersteintritte,Mostelberg,230,151.0,2026-11-29 10:15:23.926666700+00:00,8,4,Nebel/niedere Schichtwolken,0,0,79.0,79.0,52.3
-2026-02-25,Ersteintritte,Mostelberg,709,362.0,2026-11-29 10:15:23.926666700+00:00,13,7,"Klar, wolkenlos",3,26,347.0,347.0,95.9
-2026-02-26,Ersteintritte,Mostelberg,659,319.0,2026-11-29 10:15:23.926666700+00:00,14,8,"Klar, wolkenlos",0,0,340.0,340.0,106.6
-2026-02-27,Ersteintritte,Mostelberg,885,278.0,2026-11-29 10:15:23.926666700+00:00,16,8,"Klar, wolkenlos",1,9,607.0,607.0,218.3
-2026-02-28,Ersteintritte,Mostelberg,367,648.0,2026-11-29 10:15:23.926666700+00:00,11,6,Nebel/niedere Schichtwolken,23,66,-281.0,281.0,-43.4
-2026-03-01,Ersteintritte,Mostelberg,898,439.0,2026-11-29 10:15:23.926666700+00:00,7,3,Nebel/niedere Schichtwolken,3,28,459.0,459.0,104.6
-2026-03-02,Ersteintritte,Mostelberg,166,133.0,2026-11-29 10:15:23.926666700+00:00,11,3,"Klar, vereinzelt Cirrus-Wolken",0,0,33.0,33.0,24.8
-2026-03-03,Ersteintritte,Mostelberg,191,150.0,2026-11-29 10:15:23.926666700+00:00,10,5,"Klar, wolkenlos",0,0,41.0,41.0,27.3
-2026-03-04,Ersteintritte,Mostelberg,294,187.0,2026-11-29 10:15:23.926666700+00:00,11,4,"Klar, wolkenlos",0,0,107.0,107.0,57.2
-2026-03-05,Ersteintritte,Mostelberg,243,136.0,2026-11-29 10:15:23.926666700+00:00,13,6,"Klar, vereinzelt Cirrus-Wolken",0,0,107.0,107.0,78.7
-2026-03-06,Ersteintritte,Mostelberg,201,257.0,2026-11-29 10:15:23.926666700+00:00,14,8,"Klar, vereinzelt Cirrus-Wolken",1,93,-56.0,56.0,-21.8
-2026-03-07,Ersteintritte,Mostelberg,667,529.0,2026-11-29 10:15:23.926666700+00:00,13,8,"Klar, vereinzelt Cirrus-Wolken",3,6,138.0,138.0,26.1
-2026-03-08,Ersteintritte,Mostelberg,844,687.0,2026-11-29 10:15:23.926666700+00:00,12,7,"Klar, vereinzelt Cirrus-Wolken",5,16,157.0,157.0,22.9
-2026-04-18,Ersteintritte,Mostelberg,398,746.0,2026-11-29 10:15:23.926666700+00:00,17,7,Wechselnd bewölkt,6,39,-348.0,348.0,-46.6
-2026-04-19,Ersteintritte,Mostelberg,218,182.0,2026-11-29 10:15:23.926666700+00:00,13,9,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,3,36.0,36.0,19.8
-2026-04-20,Ersteintritte,Mostelberg,192,119.0,2026-11-29 10:15:23.926666700+00:00,12,6,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,73.0,73.0,61.3
-2026-04-21,Ersteintritte,Mostelberg,152,198.0,2026-11-29 10:15:23.926666700+00:00,10,4,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,49,-46.0,46.0,-23.2
-2026-04-22,Ersteintritte,Mostelberg,263,261.0,2026-11-29 10:15:23.926666700+00:00,11,3,"Klar, wolkenlos",2,57,2.0,2.0,0.8
-2026-04-23,Ersteintritte,Mostelberg,327,297.0,2026-11-29 10:15:23.926666700+00:00,13,5,"Klar, wolkenlos",0,0,30.0,30.0,10.1
-2026-04-24,Ersteintritte,Mostelberg,281,357.0,2026-11-29 10:15:23.926666700+00:00,14,9,"Klar, wolkenlos",1,33,-76.0,76.0,-21.3
-2026-04-25,Ersteintritte,Mostelberg,444,761.0,2026-11-29 10:15:23.926666700+00:00,16,10,"Klar, wolkenlos",1,21,-317.0,317.0,-41.7
-2026-04-26,Ersteintritte,Mostelberg,372,1071.0,2026-11-29 10:15:23.926666700+00:00,15,10,"Klar, vereinzelt Cirrus-Wolken",4,24,-699.0,699.0,-65.3
-2026-04-27,Ersteintritte,Mostelberg,236,245.0,2026-11-29 10:15:23.926666700+00:00,17,9,"Klar, vereinzelt Cirrus-Wolken",0,0,-9.0,9.0,-3.7
-2026-04-28,Ersteintritte,Mostelberg,246,142.0,2026-11-29 10:15:23.926666700+00:00,16,12,Klar mit einigen niederen Wolken,0,0,104.0,104.0,73.2
-2026-04-29,Ersteintritte,Mostelberg,238,72.0,2026-11-29 10:15:23.926666700+00:00,13,11,Nebel/niedere Schichtwolken,1,17,166.0,166.0,230.6
-2026-04-30,Ersteintritte,Mostelberg,514,427.0,2026-11-29 10:15:23.926666700+00:00,15,8,"Klar, wolkenlos",0,0,87.0,87.0,20.4
-2026-05-01,Ersteintritte,Mostelberg,635,1465.0,2026-11-29 10:15:23.926666700+00:00,17,8,"Klar, wolkenlos",5,79,-830.0,830.0,-56.7
-2026-05-02,Ersteintritte,Mostelberg,591,1419.0,2026-11-29 10:15:23.926666700+00:00,19,13,"Klar, vereinzelt Cirrus-Wolken",4,28,-828.0,828.0,-58.4
-2026-05-03,Ersteintritte,Mostelberg,478,1405.0,2026-11-29 10:15:23.926666700+00:00,18,12,Klar mit Cirrus-Wolken,6,19,-927.0,927.0,-66.0
-2026-05-04,Ersteintritte,Mostelberg,181,369.0,2026-11-29 10:15:23.926666700+00:00,17,9,Klar mit Cirrus-Wolken,1,26,-188.0,188.0,-50.9
-2026-05-05,Ersteintritte,Mostelberg,126,226.0,2026-11-29 10:15:23.926666700+00:00,15,8,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,90,-100.0,100.0,-44.2
-2026-05-06,Ersteintritte,Mostelberg,90,50.0,2026-11-29 10:15:23.926666700+00:00,10,6,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,40.0,40.0,80.0
-2026-05-07,Ersteintritte,Mostelberg,115,177.0,2026-11-29 10:15:23.926666700+00:00,11,8,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-62.0,62.0,-35.0
-2026-05-08,Ersteintritte,Mostelberg,244,485.0,2026-11-29 10:15:23.926666700+00:00,15,6,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-241.0,241.0,-49.7
-2026-05-09,Ersteintritte,Mostelberg,330,1133.0,2026-11-29 10:15:23.926666700+00:00,17,10,"Klar, vereinzelt Cirrus-Wolken",4,49,-803.0,803.0,-70.9
-2026-05-10,Ersteintritte,Mostelberg,366,1174.0,2026-11-29 10:15:23.926666700+00:00,18,11,Nebel/niedere Schichtwolken,15,114,-808.0,808.0,-68.8
-2026-05-11,Ersteintritte,Mostelberg,73,37.0,2026-11-29 10:15:23.926666700+00:00,10,8,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,36.0,36.0,97.3
-2026-05-12,Ersteintritte,Mostelberg,97,62.0,2026-11-29 10:15:23.926666700+00:00,6,1,"Wechselhaft, vereinzelt Gewitter möglich",0,0,35.0,35.0,56.5
-2026-05-13,Ersteintritte,Mostelberg,235,176.0,2026-11-29 10:15:23.926666700+00:00,10,3,Nebel/niedere Schichtwolken,0,0,59.0,59.0,33.5
-2026-05-14,Ersteintritte,Mostelberg,251,277.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,17,-26.0,26.0,-9.4
-2026-05-15,Ersteintritte,Mostelberg,159,104.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,55.0,55.0,52.9
-2026-05-16,Ersteintritte,Mostelberg,227,210.0,2026-11-29 10:15:23.926666700+00:00,6,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",2,2,17.0,17.0,8.1
-2026-05-17,Ersteintritte,Mostelberg,621,1437.0,2026-11-29 10:15:23.926666700+00:00,13,3,Klar mit Cirrus-Wolken,3,29,-816.0,816.0,-56.8
-2026-05-18,Ersteintritte,Mostelberg,105,102.0,2026-11-29 10:15:23.926666700+00:00,11,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",4,56,3.0,3.0,2.9
-2026-05-19,Ersteintritte,Mostelberg,194,436.0,2026-11-29 10:15:23.926666700+00:00,13,6,Nebel/niedere Schichtwolken,8,258,-242.0,242.0,-55.5
-2026-05-20,Ersteintritte,Mostelberg,191,157.0,2026-11-29 10:15:23.926666700+00:00,13,11,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,46,34.0,34.0,21.7
-2026-05-21,Ersteintritte,Mostelberg,385,416.0,2026-11-29 10:15:23.926666700+00:00,19,9,"Klar, vereinzelt Cirrus-Wolken",8,192,-31.0,31.0,-7.5
-2026-05-22,Ersteintritte,Mostelberg,430,442.0,2026-11-29 10:15:23.926666700+00:00,21,13,"Klar, wolkenlos",2,22,-12.0,12.0,-2.7
-2026-05-23,Ersteintritte,Mostelberg,661,1195.0,2026-11-29 10:15:23.926666700+00:00,22,16,"Klar, wolkenlos",3,15,-534.0,534.0,-44.7
-2026-05-24,Ersteintritte,Mostelberg,1018,2479.0,2026-11-29 10:15:23.926666700+00:00,24,17,"Klar, wolkenlos",5,34,-1461.0,1461.0,-58.9
-2026-05-25,Ersteintritte,Mostelberg,753,2017.0,2026-11-29 10:15:23.926666700+00:00,25,18,"Klar, vereinzelt Cirrus-Wolken",4,11,-1264.0,1264.0,-62.7
-2026-05-26,Ersteintritte,Mostelberg,445,418.0,2026-11-29 10:15:23.926666700+00:00,25,19,"Klar, vereinzelt Cirrus-Wolken",5,113,27.0,27.0,6.5
-2026-05-27,Ersteintritte,Mostelberg,344,358.0,2026-11-29 10:15:23.926666700+00:00,24,20,"Klar, vereinzelt Cirrus-Wolken",0,0,-14.0,14.0,-3.9
-2026-05-28,Ersteintritte,Mostelberg,434,843.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",9,638,-409.0,409.0,-48.5
-2026-05-29,Ersteintritte,Mostelberg,621,462.0,2026-11-29 10:15:23.926666700+00:00,24,16,"Klar, wolkenlos",7,125,159.0,159.0,34.4
-2026-05-30,Ersteintritte,Mostelberg,577,771.0,2026-11-29 10:15:23.926666700+00:00,25,17,Klar mit Cirrus-Wolken,19,42,-194.0,194.0,-25.2
-2026-05-31,Ersteintritte,Mostelberg,497,784.0,2026-11-29 10:15:23.926666700+00:00,24,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,45,-287.0,287.0,-36.6
-2026-06-01,Ersteintritte,Mostelberg,386,302.0,2026-11-29 10:15:23.926666700+00:00,18,13,Wechselnd bewölkt,6,112,84.0,84.0,27.8
-2026-06-02,Ersteintritte,Mostelberg,185,318.0,2026-11-29 10:15:23.926666700+00:00,19,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,7,199,-133.0,133.0,-41.8
-2026-06-03,Ersteintritte,Mostelberg,80,110.0,2026-11-29 10:15:23.926666700+00:00,14,10,"Klar, aber dunstig mit einigen Cirrus-Wolken",5,259,-30.0,30.0,-27.3
-2026-06-04,Ersteintritte,Mostelberg,344,623.0,2026-11-29 10:15:23.926666700+00:00,18,9,"Klar, aber dunstig mit einigen Cirrus-Wolken",4,52,-279.0,279.0,-44.8
-2026-06-05,Ersteintritte,Mostelberg,160,233.0,2026-11-29 10:15:23.926666700+00:00,12,7,Nebel/niedere Schichtwolken,0,0,-73.0,73.0,-31.3
-2026-06-06,Ersteintritte,Mostelberg,334,1003.0,2026-11-29 10:15:23.926666700+00:00,16,10,Nebel/niedere Schichtwolken,5,16,-669.0,669.0,-66.7
-2026-06-07,Ersteintritte,Mostelberg,441,1645.0,2026-11-29 10:15:23.926666700+00:00,17,12,Klar mit Cirrus-Wolken,10,116,-1204.0,1204.0,-73.2
-2026-06-08,Ersteintritte,Mostelberg,458,433.0,2026-11-29 10:15:23.926666700+00:00,22,14,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,110,25.0,25.0,5.8
-2026-06-09,Ersteintritte,Mostelberg,141,64.0,2026-11-29 10:15:23.926666700+00:00,14,10,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,110,77.0,77.0,120.3
-2026-06-10,Ersteintritte,Mostelberg,145,110.0,2026-11-29 10:15:23.926666700+00:00,11,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",5,96,35.0,35.0,31.8
-2026-06-11,Ersteintritte,Mostelberg,310,261.0,2026-11-29 10:15:23.926666700+00:00,12,7,Nebel/niedere Schichtwolken,2,52,49.0,49.0,18.8
-2026-06-12,Ersteintritte,Mostelberg,211,170.0,2026-11-29 10:15:23.926666700+00:00,13,9,Nebel/niedere Schichtwolken,2,37,41.0,41.0,24.1
-2026-06-13,Ersteintritte,Mostelberg,621,853.0,2026-11-29 10:15:23.926666700+00:00,22,13,"Klar, vereinzelt Cirrus-Wolken",3,24,-232.0,232.0,-27.2
-2026-06-14,Ersteintritte,Mostelberg,782,1591.0,2026-11-29 10:15:23.926666700+00:00,20,15,"Klar, vereinzelt Cirrus-Wolken",7,62,-809.0,809.0,-50.8
-2026-06-15,Ersteintritte,Mostelberg,440,749.0,2026-11-29 10:15:23.926666700+00:00,19,11,"Klar, vereinzelt Cirrus-Wolken",15,431,-309.0,309.0,-41.3
-2026-06-16,Ersteintritte,Mostelberg,458,883.0,2026-11-29 10:15:23.926666700+00:00,23,14,Klar mit Cirrus-Wolken,23,563,-425.0,425.0,-48.1
-2026-06-17,Ersteintritte,Mostelberg,399,525.0,2026-11-29 10:15:23.926666700+00:00,24,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,25,-126.0,126.0,-24.0
-2026-06-18,Ersteintritte,Mostelberg,452,818.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",19,479,-366.0,366.0,-44.7
-2026-06-19,Ersteintritte,Mostelberg,356,428.0,2026-11-29 10:15:23.926666700+00:00,28,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,9,177,-72.0,72.0,-16.8
-2026-06-20,Ersteintritte,Mostelberg,571,599.0,2026-11-29 10:15:23.926666700+00:00,27,20,"Klar, vereinzelt Cirrus-Wolken",3,52,-28.0,28.0,-4.7
-2026-06-21,Ersteintritte,Mostelberg,592,949.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",7,95,-357.0,357.0,-37.6
-2026-06-22,Ersteintritte,Mostelberg,455,479.0,2026-11-29 10:15:23.926666700+00:00,28,22,"Klar, vereinzelt Cirrus-Wolken",11,218,-24.0,24.0,-5.0
-2026-06-23,Ersteintritte,Mostelberg,490,543.0,2026-11-29 10:15:23.926666700+00:00,28,23,"Klar, vereinzelt Cirrus-Wolken",11,281,-53.0,53.0,-9.8
-2026-06-24,Ersteintritte,Mostelberg,427,322.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",2,79,105.0,105.0,32.6
-2026-06-25,Ersteintritte,Mostelberg,552,579.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",10,283,-27.0,27.0,-4.7
-2026-06-26,Ersteintritte,Mostelberg,453,247.0,2026-11-29 10:15:23.926666700+00:00,29,23,"Klar, vereinzelt Cirrus-Wolken",1,22,206.0,206.0,83.4
-2026-06-27,Ersteintritte,Mostelberg,491,577.0,2026-11-29 10:15:23.926666700+00:00,30,24,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,32,165,-86.0,86.0,-14.9
-2026-06-28,Ersteintritte,Mostelberg,456,686.0,2026-11-29 10:15:23.926666700+00:00,29,25,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,15,-230.0,230.0,-33.5
-2026-06-29,Ersteintritte,Mostelberg,260,318.0,2026-11-29 10:15:23.926666700+00:00,25,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,144,-58.0,58.0,-18.2
-2026-06-30,Ersteintritte,Mostelberg,469,321.0,2026-11-29 10:15:23.926666700+00:00,24,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,80,148.0,148.0,46.1
-2026-07-01,Ersteintritte,Mostelberg,318,96.0,2026-11-29 10:15:23.926666700+00:00,18,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,29,222.0,222.0,231.2
-2026-07-02,Ersteintritte,Mostelberg,395,423.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit Cirrus-Wolken,4,86,-28.0,28.0,-6.6
-2026-07-03,Ersteintritte,Mostelberg,359,342.0,2026-11-29 10:15:23.926666700+00:00,20,15,Wechselnd bewölkt,3,163,17.0,17.0,5.0
-2026-07-04,Ersteintritte,Mostelberg,719,936.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",1,10,-217.0,217.0,-23.2
-2026-07-05,Ersteintritte,Mostelberg,728,1199.0,2026-11-29 10:15:23.926666700+00:00,24,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,26,-471.0,471.0,-39.3
-2026-07-06,Ersteintritte,Mostelberg,264,487.0,2026-11-29 10:15:23.926666700+00:00,24,16,Klar mit Cirrus-Wolken,4,55,-223.0,223.0,-45.8
-2026-07-07,Ersteintritte,Mostelberg,370,572.0,2026-11-29 10:15:23.926666700+00:00,27,18,"Klar, vereinzelt Cirrus-Wolken",5,106,-202.0,202.0,-35.3
-2026-07-08,Ersteintritte,Mostelberg,329,580.0,2026-11-29 10:15:23.926666700+00:00,25,20,Klar mit Cirrus-Wolken,0,0,-251.0,251.0,-43.3
-2026-07-09,Ersteintritte,Mostelberg,423,546.0,2026-11-29 10:15:23.926666700+00:00,25,17,"Klar, vereinzelt Cirrus-Wolken",4,54,-123.0,123.0,-22.5
-2026-07-10,Ersteintritte,Mostelberg,610,537.0,2026-11-29 10:15:23.926666700+00:00,27,18,"Klar, vereinzelt Cirrus-Wolken",1,11,73.0,73.0,13.6
-2026-07-11,Ersteintritte,Mostelberg,585,798.0,2026-11-29 10:15:23.926666700+00:00,27,20,"Klar, vereinzelt Cirrus-Wolken",7,61,-213.0,213.0,-26.7
-2026-07-12,Ersteintritte,Mostelberg,797,1057.0,2026-11-29 10:15:23.926666700+00:00,26,20,"Klar, wolkenlos",5,40,-260.0,260.0,-24.6
-2026-07-13,Ersteintritte,Mostelberg,515,765.0,2026-11-29 10:15:23.926666700+00:00,28,19,Klar mit Cirrus-Wolken,3,157,-250.0,250.0,-32.7
-2026-07-14,Ersteintritte,Mostelberg,505,615.0,2026-11-29 10:15:23.926666700+00:00,27,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,49,-110.0,110.0,-17.9
-2026-07-15,Ersteintritte,Mostelberg,393,350.0,2026-11-29 10:15:23.926666700+00:00,25,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,43.0,43.0,12.3
-2026-07-16,Ersteintritte,Mostelberg,523,834.0,2026-11-29 10:15:23.926666700+00:00,26,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,83,-311.0,311.0,-37.3
-2026-07-17,Ersteintritte,Mostelberg,320,350.0,2026-11-29 10:15:23.926666700+00:00,23,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-30.0,30.0,-8.6
-2026-07-18,Ersteintritte,Mostelberg,489,513.0,2026-11-29 10:15:23.926666700+00:00,21,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,10,-24.0,24.0,-4.7
-2026-07-19,Ersteintritte,Mostelberg,498,755.0,2026-11-29 10:15:23.926666700+00:00,19,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,8,-257.0,257.0,-34.0
-2026-07-20,Ersteintritte,Mostelberg,423,816.0,2026-11-29 10:15:23.926666700+00:00,21,13,Klar mit Cirrus-Wolken,1,26,-393.0,393.0,-48.2
-2026-07-21,Ersteintritte,Mostelberg,617,961.0,2026-11-29 10:15:23.926666700+00:00,19,12,Klar mit Cirrus-Wolken,2,39,-344.0,344.0,-35.8
-2026-07-22,Ersteintritte,Mostelberg,528,1064.0,2026-11-29 10:15:23.926666700+00:00,21,12,"Klar, vereinzelt Cirrus-Wolken",2,55,-536.0,536.0,-50.4
-2026-07-23,Ersteintritte,Mostelberg,534,941.0,2026-11-29 10:15:23.926666700+00:00,20,14,"Klar, vereinzelt Cirrus-Wolken",1,3,-407.0,407.0,-43.3
-2026-07-24,Ersteintritte,Mostelberg,581,1028.0,2026-11-29 10:15:23.926666700+00:00,22,12,"Klar, vereinzelt Cirrus-Wolken",1,30,-447.0,447.0,-43.5
-2026-07-25,Ersteintritte,Mostelberg,486,1244.0,2026-11-29 10:15:23.926666700+00:00,26,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,31,-758.0,758.0,-60.9
-2026-07-26,Ersteintritte,Mostelberg,414,631.0,2026-11-29 10:15:23.926666700+00:00,19,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,20,-217.0,217.0,-34.4
-2026-07-27,Ersteintritte,Mostelberg,292,651.0,2026-11-29 10:15:23.926666700+00:00,20,17,Nebel/niedere Schichtwolken,1,2,-359.0,359.0,-55.1
-2026-07-28,Ersteintritte,Mostelberg,696,1172.0,2026-11-29 10:15:23.926666700+00:00,26,15,"Klar, vereinzelt Cirrus-Wolken",2,7,-476.0,476.0,-40.6
-2026-07-29,Ersteintritte,Mostelberg,635,971.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",1,30,-336.0,336.0,-34.6
-2026-07-30,Ersteintritte,Mostelberg,650,743.0,2026-11-29 10:15:23.926666700+00:00,31,22,"Klar, vereinzelt Cirrus-Wolken",2,16,-93.0,93.0,-12.5
-2026-07-31,Ersteintritte,Mostelberg,564,588.0,2026-11-29 10:15:23.926666700+00:00,30,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,1,-24.0,24.0,-4.1
-2026-08-01,Ersteintritte,Mostelberg,432,794.0,2026-11-29 10:15:23.926666700+00:00,23,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,16,88,-362.0,362.0,-45.6
-2026-08-02,Ersteintritte,Mostelberg,692,1284.0,2026-11-29 10:15:23.926666700+00:00,26,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,17,-592.0,592.0,-46.1
-2026-08-03,Ersteintritte,Mostelberg,429,695.0,2026-11-29 10:15:23.926666700+00:00,30,24,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-266.0,266.0,-38.3
-2026-08-04,Ersteintritte,Mostelberg,810,858.0,2026-11-29 10:15:23.926666700+00:00,29,23,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,51,-48.0,48.0,-5.6
-2026-08-05,Ersteintritte,Mostelberg,333,854.0,2026-11-29 10:15:23.926666700+00:00,24,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,120,-521.0,521.0,-61.0
-2026-08-06,Ersteintritte,Mostelberg,535,904.0,2026-11-29 10:15:23.926666700+00:00,22,19,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,2,-369.0,369.0,-40.8
-2026-08-07,Ersteintritte,Mostelberg,556,1031.0,2026-11-29 10:15:23.926666700+00:00,22,16,"Klar, vereinzelt Cirrus-Wolken",3,37,-475.0,475.0,-46.1
-2026-08-08,Ersteintritte,Mostelberg,755,1107.0,2026-11-29 10:15:23.926666700+00:00,25,17,"Klar, vereinzelt Cirrus-Wolken",5,33,-352.0,352.0,-31.8
-2026-08-09,Ersteintritte,Mostelberg,739,1302.0,2026-11-29 10:15:23.926666700+00:00,29,21,"Klar, vereinzelt Cirrus-Wolken",7,56,-563.0,563.0,-43.2
-2026-08-10,Ersteintritte,Mostelberg,444,514.0,2026-11-29 10:15:23.926666700+00:00,27,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,13,-70.0,70.0,-13.6
-2026-08-11,Ersteintritte,Mostelberg,565,742.0,2026-11-29 10:15:23.926666700+00:00,26,19,"Klar, vereinzelt Cirrus-Wolken",1,40,-177.0,177.0,-23.9
-2026-08-12,Ersteintritte,Mostelberg,554,615.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",2,17,-61.0,61.0,-9.9
-2026-08-13,Ersteintritte,Mostelberg,627,680.0,2026-11-29 10:15:23.926666700+00:00,27,20,"Klar, wolkenlos",4,82,-53.0,53.0,-7.8
-2026-08-14,Ersteintritte,Mostelberg,577,792.0,2026-11-29 10:15:23.926666700+00:00,29,23,"Klar, wolkenlos",8,223,-215.0,215.0,-27.1
-2026-08-15,Ersteintritte,Mostelberg,562,1293.0,2026-11-29 10:15:23.926666700+00:00,28,22,"Klar, vereinzelt Cirrus-Wolken",6,150,-731.0,731.0,-56.5
-2026-08-16,Ersteintritte,Mostelberg,358,1241.0,2026-11-29 10:15:23.926666700+00:00,25,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,11,153,-883.0,883.0,-71.2
-2026-08-17,Ersteintritte,Mostelberg,149,57.0,2026-11-29 10:15:23.926666700+00:00,21,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,92.0,92.0,161.4
-2026-08-18,Ersteintritte,Mostelberg,318,462.0,2026-11-29 10:15:23.926666700+00:00,21,16,Nebel/niedere Schichtwolken,6,98,-144.0,144.0,-31.2
-2026-08-19,Ersteintritte,Mostelberg,553,663.0,2026-11-29 10:15:23.926666700+00:00,25,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,51,-110.0,110.0,-16.6
-2026-08-20,Ersteintritte,Mostelberg,313,191.0,2026-11-29 10:15:23.926666700+00:00,22,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,43,122.0,122.0,63.9
-2026-08-21,Ersteintritte,Mostelberg,190,129.0,2026-11-29 10:15:23.926666700+00:00,18,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,75,61.0,61.0,47.3
-2026-08-22,Ersteintritte,Mostelberg,286,883.0,2026-11-29 10:15:23.926666700+00:00,16,10,Nebel/niedere Schichtwolken,7,105,-597.0,597.0,-67.6
-2026-08-23,Ersteintritte,Mostelberg,905,2218.0,2026-11-29 10:15:23.926666700+00:00,19,11,"Klar, vereinzelt Cirrus-Wolken",6,173,-1313.0,1313.0,-59.2
-2026-08-24,Ersteintritte,Mostelberg,353,441.0,2026-11-29 10:15:23.926666700+00:00,23,13,"Klar, vereinzelt Cirrus-Wolken",2,39,-88.0,88.0,-20.0
-2026-08-25,Ersteintritte,Mostelberg,264,361.0,2026-11-29 10:15:23.926666700+00:00,21,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,129,-97.0,97.0,-26.9
-2026-08-26,Ersteintritte,Mostelberg,552,721.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",3,66,-169.0,169.0,-23.4
-2026-08-27,Ersteintritte,Mostelberg,437,574.0,2026-11-29 10:15:23.926666700+00:00,26,20,Klar mit Cirrus-Wolken,3,76,-137.0,137.0,-23.9
-2026-08-28,Ersteintritte,Mostelberg,167,134.0,2026-11-29 10:15:23.926666700+00:00,23,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,33.0,33.0,24.6
-2026-08-29,Ersteintritte,Mostelberg,531,1348.0,2026-11-29 10:15:23.926666700+00:00,19,13,Klar mit Cirrus-Wolken,9,201,-817.0,817.0,-60.6
-2026-08-30,Ersteintritte,Mostelberg,788,2085.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit Cirrus-Wolken,8,19,-1297.0,1297.0,-62.2
-2026-08-31,Ersteintritte,Mostelberg,298,279.0,2026-11-29 10:15:23.926666700+00:00,17,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,103,19.0,19.0,6.8
-2026-09-01,Ersteintritte,Mostelberg,463,751.0,2026-11-29 10:15:23.926666700+00:00,20,12,"Klar, vereinzelt Cirrus-Wolken",15,458,-288.0,288.0,-38.3
-2026-09-02,Ersteintritte,Mostelberg,387,577.0,2026-11-29 10:15:23.926666700+00:00,21,13,"Klar, vereinzelt Cirrus-Wolken",6,157,-190.0,190.0,-32.9
-2026-09-03,Ersteintritte,Mostelberg,404,711.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",10,286,-307.0,307.0,-43.2
-2026-09-04,Ersteintritte,Mostelberg,505,567.0,2026-11-29 10:15:23.926666700+00:00,25,16,"Klar, wolkenlos",6,104,-62.0,62.0,-10.9
-2026-09-05,Ersteintritte,Mostelberg,474,833.0,2026-11-29 10:15:23.926666700+00:00,20,16,Klar mit Cirrus-Wolken,4,122,-359.0,359.0,-43.1
-2026-09-06,Ersteintritte,Mostelberg,934,1987.0,2026-11-29 10:15:23.926666700+00:00,23,14,"Klar, vereinzelt Cirrus-Wolken",8,217,-1053.0,1053.0,-53.0
-2026-09-07,Ersteintritte,Mostelberg,276,269.0,2026-11-29 10:15:23.926666700+00:00,25,20,Klar mit Cirrus-Wolken,0,0,7.0,7.0,2.6
-2026-09-08,Ersteintritte,Mostelberg,487,516.0,2026-11-29 10:15:23.926666700+00:00,26,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,90,-29.0,29.0,-5.6
-2026-09-09,Ersteintritte,Mostelberg,171,100.0,2026-11-29 10:15:23.926666700+00:00,16,10,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,5,101,71.0,71.0,71.0
-2026-09-10,Ersteintritte,Mostelberg,135,292.0,2026-11-29 10:15:23.926666700+00:00,14,9,Klar mit Cirrus-Wolken,8,135,-157.0,157.0,-53.8
-2026-09-11,Ersteintritte,Mostelberg,378,360.0,2026-11-29 10:15:23.926666700+00:00,16,9,Klar mit Cirrus-Wolken,1,10,18.0,18.0,5.0
-2026-09-12,Ersteintritte,Mostelberg,627,1478.0,2026-11-29 10:15:23.926666700+00:00,18,10,"Klar, vereinzelt Cirrus-Wolken",11,295,-851.0,851.0,-57.6
-2026-09-13,Ersteintritte,Mostelberg,1114,2039.0,2026-11-29 10:15:23.926666700+00:00,20,13,Wechselnd bewölkt,11,63,-925.0,925.0,-45.4
-2026-09-14,Ersteintritte,Mostelberg,317,322.0,2026-11-29 10:15:23.926666700+00:00,18,12,Wechselnd bewölkt,0,0,-5.0,5.0,-1.6
-2026-09-15,Ersteintritte,Mostelberg,537,598.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",3,64,-61.0,61.0,-10.2
-2026-09-16,Ersteintritte,Mostelberg,194,134.0,2026-11-29 10:15:23.926666700+00:00,20,11,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,91,60.0,60.0,44.8
-2026-09-17,Ersteintritte,Mostelberg,273,294.0,2026-11-29 10:15:23.926666700+00:00,16,9,Nebel/niedere Schichtwolken,3,28,-21.0,21.0,-7.1
-2026-09-18,Ersteintritte,Mostelberg,201,341.0,2026-11-29 10:15:23.926666700+00:00,15,11,Klar mit Cirrus-Wolken,1,60,-140.0,140.0,-41.1
-2026-09-19,Ersteintritte,Mostelberg,767,1105.0,2026-11-29 10:15:23.926666700+00:00,17,10,"Klar, vereinzelt Cirrus-Wolken",9,83,-338.0,338.0,-30.6
-2026-09-20,Ersteintritte,Mostelberg,887,2155.0,2026-11-29 10:15:23.926666700+00:00,20,14,"Klar, vereinzelt Cirrus-Wolken",4,89,-1268.0,1268.0,-58.8
-2026-09-21,Ersteintritte,Mostelberg,278,286.0,2026-11-29 10:15:23.926666700+00:00,16,12,Klar mit Cirrus-Wolken,0,0,-8.0,8.0,-2.8
-2026-09-22,Ersteintritte,Mostelberg,460,592.0,2026-11-29 10:15:23.926666700+00:00,15,9,"Klar, vereinzelt Cirrus-Wolken",8,203,-132.0,132.0,-22.3
-2026-09-23,Ersteintritte,Mostelberg,523,795.0,2026-11-29 10:15:23.926666700+00:00,18,10,"Klar, wolkenlos",6,110,-272.0,272.0,-34.2
-2026-09-24,Ersteintritte,Mostelberg,233,488.0,2026-11-29 10:15:23.926666700+00:00,17,13,Klar mit Cirrus-Wolken,5,170,-255.0,255.0,-52.3
-2026-09-25,Ersteintritte,Mostelberg,395,505.0,2026-11-29 10:15:23.926666700+00:00,17,9,"Klar, vereinzelt Cirrus-Wolken",0,0,-110.0,110.0,-21.8
-2026-09-26,Ersteintritte,Mostelberg,724,1226.0,2026-11-29 10:15:23.926666700+00:00,20,14,"Klar, wolkenlos",6,93,-502.0,502.0,-40.9
-2026-09-27,Ersteintritte,Mostelberg,868,2032.0,2026-11-29 10:15:23.926666700+00:00,21,15,"Klar, wolkenlos",13,93,-1164.0,1164.0,-57.3
-2026-09-28,Ersteintritte,Mostelberg,491,878.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",1,23,-387.0,387.0,-44.1
-2026-09-29,Ersteintritte,Mostelberg,536,1006.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",1,19,-470.0,470.0,-46.7
-2026-09-30,Ersteintritte,Mostelberg,432,1007.0,2026-11-29 10:15:23.926666700+00:00,23,16,"Klar, vereinzelt Cirrus-Wolken",3,44,-575.0,575.0,-57.1
-2026-10-01,Ersteintritte,Mostelberg,405,398.0,2026-11-29 10:15:23.926666700+00:00,21,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,15,172,7.0,7.0,1.8
-2026-10-02,Ersteintritte,Mostelberg,381,348.0,2026-11-29 10:15:23.926666700+00:00,16,11,Nebel/niedere Schichtwolken,5,148,33.0,33.0,9.5
-2026-10-03,Ersteintritte,Mostelberg,714,1053.0,2026-11-29 10:15:23.926666700+00:00,18,11,"Klar, vereinzelt Cirrus-Wolken",26,98,-339.0,339.0,-32.2
-2026-10-04,Ersteintritte,Mostelberg,826,1379.0,2026-11-29 10:15:23.926666700+00:00,18,13,Klar mit Cirrus-Wolken,5,57,-553.0,553.0,-40.1
-2026-10-05,Ersteintritte,Mostelberg,382,528.0,2026-11-29 10:15:23.926666700+00:00,17,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,1,-146.0,146.0,-27.7
-2026-10-06,Ersteintritte,Mostelberg,530,1068.0,2026-11-29 10:15:23.926666700+00:00,17,11,"Klar, vereinzelt Cirrus-Wolken",3,7,-538.0,538.0,-50.4
-2026-10-07,Ersteintritte,Mostelberg,469,809.0,2026-11-29 10:15:23.926666700+00:00,19,14,Klar mit Cirrus-Wolken,1,1,-340.0,340.0,-42.0
-2026-10-08,Ersteintritte,Mostelberg,151,20.0,2026-11-29 10:15:23.926666700+00:00,14,7,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,0,0,131.0,131.0,655.0
-2026-10-09,Ersteintritte,Mostelberg,208,273.0,2026-11-29 10:15:23.926666700+00:00,9,6,Klar mit einigen niederen Wolken,5,23,-65.0,65.0,-23.8
-2026-10-10,Ersteintritte,Mostelberg,168,101.0,2026-11-29 10:15:23.926666700+00:00,10,8,"Klar, aber dunstig mit einigen Cirrus-Wolken",9,28,67.0,67.0,66.3
-2026-10-11,Ersteintritte,Mostelberg,263,610.0,2026-11-29 10:15:23.926666700+00:00,9,6,Nebel/niedere Schichtwolken,7,48,-347.0,347.0,-56.9
-2026-10-12,Ersteintritte,Mostelberg,452,488.0,2026-11-29 10:15:23.926666700+00:00,12,6,"Klar, vereinzelt Cirrus-Wolken",1,3,-36.0,36.0,-7.4
-2026-10-13,Ersteintritte,Mostelberg,333,563.0,2026-11-29 10:15:23.926666700+00:00,14,9,Nebel/niedere Schichtwolken,3,53,-230.0,230.0,-40.9
-2026-10-14,Ersteintritte,Mostelberg,538,478.0,2026-11-29 10:15:23.926666700+00:00,15,11,Klar mit Cirrus-Wolken,2,6,60.0,60.0,12.6
-2026-10-15,Ersteintritte,Mostelberg,524,718.0,2026-11-29 10:15:23.926666700+00:00,17,11,"Klar, vereinzelt Cirrus-Wolken",3,11,-194.0,194.0,-27.0
-2026-10-16,Ersteintritte,Mostelberg,372,919.0,2026-11-29 10:15:23.926666700+00:00,17,12,Klar mit Cirrus-Wolken,5,10,-547.0,547.0,-59.5
-2026-10-17,Ersteintritte,Mostelberg,190,228.0,2026-11-29 10:15:23.926666700+00:00,13,8,"Klar, aber dunstig mit einigen Cirrus-Wolken",8,42,-38.0,38.0,-16.7
-2026-10-18,Ersteintritte,Mostelberg,214,232.0,2026-11-29 10:15:23.926666700+00:00,10,7,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,7,42,-18.0,18.0,-7.8
-2026-10-19,Ersteintritte,Mostelberg,302,108.0,2026-11-29 10:15:23.926666700+00:00,14,8,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,194.0,194.0,179.6
-2026-10-20,Ersteintritte,Mostelberg,187,426.0,2026-11-29 10:15:23.926666700+00:00,16,12,Klar mit Cirrus-Wolken,4,132,-239.0,239.0,-56.1
-2026-10-21,Ersteintritte,Mostelberg,138,64.0,2026-11-29 10:15:23.926666700+00:00,8,5,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,1,23,74.0,74.0,115.6
-2026-10-22,Ersteintritte,Mostelberg,266,335.0,2026-11-29 10:15:23.926666700+00:00,7,2,"Klar, vereinzelt Cirrus-Wolken",4,58,-69.0,69.0,-20.6
-2026-10-23,Ersteintritte,Mostelberg,142,84.0,2026-11-29 10:15:23.926666700+00:00,10,5,Nebel/niedere Schichtwolken,0,0,58.0,58.0,69.0
-2026-10-24,Ersteintritte,Mostelberg,200,113.0,2026-11-29 10:15:23.926666700+00:00,3,2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,40,87.0,87.0,77.0
-2026-10-25,Ersteintritte,Mostelberg,333,92.0,2026-11-29 10:15:23.926666700+00:00,11,6,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,22,241.0,241.0,262.0
-2026-10-26,Ersteintritte,Mostelberg,148,163.0,2026-11-29 10:15:23.926666700+00:00,9,2,Klar mit Cirrus-Wolken,0,0,-15.0,15.0,-9.2
-2026-10-27,Ersteintritte,Mostelberg,408,434.0,2026-11-29 10:15:23.926666700+00:00,16,11,"Klar, vereinzelt Cirrus-Wolken",1,2,-26.0,26.0,-6.0
-2026-10-28,Ersteintritte,Mostelberg,141,47.0,2026-11-29 10:15:23.926666700+00:00,11,6,Nebel/niedere Schichtwolken,0,0,94.0,94.0,200.0
-2026-10-29,Ersteintritte,Mostelberg,157,133.0,2026-11-29 10:15:23.926666700+00:00,10,6,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,24.0,24.0,18.0
-2026-10-30,Ersteintritte,Mostelberg,166,156.0,2026-11-29 10:15:23.926666700+00:00,8,3,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,1,2,10.0,10.0,6.4
-2026-10-31,Ersteintritte,Mostelberg,187,334.0,2026-11-29 10:15:23.926666700+00:00,7,4,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,2,23,-147.0,147.0,-44.0
-2026-11-01,Ersteintritte,Mostelberg,260,714.0,2026-11-29 10:15:23.926666700+00:00,4,2,Klar mit Cirrus-Wolken,3,26,-454.0,454.0,-63.6
-2026-11-08,Ersteintritte,Mostelberg,0,730.0,2026-11-29 10:15:23.926666700+00:00,8,2,Klar mit Cirrus-Wolken,0,0,-730.0,730.0,-100.0
-2026-11-14,Ersteintritte,Mostelberg,0,332.0,2026-11-29 10:15:23.926666700+00:00,6,0,"Klar, vereinzelt Cirrus-Wolken",0,0,-332.0,332.0,-100.0
-2026-11-15,Ersteintritte,Mostelberg,479,219.0,2026-11-29 10:15:23.926666700+00:00,9,6,Wechselnd bewölkt,0,0,260.0,260.0,118.7
+﻿datum,bezeichnung,ort,prognose,tatsaechlicherWert,prognoseZeit,temperaturMax,temperaturMin,wetter,anzahlReservationen,anzahlReservationPersonen,fehler,abweichung_abs,abweichung_prozent,wochentag,wochenende,monat
+2024-09-02,Ersteintritte,Mostelberg,387,272.0,2026-11-29 10:15:23.926666700+00:00,20,15,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",3,75,115.0,115.0,42.3,Montag,False,9
+2024-09-03,Ersteintritte,Mostelberg,535,534.0,2026-11-29 10:15:23.926666700+00:00,21,13,Klar mit einigen niederen Wolken,12,318,1.0,1.0,0.2,Dienstag,False,9
+2024-09-04,Ersteintritte,Mostelberg,253,153.0,2026-11-29 10:15:23.926666700+00:00,18,13,"Leichter Regen, Gewitter möglich",1,15,100.0,100.0,65.4,Mittwoch,False,9
+2024-09-05,Ersteintritte,Mostelberg,211,473.0,2026-11-29 10:15:23.926666700+00:00,19,14,Bedeckt,7,276,-262.0,262.0,-55.4,Donnerstag,False,9
+2024-09-06,Ersteintritte,Mostelberg,594,375.0,2026-11-29 10:15:23.926666700+00:00,18,11,Wechselnd bewölkt,5,116,219.0,219.0,58.4,Freitag,False,9
+2024-09-07,Ersteintritte,Mostelberg,1609,1334.0,2026-11-29 10:15:23.926666700+00:00,21,11,"Klar, wolkenlos",9,120,275.0,275.0,20.6,Samstag,True,9
+2024-09-08,Ersteintritte,Mostelberg,327,616.0,2026-11-29 10:15:23.926666700+00:00,17,13,Teilweise bewölkt mit Cirrus-Wolken,6,119,-289.0,289.0,-46.9,Sonntag,True,9
+2024-09-09,Ersteintritte,Mostelberg,93,124.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt mit leichtem Regen,2,60,-31.0,31.0,-25.0,Montag,False,9
+2024-09-10,Ersteintritte,Mostelberg,200,166.0,2026-11-29 10:15:23.926666700+00:00,12,10,Überwiegend bewölkt,4,109,34.0,34.0,20.5,Dienstag,False,9
+2024-09-11,Ersteintritte,Mostelberg,122,127.0,2026-11-29 10:15:23.926666700+00:00,12,8,Bedeckt mit leichtem Regen,2,65,-5.0,5.0,-3.9,Mittwoch,False,9
+2024-09-12,Ersteintritte,Mostelberg,116,137.0,2026-11-29 10:15:23.926666700+00:00,6,4,Bedeckt mit leichtem Regen,4,101,-21.0,21.0,-15.3,Donnerstag,False,9
+2024-09-13,Ersteintritte,Mostelberg,86,113.0,2026-11-29 10:15:23.926666700+00:00,5,3,Bedeckt mit leichtem Regen,4,47,-27.0,27.0,-23.9,Freitag,False,9
+2024-09-14,Ersteintritte,Mostelberg,548,275.0,2026-11-29 10:15:23.926666700+00:00,6,4,Bedeckt,4,140,273.0,273.0,99.3,Samstag,True,9
+2024-09-15,Ersteintritte,Mostelberg,1333,1164.0,2026-11-29 10:15:23.926666700+00:00,8,3,Wechselnd bewölkt,4,118,169.0,169.0,14.5,Sonntag,True,9
+2024-09-16,Ersteintritte,Mostelberg,155,77.0,2026-11-29 10:15:23.926666700+00:00,8,2,Bedeckt mit leichtem Regen,2,50,78.0,78.0,101.3,Montag,False,9
+2024-09-17,Ersteintritte,Mostelberg,131,75.0,2026-11-29 10:15:23.926666700+00:00,11,6,Wechselnd bewölkt,0,0,56.0,56.0,74.7,Dienstag,False,9
+2024-09-18,Ersteintritte,Mostelberg,467,241.0,2026-11-29 10:15:23.926666700+00:00,13,5,Klar mit einigen niederen Wolken,2,53,226.0,226.0,93.8,Mittwoch,False,9
+2024-09-19,Ersteintritte,Mostelberg,398,353.0,2026-11-29 10:15:23.926666700+00:00,14,6,Wechselnd bewölkt,6,166,45.0,45.0,12.7,Donnerstag,False,9
+2024-09-20,Ersteintritte,Mostelberg,856,401.0,2026-11-29 10:15:23.926666700+00:00,16,7,Klar mit einigen niederen Wolken,2,46,455.0,455.0,113.5,Freitag,False,9
+2024-09-21,Ersteintritte,Mostelberg,1575,1231.0,2026-11-29 10:15:23.926666700+00:00,16,8,Klar mit Cirrus-Wolken,9,123,344.0,344.0,27.9,Samstag,True,9
+2024-09-22,Ersteintritte,Mostelberg,1480,1433.0,2026-11-29 10:15:23.926666700+00:00,16,9,Bedeckt,7,155,47.0,47.0,3.3,Sonntag,True,9
+2024-09-23,Ersteintritte,Mostelberg,125,84.0,2026-11-29 10:15:23.926666700+00:00,13,9,Bedeckt mit leichtem Regen,3,59,41.0,41.0,48.8,Montag,False,9
+2024-09-24,Ersteintritte,Mostelberg,149,154.0,2026-11-29 10:15:23.926666700+00:00,12,8,"Wechselhaft, Schauer möglich",4,92,-5.0,5.0,-3.2,Dienstag,False,9
+2024-09-25,Ersteintritte,Mostelberg,387,498.0,2026-11-29 10:15:23.926666700+00:00,14,5,Teilweise bewölkt mit Cirrus-Wolken,6,130,-111.0,111.0,-22.3,Mittwoch,False,9
+2024-09-26,Ersteintritte,Mostelberg,179,58.0,2026-11-29 10:15:23.926666700+00:00,13,11,Bedeckt mit leichtem Regen,1,23,121.0,121.0,208.6,Donnerstag,False,9
+2024-09-27,Ersteintritte,Mostelberg,201,204.0,2026-11-29 10:15:23.926666700+00:00,12,7,Bedeckt mit leichtem Regen,5,98,-3.0,3.0,-1.5,Freitag,False,9
+2024-09-28,Ersteintritte,Mostelberg,470,99.0,2026-11-29 10:15:23.926666700+00:00,6,4,Bedeckt mit leichtem Regen,1,20,371.0,371.0,374.7,Samstag,True,9
+2024-09-29,Ersteintritte,Mostelberg,1708,1226.0,2026-11-29 10:15:23.926666700+00:00,9,1,Teilweise bewölkt mit Cirrus-Wolken,6,42,482.0,482.0,39.3,Sonntag,True,9
+2024-09-30,Ersteintritte,Mostelberg,171,391.0,2026-11-29 10:15:23.926666700+00:00,12,6,Wechselnd bewölkt,0,0,-220.0,220.0,-56.3,Montag,False,9
+2024-10-01,Ersteintritte,Mostelberg,105,115.0,2026-11-29 10:15:23.926666700+00:00,9,7,Bedeckt mit leichtem Regen,3,103,-10.0,10.0,-8.7,Dienstag,False,10
+2024-10-02,Ersteintritte,Mostelberg,206,83.0,2026-11-29 10:15:23.926666700+00:00,9,6,Überwiegend bewölkt,1,15,123.0,123.0,148.2,Mittwoch,False,10
+2024-10-03,Ersteintritte,Mostelberg,155,104.0,2026-11-29 10:15:23.926666700+00:00,7,3,Bedeckt,2,30,51.0,51.0,49.0,Donnerstag,False,10
+2024-10-04,Ersteintritte,Mostelberg,85,24.0,2026-11-29 10:15:23.926666700+00:00,4,3,Bedeckt mit leichtem Regen,1,2,61.0,61.0,254.2,Freitag,False,10
+2024-10-05,Ersteintritte,Mostelberg,373,475.0,2026-11-29 10:15:23.926666700+00:00,7,3,Überwiegend bewölkt,2,10,-102.0,102.0,-21.5,Samstag,True,10
+2024-10-06,Ersteintritte,Mostelberg,725,832.0,2026-11-29 10:15:23.926666700+00:00,11,1,Bedeckt,1,11,-107.0,107.0,-12.9,Sonntag,True,10
+2024-10-07,Ersteintritte,Mostelberg,416,690.0,2026-11-29 10:15:23.926666700+00:00,16,8,Teilweise bewölkt mit Cirrus-Wolken,0,0,-274.0,274.0,-39.7,Montag,False,10
+2024-10-08,Ersteintritte,Mostelberg,238,14.0,2026-11-29 10:15:23.926666700+00:00,11,8,Bedeckt mit leichtem Regen,0,0,224.0,224.0,1600.0,Dienstag,False,10
+2024-10-09,Ersteintritte,Mostelberg,533,782.0,2026-11-29 10:15:23.926666700+00:00,15,5,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,1,5,-249.0,249.0,-31.8,Mittwoch,False,10
+2024-10-10,Ersteintritte,Mostelberg,309,60.0,2026-11-29 10:15:23.926666700+00:00,14,9,Bedeckt mit leichtem Regen,0,0,249.0,249.0,415.0,Donnerstag,False,10
+2024-10-11,Ersteintritte,Mostelberg,803,210.0,2026-11-29 10:15:23.926666700+00:00,8,5,Wechselnd bewölkt,1,20,593.0,593.0,282.4,Freitag,False,10
+2024-10-12,Ersteintritte,Mostelberg,454,452.0,2026-11-29 10:15:23.926666700+00:00,12,2,Teilweise bewölkt mit Cirrus-Wolken,1,18,2.0,2.0,0.4,Samstag,True,10
+2024-10-13,Ersteintritte,Mostelberg,419,244.0,2026-11-29 10:15:23.926666700+00:00,12,9,Bedeckt mit leichtem Regen,1,13,175.0,175.0,71.7,Sonntag,True,10
+2024-10-14,Ersteintritte,Mostelberg,247,125.0,2026-11-29 10:15:23.926666700+00:00,12,6,Bedeckt,0,0,122.0,122.0,97.6,Montag,False,10
+2024-10-15,Ersteintritte,Mostelberg,233,264.0,2026-11-29 10:15:23.926666700+00:00,14,9,"Leichter Regen, Gewitter möglich",0,0,-31.0,31.0,-11.7,Dienstag,False,10
+2024-10-16,Ersteintritte,Mostelberg,475,450.0,2026-11-29 10:15:23.926666700+00:00,15,10,Bedeckt,1,36,25.0,25.0,5.6,Mittwoch,False,10
+2024-10-17,Ersteintritte,Mostelberg,385,621.0,2026-11-29 10:15:23.926666700+00:00,16,10,Teilweise bewölkt mit Cirrus-Wolken,0,0,-236.0,236.0,-38.0,Donnerstag,False,10
+2024-10-18,Ersteintritte,Mostelberg,124,125.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt,2,36,-1.0,1.0,-0.8,Freitag,False,10
+2024-10-19,Ersteintritte,Mostelberg,571,397.0,2026-11-29 10:15:23.926666700+00:00,10,5,Bedeckt,10,68,174.0,174.0,43.8,Samstag,True,10
+2024-10-20,Ersteintritte,Mostelberg,1129,1118.0,2026-11-29 10:15:23.926666700+00:00,12,7,Teilweise bewölkt mit Cirrus-Wolken,4,9,11.0,11.0,1.0,Sonntag,True,10
+2024-10-21,Ersteintritte,Mostelberg,385,539.0,2026-11-29 10:15:23.926666700+00:00,14,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,-154.0,154.0,-28.6,Montag,False,10
+2024-10-22,Ersteintritte,Mostelberg,118,73.0,2026-11-29 10:15:23.926666700+00:00,11,9,Bedeckt mit leichtem Regen,1,10,45.0,45.0,61.6,Dienstag,False,10
+2024-10-23,Ersteintritte,Mostelberg,163,55.0,2026-11-29 10:15:23.926666700+00:00,9,8,Bedeckt,0,0,108.0,108.0,196.4,Mittwoch,False,10
+2024-10-24,Ersteintritte,Mostelberg,350,226.0,2026-11-29 10:15:23.926666700+00:00,12,6,Klar mit einigen niederen Wolken,1,5,124.0,124.0,54.9,Donnerstag,False,10
+2024-10-25,Ersteintritte,Mostelberg,851,477.0,2026-11-29 10:15:23.926666700+00:00,13,6,"Klar, aber dunstig mit Cirrus-Wolken",2,44,374.0,374.0,78.4,Freitag,False,10
+2024-10-26,Ersteintritte,Mostelberg,475,817.0,2026-11-29 10:15:23.926666700+00:00,13,6,Bedeckt,2,6,-342.0,342.0,-41.9,Samstag,True,10
+2024-10-27,Ersteintritte,Mostelberg,775,1410.0,2026-11-29 10:15:23.926666700+00:00,13,8,Überwiegend bewölkt mit Cirrus-Wolken,2,16,-635.0,635.0,-45.0,Sonntag,True,10
+2024-10-28,Ersteintritte,Mostelberg,363,430.0,2026-11-29 10:15:23.926666700+00:00,11,6,"Klar, aber dunstig",0,0,-67.0,67.0,-15.6,Montag,False,10
+2024-10-29,Ersteintritte,Mostelberg,562,554.0,2026-11-29 10:15:23.926666700+00:00,11,6,"Klar, aber dunstig",0,0,8.0,8.0,1.4,Dienstag,False,10
+2024-10-30,Ersteintritte,Mostelberg,491,649.0,2026-11-29 10:15:23.926666700+00:00,11,5,"Klar, aber dunstig",0,0,-158.0,158.0,-24.3,Mittwoch,False,10
+2024-10-31,Ersteintritte,Mostelberg,372,681.0,2026-11-29 10:15:23.926666700+00:00,10,4,Klar mit einigen niederen Wolken,1,7,-309.0,309.0,-45.4,Donnerstag,False,10
+2024-11-01,Ersteintritte,Mostelberg,623,1634.0,2026-11-29 10:15:23.926666700+00:00,11,4,"Klar, wolkenlos",1,12,-1011.0,1011.0,-61.9,Freitag,False,11
+2024-11-02,Ersteintritte,Mostelberg,841,1498.0,2026-11-29 10:15:23.926666700+00:00,7,4,"Klar, aber dunstig",2,42,-657.0,657.0,-43.9,Samstag,True,11
+2024-11-03,Ersteintritte,Mostelberg,1261,2486.0,2026-11-29 10:15:23.926666700+00:00,9,2,Klar mit einigen niederen Wolken,3,15,-1225.0,1225.0,-49.3,Sonntag,True,11
+2024-11-30,Ersteintritte,Mostelberg,854,465.0,2026-11-29 10:15:23.926666700+00:00,3,-2,"Klar, wolkenlos",3,7,389.0,389.0,83.7,Samstag,True,11
+2024-12-01,Ersteintritte,Mostelberg,974,663.0,2026-11-29 10:15:23.926666700+00:00,4,-2,Wechselnd bewölkt,1,10,311.0,311.0,46.9,Sonntag,True,12
+2024-12-02,Ersteintritte,Mostelberg,55,43.0,2026-11-29 10:15:23.926666700+00:00,6,3,Bedeckt,0,0,12.0,12.0,27.9,Montag,False,12
+2024-12-03,Ersteintritte,Mostelberg,57,33.0,2026-11-29 10:15:23.926666700+00:00,1,-2,Bedeckt mit leichtem Schneefall,0,0,24.0,24.0,72.7,Dienstag,False,12
+2024-12-04,Ersteintritte,Mostelberg,154,52.0,2026-11-29 10:15:23.926666700+00:00,-2,-2,Überwiegend bewölkt,0,0,102.0,102.0,196.2,Mittwoch,False,12
+2024-12-05,Ersteintritte,Mostelberg,179,124.0,2026-11-29 10:15:23.926666700+00:00,1,-5,"Klar, aber dunstig",0,0,55.0,55.0,44.4,Donnerstag,False,12
+2024-12-06,Ersteintritte,Mostelberg,92,1.0,2026-11-29 10:15:23.926666700+00:00,4,0,Wechselhaft mit Schneeschauern,0,0,91.0,91.0,9100.0,Freitag,False,12
+2024-12-07,Ersteintritte,Mostelberg,282,181.0,2026-11-29 10:15:23.926666700+00:00,3,0,Bedeckt mit leichtem Regen,7,29,101.0,101.0,55.8,Samstag,True,12
+2024-12-08,Ersteintritte,Mostelberg,410,203.0,2026-11-29 10:15:23.926666700+00:00,0,-2,Bedeckt,1,5,207.0,207.0,102.0,Sonntag,True,12
+2024-12-09,Ersteintritte,Mostelberg,71,33.0,2026-11-29 10:15:23.926666700+00:00,-2,-3,Bedeckt mit leichtem Schneefall,0,0,38.0,38.0,115.2,Montag,False,12
+2024-12-10,Ersteintritte,Mostelberg,184,41.0,2026-11-29 10:15:23.926666700+00:00,-3,-4,Nebel/niedere Schichtwolken,0,0,143.0,143.0,348.8,Dienstag,False,12
+2024-12-11,Ersteintritte,Mostelberg,265,48.0,2026-11-29 10:15:23.926666700+00:00,-3,-6,Nebel/niedere Schichtwolken,0,0,217.0,217.0,452.1,Mittwoch,False,12
+2024-12-12,Ersteintritte,Mostelberg,254,74.0,2026-11-29 10:15:23.926666700+00:00,-2,-5,Klar mit einigen niederen Wolken,2,16,180.0,180.0,243.2,Donnerstag,False,12
+2024-12-13,Ersteintritte,Mostelberg,213,322.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",3,52,-109.0,109.0,-33.9,Freitag,False,12
+2024-12-14,Ersteintritte,Mostelberg,287,329.0,2026-11-29 10:15:23.926666700+00:00,0,-1,Bedeckt mit leichtem Schneefall,3,6,-42.0,42.0,-12.8,Samstag,True,12
+2024-12-15,Ersteintritte,Mostelberg,445,374.0,2026-11-29 10:15:23.926666700+00:00,-1,-2,Bedeckt mit leichtem Schneefall,0,0,71.0,71.0,19.0,Sonntag,True,12
+2024-12-16,Ersteintritte,Mostelberg,212,143.0,2026-11-29 10:15:23.926666700+00:00,2,-1,"Klar, aber dunstig",0,0,69.0,69.0,48.3,Montag,False,12
+2024-12-17,Ersteintritte,Mostelberg,178,130.0,2026-11-29 10:15:23.926666700+00:00,4,0,"Klar, wolkenlos",0,0,48.0,48.0,36.9,Dienstag,False,12
+2024-12-18,Ersteintritte,Mostelberg,116,130.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Überwiegend bewölkt, vereinzelt Cirrus-Wolken",0,0,-14.0,14.0,-10.8,Mittwoch,False,12
+2024-12-19,Ersteintritte,Mostelberg,68,39.0,2026-11-29 10:15:23.926666700+00:00,4,0,Bedeckt,1,1,29.0,29.0,74.4,Donnerstag,False,12
+2024-12-20,Ersteintritte,Mostelberg,199,92.0,2026-11-29 10:15:23.926666700+00:00,-3,-4,Bedeckt mit leichtem Schneefall,2,41,107.0,107.0,116.3,Freitag,False,12
+2024-12-21,Ersteintritte,Mostelberg,483,588.0,2026-11-29 10:15:23.926666700+00:00,0,-6,Wechselnd bewölkt,6,17,-105.0,105.0,-17.9,Samstag,True,12
+2024-12-22,Ersteintritte,Mostelberg,113,113.0,2026-11-29 10:15:23.926666700+00:00,2,-2,Bedeckt mit leichtem Schneefall,1,5,0.0,0.0,0.0,Sonntag,True,12
+2024-12-23,Ersteintritte,Mostelberg,689,212.0,2026-11-29 10:15:23.926666700+00:00,-3,-4,Bedeckt mit leichtem Schneefall,0,0,477.0,477.0,225.0,Montag,False,12
+2024-12-24,Ersteintritte,Mostelberg,746,281.0,2026-11-29 10:15:23.926666700+00:00,-3,-6,Bedeckt mit leichtem Schneefall,0,0,465.0,465.0,165.5,Dienstag,False,12
+2024-12-25,Ersteintritte,Mostelberg,1133,833.0,2026-11-29 10:15:23.926666700+00:00,-1,-6,"Klar, wolkenlos",1,4,300.0,300.0,36.0,Mittwoch,False,12
+2024-12-26,Ersteintritte,Mostelberg,1262,1868.0,2026-11-29 10:15:23.926666700+00:00,-2,-6,"Klar, wolkenlos",2,29,-606.0,606.0,-32.4,Donnerstag,False,12
+2024-12-27,Ersteintritte,Mostelberg,1307,1698.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",7,54,-391.0,391.0,-23.0,Freitag,False,12
+2024-12-28,Ersteintritte,Mostelberg,1748,2490.0,2026-11-29 10:15:23.926666700+00:00,1,-2,"Klar, wolkenlos",17,96,-742.0,742.0,-29.8,Samstag,True,12
+2024-12-29,Ersteintritte,Mostelberg,2257,2376.0,2026-11-29 10:15:23.926666700+00:00,1,-3,"Klar, wolkenlos",3,30,-119.0,119.0,-5.0,Sonntag,True,12
+2024-12-30,Ersteintritte,Mostelberg,1488,1683.0,2026-11-29 10:15:23.926666700+00:00,-1,-4,"Klar, wolkenlos",2,4,-195.0,195.0,-11.6,Montag,False,12
+2024-12-31,Ersteintritte,Mostelberg,2000,1278.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",10,44,722.0,722.0,56.5,Dienstag,False,12
+2025-01-01,Ersteintritte,Mostelberg,2531,1795.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Klar, wolkenlos",4,8,736.0,736.0,41.0,Mittwoch,False,1
+2025-01-02,Ersteintritte,Mostelberg,1134,746.0,2026-11-29 10:15:23.926666700+00:00,-1,-2,Bedeckt,0,0,388.0,388.0,52.0,Donnerstag,False,1
+2025-01-03,Ersteintritte,Mostelberg,947,675.0,2026-11-29 10:15:23.926666700+00:00,-5,-8,Bedeckt mit leichtem Schneefall,3,9,272.0,272.0,40.3,Freitag,False,1
+2025-01-04,Ersteintritte,Mostelberg,1811,1163.0,2026-11-29 10:15:23.926666700+00:00,-4,-11,Bedeckt,7,34,648.0,648.0,55.7,Samstag,True,1
+2025-01-05,Ersteintritte,Mostelberg,746,514.0,2026-11-29 10:15:23.926666700+00:00,4,1,Bedeckt mit leichtem Regen,1,7,232.0,232.0,45.1,Sonntag,True,1
+2025-01-06,Ersteintritte,Mostelberg,551,224.0,2026-11-29 10:15:23.926666700+00:00,2,-1,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,327.0,327.0,146.0,Montag,False,1
+2025-01-07,Ersteintritte,Mostelberg,378,129.0,2026-11-29 10:15:23.926666700+00:00,-1,-3,Wechselnd bewölkt,0,0,249.0,249.0,193.0,Dienstag,False,1
+2025-01-08,Ersteintritte,Mostelberg,158,49.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Bedeckt mit leichtem Regen,0,0,109.0,109.0,222.4,Mittwoch,False,1
+2025-01-09,Ersteintritte,Mostelberg,85,99.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Bedeckt mit leichtem Regen,1,20,-14.0,14.0,-14.1,Donnerstag,False,1
+2025-01-10,Ersteintritte,Mostelberg,243,115.0,2026-11-29 10:15:23.926666700+00:00,-3,-5,Bedeckt mit leichtem Schneefall,2,8,128.0,128.0,111.3,Freitag,False,1
+2025-01-11,Ersteintritte,Mostelberg,1943,1083.0,2026-11-29 10:15:23.926666700+00:00,-3,-7,Nebel/niedere Schichtwolken,13,155,860.0,860.0,79.4,Samstag,True,1
+2025-01-12,Ersteintritte,Mostelberg,2328,1506.0,2026-11-29 10:15:23.926666700+00:00,-5,-9,Wechselnd bewölkt,5,65,822.0,822.0,54.6,Sonntag,True,1
+2025-01-13,Ersteintritte,Mostelberg,529,259.0,2026-11-29 10:15:23.926666700+00:00,-6,-10,Klar mit einigen niederen Wolken,2,70,270.0,270.0,104.2,Montag,False,1
+2025-01-14,Ersteintritte,Mostelberg,623,364.0,2026-11-29 10:15:23.926666700+00:00,-3,-8,"Klar, wolkenlos",3,81,259.0,259.0,71.2,Dienstag,False,1
+2025-01-15,Ersteintritte,Mostelberg,768,560.0,2026-11-29 10:15:23.926666700+00:00,-1,-4,Überwiegend bewölkt,2,234,208.0,208.0,37.1,Mittwoch,False,1
+2025-01-16,Ersteintritte,Mostelberg,455,253.0,2026-11-29 10:15:23.926666700+00:00,-2,-6,"Klar, aber dunstig",3,79,202.0,202.0,79.8,Donnerstag,False,1
+2025-01-17,Ersteintritte,Mostelberg,535,342.0,2026-11-29 10:15:23.926666700+00:00,-2,-5,Klar mit einigen niederen Wolken,3,37,193.0,193.0,56.4,Freitag,False,1
+2025-01-18,Ersteintritte,Mostelberg,2188,1147.0,2026-11-29 10:15:23.926666700+00:00,3,-3,"Klar, wolkenlos",17,38,1041.0,1041.0,90.8,Samstag,True,1
+2025-01-19,Ersteintritte,Mostelberg,2461,1496.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Wechselnd bewölkt,3,4,965.0,965.0,64.5,Sonntag,True,1
+2025-01-20,Ersteintritte,Mostelberg,397,198.0,2026-11-29 10:15:23.926666700+00:00,5,0,Bedeckt,1,3,199.0,199.0,100.5,Montag,False,1
+2025-01-21,Ersteintritte,Mostelberg,872,341.0,2026-11-29 10:15:23.926666700+00:00,4,-1,"Klar, wolkenlos",1,44,531.0,531.0,155.7,Dienstag,False,1
+2025-01-22,Ersteintritte,Mostelberg,452,521.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Bedeckt,3,143,-69.0,69.0,-13.2,Mittwoch,False,1
+2025-01-23,Ersteintritte,Mostelberg,212,98.0,2026-11-29 10:15:23.926666700+00:00,3,1,Bedeckt mit leichtem Schneefall,3,25,114.0,114.0,116.3,Donnerstag,False,1
+2025-01-24,Ersteintritte,Mostelberg,255,184.0,2026-11-29 10:15:23.926666700+00:00,5,-2,Bedeckt,1,3,71.0,71.0,38.6,Freitag,False,1
+2025-01-25,Ersteintritte,Mostelberg,2131,1074.0,2026-11-29 10:15:23.926666700+00:00,5,2,Klar mit Cirrus-Wolken,15,155,1057.0,1057.0,98.4,Samstag,True,1
+2025-01-26,Ersteintritte,Mostelberg,1527,804.0,2026-11-29 10:15:23.926666700+00:00,3,0,Klar mit einigen niederen Wolken,5,45,723.0,723.0,89.9,Sonntag,True,1
+2025-01-27,Ersteintritte,Mostelberg,166,133.0,2026-11-29 10:15:23.926666700+00:00,5,2,Bedeckt,1,54,33.0,33.0,24.8,Montag,False,1
+2025-01-28,Ersteintritte,Mostelberg,438,117.0,2026-11-29 10:15:23.926666700+00:00,1,0,Bedeckt,1,53,321.0,321.0,274.4,Dienstag,False,1
+2025-01-29,Ersteintritte,Mostelberg,591,189.0,2026-11-29 10:15:23.926666700+00:00,2,-2,Wechselnd bewölkt,0,0,402.0,402.0,212.7,Mittwoch,False,1
+2025-01-30,Ersteintritte,Mostelberg,324,241.0,2026-11-29 10:15:23.926666700+00:00,3,-1,Bedeckt,3,23,83.0,83.0,34.4,Donnerstag,False,1
+2025-01-31,Ersteintritte,Mostelberg,161,138.0,2026-11-29 10:15:23.926666700+00:00,0,-1,Bedeckt mit leichtem Schneefall,3,26,23.0,23.0,16.7,Freitag,False,1
+2025-02-01,Ersteintritte,Mostelberg,1553,519.0,2026-11-29 10:15:23.926666700+00:00,-1,-3,Nebel/niedere Schichtwolken,18,66,1034.0,1034.0,199.2,Samstag,True,2
+2025-02-02,Ersteintritte,Mostelberg,1607,1830.0,2026-11-29 10:15:23.926666700+00:00,1,-3,Klar mit einigen niederen Wolken,2,2,-223.0,223.0,-12.2,Sonntag,True,2
+2025-02-03,Ersteintritte,Mostelberg,939,223.0,2026-11-29 10:15:23.926666700+00:00,1,-3,Klar mit einigen niederen Wolken,1,3,716.0,716.0,321.1,Montag,False,2
+2025-02-04,Ersteintritte,Mostelberg,1335,685.0,2026-11-29 10:15:23.926666700+00:00,1,-3,"Klar, vereinzelt Cirrus-Wolken",5,199,650.0,650.0,94.9,Dienstag,False,2
+2025-02-05,Ersteintritte,Mostelberg,1420,549.0,2026-11-29 10:15:23.926666700+00:00,0,-3,"Klar, wolkenlos",2,26,871.0,871.0,158.7,Mittwoch,False,2
+2025-02-06,Ersteintritte,Mostelberg,771,220.0,2026-11-29 10:15:23.926666700+00:00,-3,-6,Nebel/niedere Schichtwolken,3,57,551.0,551.0,250.5,Donnerstag,False,2
+2025-02-07,Ersteintritte,Mostelberg,588,330.0,2026-11-29 10:15:23.926666700+00:00,0,-4,Bedeckt,2,65,258.0,258.0,78.2,Freitag,False,2
+2025-02-08,Ersteintritte,Mostelberg,1235,808.0,2026-11-29 10:15:23.926666700+00:00,2,-3,Bedeckt,18,73,427.0,427.0,52.8,Samstag,True,2
+2025-02-09,Ersteintritte,Mostelberg,1456,680.0,2026-11-29 10:15:23.926666700+00:00,1,-2,Bedeckt,7,14,776.0,776.0,114.1,Sonntag,True,2
+2025-02-10,Ersteintritte,Mostelberg,467,174.0,2026-11-29 10:15:23.926666700+00:00,2,-1,Bedeckt,0,0,293.0,293.0,168.4,Montag,False,2
+2025-02-11,Ersteintritte,Mostelberg,772,249.0,2026-11-29 10:15:23.926666700+00:00,4,0,Bedeckt,1,24,523.0,523.0,210.0,Dienstag,False,2
+2025-02-12,Ersteintritte,Mostelberg,783,282.0,2026-11-29 10:15:23.926666700+00:00,4,0,Bedeckt,1,1,501.0,501.0,177.7,Mittwoch,False,2
+2025-02-13,Ersteintritte,Mostelberg,415,106.0,2026-11-29 10:15:23.926666700+00:00,1,-2,Bedeckt mit leichtem Schneefall,1,20,309.0,309.0,291.5,Donnerstag,False,2
+2025-02-14,Ersteintritte,Mostelberg,791,190.0,2026-11-29 10:15:23.926666700+00:00,-4,-7,Bedeckt mit leichtem Schneefall,0,0,601.0,601.0,316.3,Freitag,False,2
+2025-02-15,Ersteintritte,Mostelberg,1989,1179.0,2026-11-29 10:15:23.926666700+00:00,-4,-11,Klar mit einigen niederen Wolken,27,278,810.0,810.0,68.7,Samstag,True,2
+2025-02-16,Ersteintritte,Mostelberg,1330,1469.0,2026-11-29 10:15:23.926666700+00:00,0,-4,Überwiegend bewölkt,5,216,-139.0,139.0,-9.5,Sonntag,True,2
+2025-02-17,Ersteintritte,Mostelberg,841,215.0,2026-11-29 10:15:23.926666700+00:00,-2,-6,Klar mit einigen niederen Wolken,0,0,626.0,626.0,291.2,Montag,False,2
+2025-02-18,Ersteintritte,Mostelberg,979,401.0,2026-11-29 10:15:23.926666700+00:00,-1,-6,"Klar, aber dunstig",3,27,578.0,578.0,144.1,Dienstag,False,2
+2025-02-19,Ersteintritte,Mostelberg,693,389.0,2026-11-29 10:15:23.926666700+00:00,2,-5,Wechselnd bewölkt,3,47,304.0,304.0,78.1,Mittwoch,False,2
+2025-02-20,Ersteintritte,Mostelberg,557,145.0,2026-11-29 10:15:23.926666700+00:00,4,0,Wechselnd bewölkt,1,2,412.0,412.0,284.1,Donnerstag,False,2
+2025-02-21,Ersteintritte,Mostelberg,389,393.0,2026-11-29 10:15:23.926666700+00:00,5,1,"Klar, aber dunstig mit Cirrus-Wolken",1,4,-4.0,4.0,-1.0,Freitag,False,2
+2025-02-22,Ersteintritte,Mostelberg,658,667.0,2026-11-29 10:15:23.926666700+00:00,6,1,Bedeckt,12,53,-9.0,9.0,-1.3,Samstag,True,2
+2025-02-23,Ersteintritte,Mostelberg,846,346.0,2026-11-29 10:15:23.926666700+00:00,4,3,Wechselnd bewölkt,3,15,500.0,500.0,144.5,Sonntag,True,2
+2025-02-24,Ersteintritte,Mostelberg,261,142.0,2026-11-29 10:15:23.926666700+00:00,6,0,Bedeckt,1,20,119.0,119.0,83.8,Montag,False,2
+2025-02-25,Ersteintritte,Mostelberg,152,107.0,2026-11-29 10:15:23.926666700+00:00,4,2,Bedeckt,0,0,45.0,45.0,42.1,Dienstag,False,2
+2025-02-26,Ersteintritte,Mostelberg,153,79.0,2026-11-29 10:15:23.926666700+00:00,0,-2,Bedeckt mit leichtem Schneefall,1,1,74.0,74.0,93.7,Mittwoch,False,2
+2025-02-27,Ersteintritte,Mostelberg,253,84.0,2026-11-29 10:15:23.926666700+00:00,-1,-3,Bedeckt mit leichtem Schneefall,1,15,169.0,169.0,201.2,Donnerstag,False,2
+2025-02-28,Ersteintritte,Mostelberg,435,221.0,2026-11-29 10:15:23.926666700+00:00,0,-3,Wechselnd bewölkt,1,1,214.0,214.0,96.8,Freitag,False,2
+2025-03-01,Ersteintritte,Mostelberg,726,445.0,2026-11-29 10:15:23.926666700+00:00,0,-3,Wechselnd bewölkt,9,23,281.0,281.0,63.1,Samstag,True,3
+2025-03-02,Ersteintritte,Mostelberg,1384,696.0,2026-11-29 10:15:23.926666700+00:00,2,-4,Wechselnd bewölkt,4,9,688.0,688.0,98.9,Sonntag,True,3
+2025-03-03,Ersteintritte,Mostelberg,361,210.0,2026-11-29 10:15:23.926666700+00:00,5,-2,"Klar, wolkenlos",0,0,151.0,151.0,71.9,Montag,False,3
+2025-03-04,Ersteintritte,Mostelberg,299,230.0,2026-11-29 10:15:23.926666700+00:00,6,-1,Klar mit einigen niederen Wolken,1,3,69.0,69.0,30.0,Dienstag,False,3
+2025-03-05,Ersteintritte,Mostelberg,345,209.0,2026-11-29 10:15:23.926666700+00:00,8,-1,"Klar, wolkenlos",0,0,136.0,136.0,65.1,Mittwoch,False,3
+2025-03-06,Ersteintritte,Mostelberg,307,247.0,2026-11-29 10:15:23.926666700+00:00,8,0,"Klar, wolkenlos",2,16,60.0,60.0,24.3,Donnerstag,False,3
+2025-03-07,Ersteintritte,Mostelberg,286,248.0,2026-11-29 10:15:23.926666700+00:00,8,0,"Klar, wolkenlos",0,0,38.0,38.0,15.3,Freitag,False,3
+2025-03-08,Ersteintritte,Mostelberg,1172,692.0,2026-11-29 10:15:23.926666700+00:00,10,1,"Klar, wolkenlos",11,23,480.0,480.0,69.4,Samstag,True,3
+2025-03-09,Ersteintritte,Mostelberg,1174,657.0,2026-11-29 10:15:23.926666700+00:00,10,2,"Klar, wolkenlos",13,67,517.0,517.0,78.7,Sonntag,True,3
+2025-04-18,Ersteintritte,Mostelberg,204,315.0,2026-11-29 10:15:23.926666700+00:00,10,5,Bedeckt,0,0,-111.0,111.0,-35.2,Freitag,False,4
+2025-04-19,Ersteintritte,Mostelberg,468,1135.0,2026-11-29 10:15:23.926666700+00:00,14,2,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,-667.0,667.0,-58.8,Samstag,True,4
+2025-04-20,Ersteintritte,Mostelberg,413,333.0,2026-11-29 10:15:23.926666700+00:00,10,7,Teilweise bewölkt mit Cirrus-Wolken,11,36,80.0,80.0,24.0,Sonntag,True,4
+2025-04-21,Ersteintritte,Mostelberg,442,704.0,2026-11-29 10:15:23.926666700+00:00,10,3,Wechselnd bewölkt,5,54,-262.0,262.0,-37.2,Montag,False,4
+2025-04-22,Ersteintritte,Mostelberg,167,294.0,2026-11-29 10:15:23.926666700+00:00,11,4,Wechselnd bewölkt,1,2,-127.0,127.0,-43.2,Dienstag,False,4
+2025-04-23,Ersteintritte,Mostelberg,255,225.0,2026-11-29 10:15:23.926666700+00:00,11,6,Wechselnd bewölkt,0,0,30.0,30.0,13.3,Mittwoch,False,4
+2025-04-24,Ersteintritte,Mostelberg,114,56.0,2026-11-29 10:15:23.926666700+00:00,8,5,Bedeckt mit leichtem Regen,0,0,58.0,58.0,103.6,Donnerstag,False,4
+2025-04-25,Ersteintritte,Mostelberg,150,42.0,2026-11-29 10:15:23.926666700+00:00,7,4,Bedeckt mit leichtem Regen,0,0,108.0,108.0,257.1,Freitag,False,4
+2025-04-26,Ersteintritte,Mostelberg,458,384.0,2026-11-29 10:15:23.926666700+00:00,12,2,Wechselnd bewölkt,1,50,74.0,74.0,19.3,Samstag,True,4
+2025-04-27,Ersteintritte,Mostelberg,280,522.0,2026-11-29 10:15:23.926666700+00:00,13,5,Bedeckt,2,12,-242.0,242.0,-46.4,Sonntag,True,4
+2025-04-28,Ersteintritte,Mostelberg,181,324.0,2026-11-29 10:15:23.926666700+00:00,15,6,"Leichter Regen, Gewitter möglich",1,10,-143.0,143.0,-44.1,Montag,False,4
+2025-04-29,Ersteintritte,Mostelberg,283,396.0,2026-11-29 10:15:23.926666700+00:00,16,7,"Klar, wolkenlos",0,0,-113.0,113.0,-28.5,Dienstag,False,4
+2025-04-30,Ersteintritte,Mostelberg,296,448.0,2026-11-29 10:15:23.926666700+00:00,18,8,"Klar, wolkenlos",1,15,-152.0,152.0,-33.9,Mittwoch,False,4
+2025-05-01,Ersteintritte,Mostelberg,357,1376.0,2026-11-29 10:15:23.926666700+00:00,19,9,"Klar, wolkenlos",3,61,-1019.0,1019.0,-74.1,Donnerstag,False,5
+2025-05-02,Ersteintritte,Mostelberg,311,883.0,2026-11-29 10:15:23.926666700+00:00,21,10,"Klar, wolkenlos",0,0,-572.0,572.0,-64.8,Freitag,False,5
+2025-05-03,Ersteintritte,Mostelberg,541,300.0,2026-11-29 10:15:23.926666700+00:00,18,12,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",1,1,241.0,241.0,80.3,Samstag,True,5
+2025-05-04,Ersteintritte,Mostelberg,212,225.0,2026-11-29 10:15:23.926666700+00:00,13,10,"Leichter Regen, Gewitter möglich",1,3,-13.0,13.0,-5.8,Sonntag,True,5
+2025-05-05,Ersteintritte,Mostelberg,28,33.0,2026-11-29 10:15:23.926666700+00:00,5,4,Bedeckt mit leichtem Regen,1,18,-5.0,5.0,-15.2,Montag,False,5
+2025-05-06,Ersteintritte,Mostelberg,66,44.0,2026-11-29 10:15:23.926666700+00:00,6,3,Bedeckt mit leichtem Regen,1,25,22.0,22.0,50.0,Dienstag,False,5
+2025-05-07,Ersteintritte,Mostelberg,61,38.0,2026-11-29 10:15:23.926666700+00:00,7,2,Bedeckt mit leichtem Regen,1,23,23.0,23.0,60.5,Mittwoch,False,5
+2025-05-08,Ersteintritte,Mostelberg,175,78.0,2026-11-29 10:15:23.926666700+00:00,9,4,Bedeckt,1,20,97.0,97.0,124.4,Donnerstag,False,5
+2025-05-09,Ersteintritte,Mostelberg,162,40.0,2026-11-29 10:15:23.926666700+00:00,9,3,Bedeckt mit leichtem Regen,0,0,122.0,122.0,305.0,Freitag,False,5
+2025-05-10,Ersteintritte,Mostelberg,448,751.0,2026-11-29 10:15:23.926666700+00:00,13,3,Klar mit einigen niederen Wolken,0,0,-303.0,303.0,-40.3,Samstag,True,5
+2025-05-11,Ersteintritte,Mostelberg,765,1276.0,2026-11-29 10:15:23.926666700+00:00,14,5,"Klar, aber dunstig",5,28,-511.0,511.0,-40.0,Sonntag,True,5
+2025-05-12,Ersteintritte,Mostelberg,72,133.0,2026-11-29 10:15:23.926666700+00:00,12,7,Überwiegend bewölkt,1,41,-61.0,61.0,-45.9,Montag,False,5
+2025-05-13,Ersteintritte,Mostelberg,94,79.0,2026-11-29 10:15:23.926666700+00:00,12,8,Bedeckt,1,34,15.0,15.0,19.0,Dienstag,False,5
+2025-05-14,Ersteintritte,Mostelberg,218,297.0,2026-11-29 10:15:23.926666700+00:00,15,6,Klar mit einigen niederen Wolken,1,24,-79.0,79.0,-26.6,Mittwoch,False,5
+2025-05-15,Ersteintritte,Mostelberg,295,287.0,2026-11-29 10:15:23.926666700+00:00,14,7,Wechselnd bewölkt,5,120,8.0,8.0,2.8,Donnerstag,False,5
+2025-05-16,Ersteintritte,Mostelberg,319,247.0,2026-11-29 10:15:23.926666700+00:00,11,4,"Klar, wolkenlos",6,16,72.0,72.0,29.1,Freitag,False,5
+2025-05-17,Ersteintritte,Mostelberg,452,808.0,2026-11-29 10:15:23.926666700+00:00,13,6,Wechselnd bewölkt,5,107,-356.0,356.0,-44.1,Samstag,True,5
+2025-05-18,Ersteintritte,Mostelberg,1392,1426.0,2026-11-29 10:15:23.926666700+00:00,13,7,Wechselnd bewölkt,7,102,-34.0,34.0,-2.4,Sonntag,True,5
+2025-05-19,Ersteintritte,Mostelberg,552,318.0,2026-11-29 10:15:23.926666700+00:00,17,7,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,82,234.0,234.0,73.6,Montag,False,5
+2025-05-20,Ersteintritte,Mostelberg,192,293.0,2026-11-29 10:15:23.926666700+00:00,15,9,"Leichter Regen, Gewitter möglich",6,129,-101.0,101.0,-34.5,Dienstag,False,5
+2025-05-21,Ersteintritte,Mostelberg,157,45.0,2026-11-29 10:15:23.926666700+00:00,12,9,Bedeckt,0,0,112.0,112.0,248.9,Mittwoch,False,5
+2025-05-22,Ersteintritte,Mostelberg,180,55.0,2026-11-29 10:15:23.926666700+00:00,8,6,Bedeckt mit leichtem Regen,1,33,125.0,125.0,227.3,Donnerstag,False,5
+2025-05-23,Ersteintritte,Mostelberg,198,91.0,2026-11-29 10:15:23.926666700+00:00,8,4,Überwiegend bewölkt,1,4,107.0,107.0,117.6,Freitag,False,5
+2025-05-24,Ersteintritte,Mostelberg,359,582.0,2026-11-29 10:15:23.926666700+00:00,11,4,Überwiegend bewölkt,3,42,-223.0,223.0,-38.3,Samstag,True,5
+2025-05-25,Ersteintritte,Mostelberg,818,447.0,2026-11-29 10:15:23.926666700+00:00,13,6,Bedeckt,6,102,371.0,371.0,83.0,Sonntag,True,5
+2025-05-26,Ersteintritte,Mostelberg,223,91.0,2026-11-29 10:15:23.926666700+00:00,11,9,Bedeckt,1,10,132.0,132.0,145.1,Montag,False,5
+2025-05-27,Ersteintritte,Mostelberg,184,258.0,2026-11-29 10:15:23.926666700+00:00,12,8,Bedeckt,5,133,-74.0,74.0,-28.7,Dienstag,False,5
+2025-05-28,Ersteintritte,Mostelberg,167,114.0,2026-11-29 10:15:23.926666700+00:00,15,10,Bedeckt mit leichtem Regen,2,68,53.0,53.0,46.5,Mittwoch,False,5
+2025-05-29,Ersteintritte,Mostelberg,1350,864.0,2026-11-29 10:15:23.926666700+00:00,14,8,Wechselnd bewölkt,1,14,486.0,486.0,56.2,Donnerstag,False,5
+2025-05-30,Ersteintritte,Mostelberg,883,1432.0,2026-11-29 10:15:23.926666700+00:00,20,11,"Klar, wolkenlos",8,24,-549.0,549.0,-38.3,Freitag,False,5
+2025-05-31,Ersteintritte,Mostelberg,1102,1372.0,2026-11-29 10:15:23.926666700+00:00,23,18,Klar mit Cirrus-Wolken,3,13,-270.0,270.0,-19.7,Samstag,True,5
+2025-06-01,Ersteintritte,Mostelberg,997,717.0,2026-11-29 10:15:23.926666700+00:00,22,15,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",9,66,280.0,280.0,39.1,Sonntag,True,6
+2025-06-02,Ersteintritte,Mostelberg,246,75.0,2026-11-29 10:15:23.926666700+00:00,16,13,"Leichter Regen, Gewitter möglich",2,43,171.0,171.0,228.0,Montag,False,6
+2025-06-03,Ersteintritte,Mostelberg,305,135.0,2026-11-29 10:15:23.926666700+00:00,18,12,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",4,75,170.0,170.0,125.9,Dienstag,False,6
+2025-06-04,Ersteintritte,Mostelberg,225,118.0,2026-11-29 10:15:23.926666700+00:00,20,13,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",1,18,107.0,107.0,90.7,Mittwoch,False,6
+2025-06-05,Ersteintritte,Mostelberg,270,119.0,2026-11-29 10:15:23.926666700+00:00,14,11,Bedeckt,5,120,151.0,151.0,126.9,Donnerstag,False,6
+2025-06-06,Ersteintritte,Mostelberg,588,328.0,2026-11-29 10:15:23.926666700+00:00,19,14,Wechselnd bewölkt,8,196,260.0,260.0,79.3,Freitag,False,6
+2025-06-07,Ersteintritte,Mostelberg,385,118.0,2026-11-29 10:15:23.926666700+00:00,15,13,Bedeckt mit leichtem Regen,3,21,267.0,267.0,226.3,Samstag,True,6
+2025-06-08,Ersteintritte,Mostelberg,704,902.0,2026-11-29 10:15:23.926666700+00:00,12,10,Überwiegend bewölkt,6,38,-198.0,198.0,-22.0,Sonntag,True,6
+2025-06-09,Ersteintritte,Mostelberg,1113,2038.0,2026-11-29 10:15:23.926666700+00:00,16,7,Wechselnd bewölkt,3,50,-925.0,925.0,-45.4,Montag,False,6
+2025-06-10,Ersteintritte,Mostelberg,460,567.0,2026-11-29 10:15:23.926666700+00:00,20,13,"Klar, vereinzelt Cirrus-Wolken",7,180,-107.0,107.0,-18.9,Dienstag,False,6
+2025-06-11,Ersteintritte,Mostelberg,443,346.0,2026-11-29 10:15:23.926666700+00:00,21,13,Klar mit einigen niederen Wolken,2,67,97.0,97.0,28.0,Mittwoch,False,6
+2025-06-12,Ersteintritte,Mostelberg,575,774.0,2026-11-29 10:15:23.926666700+00:00,25,15,"Klar, wolkenlos",20,575,-199.0,199.0,-25.7,Donnerstag,False,6
+2025-06-13,Ersteintritte,Mostelberg,524,420.0,2026-11-29 10:15:23.926666700+00:00,27,21,"Klar, wolkenlos",10,167,104.0,104.0,24.8,Freitag,False,6
+2025-06-14,Ersteintritte,Mostelberg,620,698.0,2026-11-29 10:15:23.926666700+00:00,28,22,"Klar, wolkenlos",7,198,-78.0,78.0,-11.2,Samstag,True,6
+2025-06-15,Ersteintritte,Mostelberg,516,316.0,2026-11-29 10:15:23.926666700+00:00,26,16,Bedeckt,1,6,200.0,200.0,63.3,Sonntag,True,6
+2025-06-16,Ersteintritte,Mostelberg,586,299.0,2026-11-29 10:15:23.926666700+00:00,16,15,Wechselnd bewölkt,5,191,287.0,287.0,96.0,Montag,False,6
+2025-06-17,Ersteintritte,Mostelberg,535,546.0,2026-11-29 10:15:23.926666700+00:00,20,11,"Klar, wolkenlos",10,212,-11.0,11.0,-2.0,Dienstag,False,6
+2025-06-18,Ersteintritte,Mostelberg,493,383.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,4,86,110.0,110.0,28.7,Mittwoch,False,6
+2025-06-19,Ersteintritte,Mostelberg,1031,880.0,2026-11-29 10:15:23.926666700+00:00,23,17,Klar mit einigen niederen Wolken,11,176,151.0,151.0,17.2,Donnerstag,False,6
+2025-06-20,Ersteintritte,Mostelberg,398,471.0,2026-11-29 10:15:23.926666700+00:00,23,16,Klar mit einigen niederen Wolken,5,93,-73.0,73.0,-15.5,Freitag,False,6
+2025-06-21,Ersteintritte,Mostelberg,858,784.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, wolkenlos",5,85,74.0,74.0,9.4,Samstag,True,6
+2025-06-22,Ersteintritte,Mostelberg,1583,839.0,2026-11-29 10:15:23.926666700+00:00,25,19,"Klar, wolkenlos",2,5,744.0,744.0,88.7,Sonntag,True,6
+2025-06-23,Ersteintritte,Mostelberg,482,299.0,2026-11-29 10:15:23.926666700+00:00,25,18,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",7,162,183.0,183.0,61.2,Montag,False,6
+2025-06-24,Ersteintritte,Mostelberg,472,740.0,2026-11-29 10:15:23.926666700+00:00,23,16,"Klar, wolkenlos",19,486,-268.0,268.0,-36.2,Dienstag,False,6
+2025-06-25,Ersteintritte,Mostelberg,325,430.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",6,191,-105.0,105.0,-24.4,Mittwoch,False,6
+2025-06-26,Ersteintritte,Mostelberg,278,127.0,2026-11-29 10:15:23.926666700+00:00,24,17,Bedeckt,4,89,151.0,151.0,118.9,Donnerstag,False,6
+2025-06-27,Ersteintritte,Mostelberg,366,288.0,2026-11-29 10:15:23.926666700+00:00,21,16,Wechselnd bewölkt,11,60,78.0,78.0,27.1,Freitag,False,6
+2025-06-28,Ersteintritte,Mostelberg,929,625.0,2026-11-29 10:15:23.926666700+00:00,24,16,Klar mit einigen niederen Wolken,4,104,304.0,304.0,48.6,Samstag,True,6
+2025-06-29,Ersteintritte,Mostelberg,1269,888.0,2026-11-29 10:15:23.926666700+00:00,26,19,"Klar, wolkenlos",7,167,381.0,381.0,42.9,Sonntag,True,6
+2025-06-30,Ersteintritte,Mostelberg,538,390.0,2026-11-29 10:15:23.926666700+00:00,25,20,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,10,182,148.0,148.0,37.9,Montag,False,6
+2025-07-01,Ersteintritte,Mostelberg,911,486.0,2026-11-29 10:15:23.926666700+00:00,25,20,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",8,234,425.0,425.0,87.4,Dienstag,False,7
+2025-07-02,Ersteintritte,Mostelberg,565,231.0,2026-11-29 10:15:23.926666700+00:00,26,21,Klar mit einigen niederen Wolken,3,43,334.0,334.0,144.6,Mittwoch,False,7
+2025-07-03,Ersteintritte,Mostelberg,281,391.0,2026-11-29 10:15:23.926666700+00:00,23,20,"Leichter Regen, Gewitter möglich",24,238,-110.0,110.0,-28.1,Donnerstag,False,7
+2025-07-04,Ersteintritte,Mostelberg,490,259.0,2026-11-29 10:15:23.926666700+00:00,21,18,"Wechselhaft, vereinzelt Gewitter möglich",11,114,231.0,231.0,89.2,Freitag,False,7
+2025-07-05,Ersteintritte,Mostelberg,1055,1539.0,2026-11-29 10:15:23.926666700+00:00,22,17,Klar mit einigen niederen Wolken,4,81,-484.0,484.0,-31.4,Samstag,True,7
+2025-07-06,Ersteintritte,Mostelberg,1403,889.0,2026-11-29 10:15:23.926666700+00:00,21,14,Bedeckt,4,20,514.0,514.0,57.8,Sonntag,True,7
+2025-07-07,Ersteintritte,Mostelberg,196,63.0,2026-11-29 10:15:23.926666700+00:00,14,11,Bedeckt mit leichtem Regen,1,35,133.0,133.0,211.1,Montag,False,7
+2025-07-08,Ersteintritte,Mostelberg,135,43.0,2026-11-29 10:15:23.926666700+00:00,11,8,Bedeckt mit leichtem Regen,1,20,92.0,92.0,214.0,Dienstag,False,7
+2025-07-09,Ersteintritte,Mostelberg,569,645.0,2026-11-29 10:15:23.926666700+00:00,15,8,Wechselnd bewölkt,3,88,-76.0,76.0,-11.8,Mittwoch,False,7
+2025-07-10,Ersteintritte,Mostelberg,578,660.0,2026-11-29 10:15:23.926666700+00:00,17,9,Klar mit einigen niederen Wolken,3,49,-82.0,82.0,-12.4,Donnerstag,False,7
+2025-07-11,Ersteintritte,Mostelberg,715,551.0,2026-11-29 10:15:23.926666700+00:00,18,11,Wechselnd bewölkt,4,65,164.0,164.0,29.8,Freitag,False,7
+2025-07-12,Ersteintritte,Mostelberg,1146,888.0,2026-11-29 10:15:23.926666700+00:00,20,12,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,12,258.0,258.0,29.1,Samstag,True,7
+2025-07-13,Ersteintritte,Mostelberg,1047,1126.0,2026-11-29 10:15:23.926666700+00:00,21,16,"Leichter Regen, Gewitter möglich",3,130,-79.0,79.0,-7.0,Sonntag,True,7
+2025-07-14,Ersteintritte,Mostelberg,570,173.0,2026-11-29 10:15:23.926666700+00:00,21,16,"Leichter Regen, Gewitter möglich",1,14,397.0,397.0,229.5,Montag,False,7
+2025-07-15,Ersteintritte,Mostelberg,534,236.0,2026-11-29 10:15:23.926666700+00:00,20,17,Überwiegend bewölkt,1,16,298.0,298.0,126.3,Dienstag,False,7
+2025-07-16,Ersteintritte,Mostelberg,389,519.0,2026-11-29 10:15:23.926666700+00:00,16,14,Bedeckt mit leichtem Regen,3,87,-130.0,130.0,-25.0,Mittwoch,False,7
+2025-07-17,Ersteintritte,Mostelberg,468,591.0,2026-11-29 10:15:23.926666700+00:00,17,12,Wechselnd bewölkt,4,126,-123.0,123.0,-20.8,Donnerstag,False,7
+2025-07-18,Ersteintritte,Mostelberg,634,800.0,2026-11-29 10:15:23.926666700+00:00,22,12,Klar mit Cirrus-Wolken,3,43,-166.0,166.0,-20.8,Freitag,False,7
+2025-07-19,Ersteintritte,Mostelberg,784,591.0,2026-11-29 10:15:23.926666700+00:00,24,15,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,2,14,193.0,193.0,32.7,Samstag,True,7
+2025-07-20,Ersteintritte,Mostelberg,810,1034.0,2026-11-29 10:15:23.926666700+00:00,23,15,"Leichter Regen, Gewitter möglich",5,29,-224.0,224.0,-21.7,Sonntag,True,7
+2025-07-21,Ersteintritte,Mostelberg,412,112.0,2026-11-29 10:15:23.926666700+00:00,16,13,Bedeckt mit leichtem Regen,0,0,300.0,300.0,267.9,Montag,False,7
+2025-07-22,Ersteintritte,Mostelberg,570,816.0,2026-11-29 10:15:23.926666700+00:00,16,14,Wechselnd bewölkt,2,28,-246.0,246.0,-30.1,Dienstag,False,7
+2025-07-23,Ersteintritte,Mostelberg,520,776.0,2026-11-29 10:15:23.926666700+00:00,19,12,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",2,6,-256.0,256.0,-33.0,Mittwoch,False,7
+2025-07-24,Ersteintritte,Mostelberg,349,47.0,2026-11-29 10:15:23.926666700+00:00,14,12,"Leichter Regen, Gewitter möglich",0,0,302.0,302.0,642.6,Donnerstag,False,7
+2025-07-25,Ersteintritte,Mostelberg,446,153.0,2026-11-29 10:15:23.926666700+00:00,15,12,"Leichter Regen, Gewitter möglich",0,0,293.0,293.0,191.5,Freitag,False,7
+2025-07-26,Ersteintritte,Mostelberg,348,92.0,2026-11-29 10:15:23.926666700+00:00,13,11,"Leichter Regen, Gewitter möglich",1,2,256.0,256.0,278.3,Samstag,True,7
+2025-07-27,Ersteintritte,Mostelberg,398,218.0,2026-11-29 10:15:23.926666700+00:00,15,12,"Leichter Regen, Gewitter möglich",7,29,180.0,180.0,82.6,Sonntag,True,7
+2025-07-28,Ersteintritte,Mostelberg,256,7.0,2026-11-29 10:15:23.926666700+00:00,11,9,Bedeckt mit leichtem Regen,0,0,249.0,249.0,3557.1,Montag,False,7
+2025-07-29,Ersteintritte,Mostelberg,505,329.0,2026-11-29 10:15:23.926666700+00:00,14,9,"Wechselhaft, Schauer möglich",1,16,176.0,176.0,53.5,Dienstag,False,7
+2025-07-30,Ersteintritte,Mostelberg,446,591.0,2026-11-29 10:15:23.926666700+00:00,15,8,Bedeckt mit leichtem Regen,1,3,-145.0,145.0,-24.5,Mittwoch,False,7
+2025-07-31,Ersteintritte,Mostelberg,708,415.0,2026-11-29 10:15:23.926666700+00:00,17,11,"Überwiegend bewölkt, vereinzelt Cirrus-Wolken",0,0,293.0,293.0,70.6,Donnerstag,False,7
+2025-08-01,Ersteintritte,Mostelberg,865,577.0,2026-11-29 10:15:23.926666700+00:00,16,13,"Leichter Regen, Gewitter möglich",16,90,288.0,288.0,49.9,Freitag,False,8
+2025-08-02,Ersteintritte,Mostelberg,265,59.0,2026-11-29 10:15:23.926666700+00:00,12,10,"Leichter Regen, Gewitter möglich",2,15,206.0,206.0,349.2,Samstag,True,8
+2025-08-03,Ersteintritte,Mostelberg,378,653.0,2026-11-29 10:15:23.926666700+00:00,14,9,Bedeckt mit leichtem Regen,3,28,-275.0,275.0,-42.1,Sonntag,True,8
+2025-08-04,Ersteintritte,Mostelberg,678,433.0,2026-11-29 10:15:23.926666700+00:00,18,9,Bedeckt,1,2,245.0,245.0,56.6,Montag,False,8
+2025-08-05,Ersteintritte,Mostelberg,636,707.0,2026-11-29 10:15:23.926666700+00:00,23,15,Wechselnd bewölkt,1,14,-71.0,71.0,-10.0,Dienstag,False,8
+2025-08-06,Ersteintritte,Mostelberg,709,810.0,2026-11-29 10:15:23.926666700+00:00,18,12,Teilweise bewölkt mit Cirrus-Wolken,1,1,-101.0,101.0,-12.5,Mittwoch,False,8
+2025-08-07,Ersteintritte,Mostelberg,824,1034.0,2026-11-29 10:15:23.926666700+00:00,22,14,Wechselnd bewölkt,2,54,-210.0,210.0,-20.3,Donnerstag,False,8
+2025-08-08,Ersteintritte,Mostelberg,1198,756.0,2026-11-29 10:15:23.926666700+00:00,25,17,"Klar, wolkenlos",3,48,442.0,442.0,58.5,Freitag,False,8
+2025-08-09,Ersteintritte,Mostelberg,1247,875.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",1,2,372.0,372.0,42.5,Samstag,True,8
+2025-08-10,Ersteintritte,Mostelberg,1857,1092.0,2026-11-29 10:15:23.926666700+00:00,24,19,Klar mit einigen niederen Wolken,6,42,765.0,765.0,70.1,Sonntag,True,8
+2025-08-11,Ersteintritte,Mostelberg,704,456.0,2026-11-29 10:15:23.926666700+00:00,25,18,"Klar, wolkenlos",1,2,248.0,248.0,54.4,Montag,False,8
+2025-08-12,Ersteintritte,Mostelberg,840,516.0,2026-11-29 10:15:23.926666700+00:00,28,19,"Klar, wolkenlos",2,27,324.0,324.0,62.8,Dienstag,False,8
+2025-08-13,Ersteintritte,Mostelberg,951,511.0,2026-11-29 10:15:23.926666700+00:00,28,21,"Klar, wolkenlos",2,53,440.0,440.0,86.1,Mittwoch,False,8
+2025-08-14,Ersteintritte,Mostelberg,759,551.0,2026-11-29 10:15:23.926666700+00:00,27,21,Klar mit Cirrus-Wolken,3,59,208.0,208.0,37.7,Donnerstag,False,8
+2025-08-15,Ersteintritte,Mostelberg,898,753.0,2026-11-29 10:15:23.926666700+00:00,26,20,Klar mit einigen niederen Wolken,4,42,145.0,145.0,19.3,Freitag,False,8
+2025-08-16,Ersteintritte,Mostelberg,846,899.0,2026-11-29 10:15:23.926666700+00:00,23,18,"Leichter Regen, Gewitter möglich",6,115,-53.0,53.0,-5.9,Samstag,True,8
+2025-08-17,Ersteintritte,Mostelberg,1068,949.0,2026-11-29 10:15:23.926666700+00:00,19,17,"Wechselhaft, vereinzelt Gewitter möglich",3,8,119.0,119.0,12.5,Sonntag,True,8
+2025-08-18,Ersteintritte,Mostelberg,509,412.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit einigen niederen Wolken,1,17,97.0,97.0,23.5,Montag,False,8
+2025-08-19,Ersteintritte,Mostelberg,603,465.0,2026-11-29 10:15:23.926666700+00:00,23,16,Klar mit Cirrus-Wolken,2,79,138.0,138.0,29.7,Dienstag,False,8
+2025-08-20,Ersteintritte,Mostelberg,253,62.0,2026-11-29 10:15:23.926666700+00:00,16,14,"Leichter Regen, Gewitter möglich",0,0,191.0,191.0,308.1,Mittwoch,False,8
+2025-08-21,Ersteintritte,Mostelberg,143,47.0,2026-11-29 10:15:23.926666700+00:00,14,13,Überwiegend bewölkt mit Cirrus-Wolken,10,33,96.0,96.0,204.3,Donnerstag,False,8
+2025-08-22,Ersteintritte,Mostelberg,249,173.0,2026-11-29 10:15:23.926666700+00:00,16,13,Bedeckt mit leichtem Regen,12,42,76.0,76.0,43.9,Freitag,False,8
+2025-08-23,Ersteintritte,Mostelberg,760,810.0,2026-11-29 10:15:23.926666700+00:00,13,11,Wechselnd bewölkt,5,94,-50.0,50.0,-6.2,Samstag,True,8
+2025-08-24,Ersteintritte,Mostelberg,1294,2007.0,2026-11-29 10:15:23.926666700+00:00,16,9,Wechselnd bewölkt,4,35,-713.0,713.0,-35.5,Sonntag,True,8
+2025-08-25,Ersteintritte,Mostelberg,499,420.0,2026-11-29 10:15:23.926666700+00:00,19,10,"Klar, wolkenlos",1,20,79.0,79.0,18.8,Montag,False,8
+2025-08-26,Ersteintritte,Mostelberg,642,472.0,2026-11-29 10:15:23.926666700+00:00,22,13,"Klar, wolkenlos",6,99,170.0,170.0,36.0,Dienstag,False,8
+2025-08-27,Ersteintritte,Mostelberg,432,192.0,2026-11-29 10:15:23.926666700+00:00,21,16,"Leichter Regen, Gewitter möglich",0,0,240.0,240.0,125.0,Mittwoch,False,8
+2025-08-28,Ersteintritte,Mostelberg,219,67.0,2026-11-29 10:15:23.926666700+00:00,16,13,Bedeckt mit Regen,3,78,152.0,152.0,226.9,Donnerstag,False,8
+2025-08-29,Ersteintritte,Mostelberg,263,210.0,2026-11-29 10:15:23.926666700+00:00,15,11,"Leichter Regen, Gewitter möglich",3,45,53.0,53.0,25.2,Freitag,False,8
+2025-08-30,Ersteintritte,Mostelberg,478,464.0,2026-11-29 10:15:23.926666700+00:00,13,10,"Wechselhaft, Schauer möglich",4,87,14.0,14.0,3.0,Samstag,True,8
+2025-08-31,Ersteintritte,Mostelberg,1830,1857.0,2026-11-29 10:15:23.926666700+00:00,19,9,Klar mit einigen niederen Wolken,7,84,-27.0,27.0,-1.5,Sonntag,True,8
+2025-09-01,Ersteintritte,Mostelberg,205,49.0,2026-11-29 10:15:23.926666700+00:00,15,12,Bedeckt,1,1,156.0,156.0,318.4,Montag,False,9
+2025-09-02,Ersteintritte,Mostelberg,190,172.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt mit leichtem Regen,2,85,18.0,18.0,10.5,Dienstag,False,9
+2025-09-03,Ersteintritte,Mostelberg,655,436.0,2026-11-29 10:15:23.926666700+00:00,18,10,Klar mit einigen niederen Wolken,5,129,219.0,219.0,50.2,Mittwoch,False,9
+2025-09-04,Ersteintritte,Mostelberg,281,382.0,2026-11-29 10:15:23.926666700+00:00,19,14,"Leichter Regen, Gewitter möglich",8,217,-101.0,101.0,-26.4,Donnerstag,False,9
+2025-09-05,Ersteintritte,Mostelberg,257,110.0,2026-11-29 10:15:23.926666700+00:00,12,10,Bedeckt mit Regen,3,56,147.0,147.0,133.6,Freitag,False,9
+2025-09-06,Ersteintritte,Mostelberg,1300,1031.0,2026-11-29 10:15:23.926666700+00:00,17,7,"Klar, wolkenlos",5,79,269.0,269.0,26.1,Samstag,True,9
+2025-09-07,Ersteintritte,Mostelberg,2013,1815.0,2026-11-29 10:15:23.926666700+00:00,21,12,"Klar, vereinzelt Cirrus-Wolken",8,132,198.0,198.0,10.9,Sonntag,True,9
+2025-09-08,Ersteintritte,Mostelberg,192,241.0,2026-11-29 10:15:23.926666700+00:00,18,14,"Leichter Regen, Gewitter möglich",4,87,-49.0,49.0,-20.3,Montag,False,9
+2025-09-09,Ersteintritte,Mostelberg,243,186.0,2026-11-29 10:15:23.926666700+00:00,15,12,"Leichter Regen, Gewitter möglich",5,135,57.0,57.0,30.6,Dienstag,False,9
+2025-09-10,Ersteintritte,Mostelberg,291,131.0,2026-11-29 10:15:23.926666700+00:00,15,10,Bedeckt,4,75,160.0,160.0,122.1,Mittwoch,False,9
+2025-09-11,Ersteintritte,Mostelberg,217,156.0,2026-11-29 10:15:23.926666700+00:00,13,10,Bedeckt,2,31,61.0,61.0,39.1,Donnerstag,False,9
+2025-09-12,Ersteintritte,Mostelberg,175,135.0,2026-11-29 10:15:23.926666700+00:00,11,10,Bedeckt,3,30,40.0,40.0,29.6,Freitag,False,9
+2025-09-13,Ersteintritte,Mostelberg,649,653.0,2026-11-29 10:15:23.926666700+00:00,16,11,Bedeckt,7,106,-4.0,4.0,-0.6,Samstag,True,9
+2025-09-14,Ersteintritte,Mostelberg,735,861.0,2026-11-29 10:15:23.926666700+00:00,14,10,"Wechselhaft, Schauer möglich",4,65,-126.0,126.0,-14.6,Sonntag,True,9
+2025-09-15,Ersteintritte,Mostelberg,357,575.0,2026-11-29 10:15:23.926666700+00:00,19,12,Klar mit einigen niederen Wolken,1,53,-218.0,218.0,-37.9,Montag,False,9
+2025-09-16,Ersteintritte,Mostelberg,202,250.0,2026-11-29 10:15:23.926666700+00:00,11,10,Bedeckt,5,181,-48.0,48.0,-19.2,Dienstag,False,9
+2025-09-17,Ersteintritte,Mostelberg,375,351.0,2026-11-29 10:15:23.926666700+00:00,14,8,Wechselnd bewölkt,3,96,24.0,24.0,6.8,Mittwoch,False,9
+2025-09-18,Ersteintritte,Mostelberg,969,519.0,2026-11-29 10:15:23.926666700+00:00,21,13,"Klar, wolkenlos",3,55,450.0,450.0,86.7,Donnerstag,False,9
+2025-09-19,Ersteintritte,Mostelberg,844,621.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",4,73,223.0,223.0,35.9,Freitag,False,9
+2025-09-20,Ersteintritte,Mostelberg,1159,1461.0,2026-11-29 10:15:23.926666700+00:00,24,15,"Klar, vereinzelt Cirrus-Wolken",4,30,-302.0,302.0,-20.7,Samstag,True,9
+2025-09-21,Ersteintritte,Mostelberg,1113,1476.0,2026-11-29 10:15:23.926666700+00:00,21,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,14,116,-363.0,363.0,-24.6,Sonntag,True,9
+2025-09-22,Ersteintritte,Mostelberg,94,69.0,2026-11-29 10:15:23.926666700+00:00,14,11,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,30,25.0,25.0,36.2,Montag,False,9
+2025-09-23,Ersteintritte,Mostelberg,143,66.0,2026-11-29 10:15:23.926666700+00:00,11,8,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,1,15,77.0,77.0,116.7,Dienstag,False,9
+2025-09-24,Ersteintritte,Mostelberg,120,75.0,2026-11-29 10:15:23.926666700+00:00,10,6,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,29,45.0,45.0,60.0,Mittwoch,False,9
+2025-09-25,Ersteintritte,Mostelberg,82,106.0,2026-11-29 10:15:23.926666700+00:00,8,6,Nebel/niedere Schichtwolken,2,31,-24.0,24.0,-22.6,Donnerstag,False,9
+2025-09-26,Ersteintritte,Mostelberg,198,129.0,2026-11-29 10:15:23.926666700+00:00,9,5,"Wechselhaft mit Cirrus-Wolken, Gewitter möglich",3,29,69.0,69.0,53.5,Freitag,False,9
+2025-09-27,Ersteintritte,Mostelberg,184,201.0,2026-11-29 10:15:23.926666700+00:00,7,5,"Klar, aber dunstig mit einigen Cirrus-Wolken",3,88,-17.0,17.0,-8.5,Samstag,True,9
+2025-09-28,Ersteintritte,Mostelberg,1247,1782.0,2026-11-29 10:15:23.926666700+00:00,11,5,Klar mit Cirrus-Wolken,5,1234,-535.0,535.0,-30.0,Sonntag,True,9
+2025-09-29,Ersteintritte,Mostelberg,181,355.0,2026-11-29 10:15:23.926666700+00:00,10,7,Klar mit Cirrus-Wolken,3,108,-174.0,174.0,-49.0,Montag,False,9
+2025-09-30,Ersteintritte,Mostelberg,320,209.0,2026-11-29 10:15:23.926666700+00:00,10,6,Nebel/niedere Schichtwolken,3,13,111.0,111.0,53.1,Dienstag,False,9
+2025-10-01,Ersteintritte,Mostelberg,352,241.0,2026-11-29 10:15:23.926666700+00:00,7,5,Klar mit Cirrus-Wolken,1,1,111.0,111.0,46.1,Mittwoch,False,10
+2025-10-02,Ersteintritte,Mostelberg,441,693.0,2026-11-29 10:15:23.926666700+00:00,8,2,"Klar, vereinzelt Cirrus-Wolken",3,91,-252.0,252.0,-36.4,Donnerstag,False,10
+2025-10-03,Ersteintritte,Mostelberg,176,432.0,2026-11-29 10:15:23.926666700+00:00,10,3,Klar mit Cirrus-Wolken,3,104,-256.0,256.0,-59.3,Freitag,False,10
+2025-10-04,Ersteintritte,Mostelberg,191,305.0,2026-11-29 10:15:23.926666700+00:00,15,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,30,-114.0,114.0,-37.4,Samstag,True,10
+2025-10-05,Ersteintritte,Mostelberg,210,190.0,2026-11-29 10:15:23.926666700+00:00,4,3,"Klar, aber dunstig mit einigen Cirrus-Wolken",2,16,20.0,20.0,10.5,Sonntag,True,10
+2025-10-06,Ersteintritte,Mostelberg,155,113.0,2026-11-29 10:15:23.926666700+00:00,6,4,Nebel/niedere Schichtwolken,1,20,42.0,42.0,37.2,Montag,False,10
+2025-10-07,Ersteintritte,Mostelberg,371,749.0,2026-11-29 10:15:23.926666700+00:00,12,6,Klar mit Cirrus-Wolken,0,0,-378.0,378.0,-50.5,Dienstag,False,10
+2025-10-08,Ersteintritte,Mostelberg,473,944.0,2026-11-29 10:15:23.926666700+00:00,13,7,Klar mit Cirrus-Wolken,0,0,-471.0,471.0,-49.9,Mittwoch,False,10
+2025-10-09,Ersteintritte,Mostelberg,367,417.0,2026-11-29 10:15:23.926666700+00:00,12,8,Klar mit Cirrus-Wolken,3,21,-50.0,50.0,-12.0,Donnerstag,False,10
+2025-10-10,Ersteintritte,Mostelberg,476,613.0,2026-11-29 10:15:23.926666700+00:00,12,7,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,-137.0,137.0,-22.3,Freitag,False,10
+2025-10-11,Ersteintritte,Mostelberg,466,682.0,2026-11-29 10:15:23.926666700+00:00,13,7,Klar mit Cirrus-Wolken,9,80,-216.0,216.0,-31.7,Samstag,True,10
+2025-10-12,Ersteintritte,Mostelberg,698,944.0,2026-11-29 10:15:23.926666700+00:00,11,6,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,2,48,-246.0,246.0,-26.1,Sonntag,True,10
+2025-10-13,Ersteintritte,Mostelberg,314,276.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,38.0,38.0,13.8,Montag,False,10
+2025-10-14,Ersteintritte,Mostelberg,399,291.0,2026-11-29 10:15:23.926666700+00:00,8,6,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,1,21,108.0,108.0,37.1,Dienstag,False,10
+2025-10-15,Ersteintritte,Mostelberg,338,378.0,2026-11-29 10:15:23.926666700+00:00,8,4,Klar mit Cirrus-Wolken,0,0,-40.0,40.0,-10.6,Mittwoch,False,10
+2025-10-16,Ersteintritte,Mostelberg,195,218.0,2026-11-29 10:15:23.926666700+00:00,6,4,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,-23.0,23.0,-10.6,Donnerstag,False,10
+2025-10-17,Ersteintritte,Mostelberg,347,291.0,2026-11-29 10:15:23.926666700+00:00,6,4,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,56.0,56.0,19.2,Freitag,False,10
+2025-10-18,Ersteintritte,Mostelberg,540,922.0,2026-11-29 10:15:23.926666700+00:00,7,3,Klar mit Cirrus-Wolken,3,8,-382.0,382.0,-41.4,Samstag,True,10
+2025-10-19,Ersteintritte,Mostelberg,860,1092.0,2026-11-29 10:15:23.926666700+00:00,10,5,Klar mit Cirrus-Wolken,5,60,-232.0,232.0,-21.2,Sonntag,True,10
+2025-10-20,Ersteintritte,Mostelberg,96,76.0,2026-11-29 10:15:23.926666700+00:00,9,7,Nebel/niedere Schichtwolken,1,2,20.0,20.0,26.3,Montag,False,10
+2025-10-21,Ersteintritte,Mostelberg,63,133.0,2026-11-29 10:15:23.926666700+00:00,10,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,-70.0,70.0,-52.6,Dienstag,False,10
+2025-10-22,Ersteintritte,Mostelberg,51,41.0,2026-11-29 10:15:23.926666700+00:00,9,9,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,10.0,10.0,24.4,Mittwoch,False,10
+2025-10-23,Ersteintritte,Mostelberg,95,2.0,2026-11-29 10:15:23.926666700+00:00,12,4,"Klar, aber dunstig mit einigen Cirrus-Wolken",2,26,93.0,93.0,4650.0,Donnerstag,False,10
+2025-10-24,Ersteintritte,Mostelberg,159,91.0,2026-11-29 10:15:23.926666700+00:00,3,2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,68.0,68.0,74.7,Freitag,False,10
+2025-10-25,Ersteintritte,Mostelberg,194,107.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,2,87.0,87.0,81.3,Samstag,True,10
+2025-10-26,Ersteintritte,Mostelberg,446,117.0,2026-11-29 10:15:23.926666700+00:00,4,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,20,329.0,329.0,281.2,Sonntag,True,10
+2025-10-27,Ersteintritte,Mostelberg,77,37.0,2026-11-29 10:15:23.926666700+00:00,4,2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,40.0,40.0,108.1,Montag,False,10
+2025-10-28,Ersteintritte,Mostelberg,389,116.0,2026-11-29 10:15:23.926666700+00:00,8,3,Wechselnd bewölkt,0,0,273.0,273.0,235.3,Dienstag,False,10
+2025-10-29,Ersteintritte,Mostelberg,583,229.0,2026-11-29 10:15:23.926666700+00:00,10,6,Wechselnd bewölkt,0,0,354.0,354.0,154.6,Mittwoch,False,10
+2025-10-30,Ersteintritte,Mostelberg,61,66.0,2026-11-29 10:15:23.926666700+00:00,9,6,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,-5.0,5.0,-7.6,Donnerstag,False,10
+2025-10-31,Ersteintritte,Mostelberg,669,368.0,2026-11-29 10:15:23.926666700+00:00,13,6,"Klar, vereinzelt Cirrus-Wolken",0,0,301.0,301.0,81.8,Freitag,False,10
+2025-11-01,Ersteintritte,Mostelberg,678,859.0,2026-11-29 10:15:23.926666700+00:00,13,8,Klar mit Cirrus-Wolken,0,0,-181.0,181.0,-21.1,Samstag,True,11
+2025-11-02,Ersteintritte,Mostelberg,346,99.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,6,44,247.0,247.0,249.5,Sonntag,True,11
+2025-11-08,Ersteintritte,Mostelberg,0,486.0,2026-11-29 10:15:23.926666700+00:00,8,5,"Klar, vereinzelt Cirrus-Wolken",0,0,-486.0,486.0,-100.0,Samstag,True,11
+2025-11-09,Ersteintritte,Mostelberg,0,264.0,2026-11-29 10:15:23.926666700+00:00,7,4,Nebel/niedere Schichtwolken,0,0,-264.0,264.0,-100.0,Sonntag,True,11
+2025-11-29,Ersteintritte,Mostelberg,217,395.0,2026-11-29 10:15:23.926666700+00:00,5,2,Wechselnd bewölkt,1,4,-178.0,178.0,-45.1,Samstag,True,11
+2025-11-30,Ersteintritte,Mostelberg,416,304.0,2026-11-29 10:15:23.926666700+00:00,7,2,"Klar, aber dunstig",2,17,112.0,112.0,36.8,Sonntag,True,11
+2025-12-01,Ersteintritte,Mostelberg,80,73.0,2026-11-29 10:15:23.926666700+00:00,1,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,1,3,7.0,7.0,9.6,Montag,False,12
+2025-12-02,Ersteintritte,Mostelberg,188,121.0,2026-11-29 10:15:23.926666700+00:00,5,0,"Klar, vereinzelt Cirrus-Wolken",0,0,67.0,67.0,55.4,Dienstag,False,12
+2025-12-03,Ersteintritte,Mostelberg,104,91.0,2026-11-29 10:15:23.926666700+00:00,5,0,Klar mit Cirrus-Wolken,0,0,13.0,13.0,14.3,Mittwoch,False,12
+2025-12-04,Ersteintritte,Mostelberg,144,96.0,2026-11-29 10:15:23.926666700+00:00,4,-1,"Wechselhaft, vereinzelt Gewitter möglich",0,0,48.0,48.0,50.0,Donnerstag,False,12
+2025-12-05,Ersteintritte,Mostelberg,43,118.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,2,73,-75.0,75.0,-63.6,Freitag,False,12
+2025-12-06,Ersteintritte,Mostelberg,331,228.0,2026-11-29 10:15:23.926666700+00:00,6,1,Nebel/niedere Schichtwolken,3,79,103.0,103.0,45.2,Samstag,True,12
+2025-12-07,Ersteintritte,Mostelberg,203,106.0,2026-11-29 10:15:23.926666700+00:00,7,3,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,0,0,97.0,97.0,91.5,Sonntag,True,12
+2025-12-08,Ersteintritte,Mostelberg,197,110.0,2026-11-29 10:15:23.926666700+00:00,10,6,Nebel/niedere Schichtwolken,1,2,87.0,87.0,79.1,Montag,False,12
+2025-12-09,Ersteintritte,Mostelberg,191,119.0,2026-11-29 10:15:23.926666700+00:00,12,6,"Klar, wolkenlos",0,0,72.0,72.0,60.5,Dienstag,False,12
+2025-12-10,Ersteintritte,Mostelberg,203,104.0,2026-11-29 10:15:23.926666700+00:00,10,5,"Klar, vereinzelt Cirrus-Wolken",0,0,99.0,99.0,95.2,Mittwoch,False,12
+2025-12-11,Ersteintritte,Mostelberg,71,67.0,2026-11-29 10:15:23.926666700+00:00,9,4,Klar mit Cirrus-Wolken,1,3,4.0,4.0,6.0,Donnerstag,False,12
+2025-12-12,Ersteintritte,Mostelberg,249,120.0,2026-11-29 10:15:23.926666700+00:00,10,5,"Klar, vereinzelt Cirrus-Wolken",2,24,129.0,129.0,107.5,Freitag,False,12
+2025-12-13,Ersteintritte,Mostelberg,675,336.0,2026-11-29 10:15:23.926666700+00:00,7,3,"Klar, wolkenlos",3,13,339.0,339.0,100.9,Samstag,True,12
+2025-12-14,Ersteintritte,Mostelberg,1030,973.0,2026-11-29 10:15:23.926666700+00:00,8,3,"Klar, wolkenlos",9,52,57.0,57.0,5.9,Sonntag,True,12
+2025-12-15,Ersteintritte,Mostelberg,148,140.0,2026-11-29 10:15:23.926666700+00:00,9,4,"Klar, vereinzelt Cirrus-Wolken",0,0,8.0,8.0,5.7,Montag,False,12
+2025-12-16,Ersteintritte,Mostelberg,146,52.0,2026-11-29 10:15:23.926666700+00:00,10,6,Klar mit Cirrus-Wolken,0,0,94.0,94.0,180.8,Dienstag,False,12
+2025-12-17,Ersteintritte,Mostelberg,146,80.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit Cirrus-Wolken,0,0,66.0,66.0,82.5,Mittwoch,False,12
+2025-12-18,Ersteintritte,Mostelberg,164,121.0,2026-11-29 10:15:23.926666700+00:00,9,4,"Klar, wolkenlos",2,22,43.0,43.0,35.5,Donnerstag,False,12
+2025-12-19,Ersteintritte,Mostelberg,92,195.0,2026-11-29 10:15:23.926666700+00:00,9,5,Klar mit Cirrus-Wolken,4,86,-103.0,103.0,-52.8,Freitag,False,12
+2025-12-20,Ersteintritte,Mostelberg,481,389.0,2026-11-29 10:15:23.926666700+00:00,10,5,Klar mit Cirrus-Wolken,12,50,92.0,92.0,23.7,Samstag,True,12
+2025-12-21,Ersteintritte,Mostelberg,231,491.0,2026-11-29 10:15:23.926666700+00:00,9,4,Klar mit Cirrus-Wolken,0,0,-260.0,260.0,-53.0,Sonntag,True,12
+2025-12-22,Ersteintritte,Mostelberg,310,257.0,2026-11-29 10:15:23.926666700+00:00,9,6,"Klar, vereinzelt Cirrus-Wolken",1,10,53.0,53.0,20.6,Montag,False,12
+2025-12-23,Ersteintritte,Mostelberg,313,226.0,2026-11-29 10:15:23.926666700+00:00,9,4,Klar mit Cirrus-Wolken,0,0,87.0,87.0,38.5,Dienstag,False,12
+2025-12-24,Ersteintritte,Mostelberg,256,167.0,2026-11-29 10:15:23.926666700+00:00,0,-4,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,0,0,89.0,89.0,53.3,Mittwoch,False,12
+2025-12-25,Ersteintritte,Mostelberg,780,750.0,2026-11-29 10:15:23.926666700+00:00,2,-4,"Klar, vereinzelt Cirrus-Wolken",0,0,30.0,30.0,4.0,Donnerstag,False,12
+2025-12-26,Ersteintritte,Mostelberg,1384,1575.0,2026-11-29 10:15:23.926666700+00:00,4,0,"Klar, vereinzelt Cirrus-Wolken",0,0,-191.0,191.0,-12.1,Freitag,False,12
+2025-12-27,Ersteintritte,Mostelberg,1354,1842.0,2026-11-29 10:15:23.926666700+00:00,3,-4,"Klar, wolkenlos",11,33,-488.0,488.0,-26.5,Samstag,True,12
+2025-12-28,Ersteintritte,Mostelberg,1727,2407.0,2026-11-29 10:15:23.926666700+00:00,3,-2,"Klar, vereinzelt Cirrus-Wolken",0,0,-680.0,680.0,-28.3,Sonntag,True,12
+2025-12-29,Ersteintritte,Mostelberg,1319,1621.0,2026-11-29 10:15:23.926666700+00:00,2,-2,"Klar, vereinzelt Cirrus-Wolken",4,6,-302.0,302.0,-18.6,Montag,False,12
+2025-12-30,Ersteintritte,Mostelberg,885,734.0,2026-11-29 10:15:23.926666700+00:00,-5,-6,Klar mit Cirrus-Wolken,1,4,151.0,151.0,20.6,Dienstag,False,12
+2025-12-31,Ersteintritte,Mostelberg,1362,949.0,2026-11-29 10:15:23.926666700+00:00,-4,-7,"Klar, vereinzelt Cirrus-Wolken",6,37,413.0,413.0,43.5,Mittwoch,False,12
+2026-01-01,Ersteintritte,Mostelberg,1331,1100.0,2026-11-29 10:15:23.926666700+00:00,0,-4,"Klar, wolkenlos",6,26,231.0,231.0,21.0,Donnerstag,False,1
+2026-01-02,Ersteintritte,Mostelberg,793,522.0,2026-11-29 10:15:23.926666700+00:00,-2,-4,Teilweise bewölkt mit Cirrus-Wolken,1,2,271.0,271.0,51.9,Freitag,False,1
+2026-01-03,Ersteintritte,Mostelberg,1118,950.0,2026-11-29 10:15:23.926666700+00:00,-5,-8,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,18,53,168.0,168.0,17.7,Samstag,True,1
+2026-01-04,Ersteintritte,Mostelberg,1462,1597.0,2026-11-29 10:15:23.926666700+00:00,-6,-11,"Klar, vereinzelt Cirrus-Wolken",4,11,-135.0,135.0,-8.5,Sonntag,True,1
+2026-01-05,Ersteintritte,Mostelberg,300,258.0,2026-11-29 10:15:23.926666700+00:00,-8,-11,"Klar, vereinzelt Cirrus-Wolken",1,1,42.0,42.0,16.3,Montag,False,1
+2026-01-06,Ersteintritte,Mostelberg,514,319.0,2026-11-29 10:15:23.926666700+00:00,-6,-10,Klar mit Cirrus-Wolken,1,2,195.0,195.0,61.1,Dienstag,False,1
+2026-01-07,Ersteintritte,Mostelberg,577,235.0,2026-11-29 10:15:23.926666700+00:00,-7,-11,"Wechselhaft, vereinzelt Gewitter möglich",0,0,342.0,342.0,145.5,Mittwoch,False,1
+2026-01-08,Ersteintritte,Mostelberg,116,101.0,2026-11-29 10:15:23.926666700+00:00,1,-4,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,15,15.0,15.0,14.9,Donnerstag,False,1
+2026-01-09,Ersteintritte,Mostelberg,115,3.0,2026-11-29 10:15:23.926666700+00:00,3,-2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,112.0,112.0,3733.3,Freitag,False,1
+2026-01-10,Ersteintritte,Mostelberg,684,708.0,2026-11-29 10:15:23.926666700+00:00,-2,-5,Teilweise bewölkt mit Cirrus-Wolken,16,44,-24.0,24.0,-3.4,Samstag,True,1
+2026-01-11,Ersteintritte,Mostelberg,1295,1479.0,2026-11-29 10:15:23.926666700+00:00,-4,-7,"Wechselhaft, vereinzelt Gewitter möglich",2,54,-184.0,184.0,-12.4,Sonntag,True,1
+2026-01-12,Ersteintritte,Mostelberg,116,134.0,2026-11-29 10:15:23.926666700+00:00,3,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,-18.0,18.0,-13.4,Montag,False,1
+2026-01-13,Ersteintritte,Mostelberg,365,372.0,2026-11-29 10:15:23.926666700+00:00,6,1,"Klar, vereinzelt Cirrus-Wolken",5,120,-7.0,7.0,-1.9,Dienstag,False,1
+2026-01-14,Ersteintritte,Mostelberg,548,725.0,2026-11-29 10:15:23.926666700+00:00,7,2,Klar mit Cirrus-Wolken,2,110,-177.0,177.0,-24.4,Mittwoch,False,1
+2026-01-15,Ersteintritte,Mostelberg,432,188.0,2026-11-29 10:15:23.926666700+00:00,5,2,"Klar, vereinzelt Cirrus-Wolken",1,2,244.0,244.0,129.8,Donnerstag,False,1
+2026-01-16,Ersteintritte,Mostelberg,413,306.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Klar, vereinzelt Cirrus-Wolken",1,46,107.0,107.0,35.0,Freitag,False,1
+2026-01-17,Ersteintritte,Mostelberg,907,1250.0,2026-11-29 10:15:23.926666700+00:00,8,4,Klar mit Cirrus-Wolken,23,81,-343.0,343.0,-27.4,Samstag,True,1
+2026-01-18,Ersteintritte,Mostelberg,1274,1801.0,2026-11-29 10:15:23.926666700+00:00,9,4,"Klar, vereinzelt Cirrus-Wolken",2,3,-527.0,527.0,-29.3,Sonntag,True,1
+2026-01-19,Ersteintritte,Mostelberg,412,288.0,2026-11-29 10:15:23.926666700+00:00,8,3,"Klar, vereinzelt Cirrus-Wolken",1,70,124.0,124.0,43.1,Montag,False,1
+2026-01-20,Ersteintritte,Mostelberg,611,283.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Klar, wolkenlos",1,14,328.0,328.0,115.9,Dienstag,False,1
+2026-01-21,Ersteintritte,Mostelberg,778,683.0,2026-11-29 10:15:23.926666700+00:00,8,2,"Klar, wolkenlos",4,175,95.0,95.0,13.9,Mittwoch,False,1
+2026-01-22,Ersteintritte,Mostelberg,314,185.0,2026-11-29 10:15:23.926666700+00:00,7,3,Klar mit Cirrus-Wolken,2,32,129.0,129.0,69.7,Donnerstag,False,1
+2026-01-23,Ersteintritte,Mostelberg,266,254.0,2026-11-29 10:15:23.926666700+00:00,6,2,Nebel/niedere Schichtwolken,0,0,12.0,12.0,4.7,Freitag,False,1
+2026-01-24,Ersteintritte,Mostelberg,1354,1332.0,2026-11-29 10:15:23.926666700+00:00,5,0,"Wechselhaft, vereinzelt Gewitter möglich",18,218,22.0,22.0,1.7,Samstag,True,1
+2026-01-25,Ersteintritte,Mostelberg,942,756.0,2026-11-29 10:15:23.926666700+00:00,4,-2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",6,15,186.0,186.0,24.6,Sonntag,True,1
+2026-01-26,Ersteintritte,Mostelberg,146,141.0,2026-11-29 10:15:23.926666700+00:00,4,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,1,26,5.0,5.0,3.5,Montag,False,1
+2026-01-27,Ersteintritte,Mostelberg,315,199.0,2026-11-29 10:15:23.926666700+00:00,7,0,Nebel/niedere Schichtwolken,2,41,116.0,116.0,58.3,Dienstag,False,1
+2026-01-28,Ersteintritte,Mostelberg,175,168.0,2026-11-29 10:15:23.926666700+00:00,2,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,7.0,7.0,4.2,Mittwoch,False,1
+2026-01-29,Ersteintritte,Mostelberg,97,173.0,2026-11-29 10:15:23.926666700+00:00,2,-1,Nebel/niedere Schichtwolken mit vereinzelt Cirrus-Wolken,4,62,-76.0,76.0,-43.9,Donnerstag,False,1
+2026-01-30,Ersteintritte,Mostelberg,240,120.0,2026-11-29 10:15:23.926666700+00:00,4,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,120.0,120.0,100.0,Freitag,False,1
+2026-01-31,Ersteintritte,Mostelberg,1169,1087.0,2026-11-29 10:15:23.926666700+00:00,4,-1,"Klar, vereinzelt Cirrus-Wolken",17,49,82.0,82.0,7.5,Samstag,True,1
+2026-02-01,Ersteintritte,Mostelberg,1156,1282.0,2026-11-29 10:15:23.926666700+00:00,3,-1,Klar mit Cirrus-Wolken,8,40,-126.0,126.0,-9.8,Sonntag,True,2
+2026-02-02,Ersteintritte,Mostelberg,1245,325.0,2026-11-29 10:15:23.926666700+00:00,6,0,Wechselnd bewölkt,0,0,920.0,920.0,283.1,Montag,False,2
+2026-02-03,Ersteintritte,Mostelberg,846,296.0,2026-11-29 10:15:23.926666700+00:00,8,1,Wechselnd bewölkt,1,39,550.0,550.0,185.8,Dienstag,False,2
+2026-02-04,Ersteintritte,Mostelberg,352,335.0,2026-11-29 10:15:23.926666700+00:00,7,2,Klar mit Cirrus-Wolken,1,1,17.0,17.0,5.1,Mittwoch,False,2
+2026-02-05,Ersteintritte,Mostelberg,901,399.0,2026-11-29 10:15:23.926666700+00:00,8,3,Klar mit Cirrus-Wolken,1,15,502.0,502.0,125.8,Donnerstag,False,2
+2026-02-06,Ersteintritte,Mostelberg,155,181.0,2026-11-29 10:15:23.926666700+00:00,7,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,-26.0,26.0,-14.4,Freitag,False,2
+2026-02-07,Ersteintritte,Mostelberg,918,872.0,2026-11-29 10:15:23.926666700+00:00,6,2,"Wechselhaft, vereinzelt Gewitter möglich",21,52,46.0,46.0,5.3,Samstag,True,2
+2026-02-08,Ersteintritte,Mostelberg,983,1288.0,2026-11-29 10:15:23.926666700+00:00,5,1,Klar mit Cirrus-Wolken,3,8,-305.0,305.0,-23.7,Sonntag,True,2
+2026-02-09,Ersteintritte,Mostelberg,284,412.0,2026-11-29 10:15:23.926666700+00:00,6,1,Klar mit einigen niederen Wolken,0,0,-128.0,128.0,-31.1,Montag,False,2
+2026-02-10,Ersteintritte,Mostelberg,520,258.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,7,262.0,262.0,101.6,Dienstag,False,2
+2026-02-11,Ersteintritte,Mostelberg,233,122.0,2026-11-29 10:15:23.926666700+00:00,5,2,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,2,21,111.0,111.0,91.0,Mittwoch,False,2
+2026-02-12,Ersteintritte,Mostelberg,278,108.0,2026-11-29 10:15:23.926666700+00:00,5,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,2,170.0,170.0,157.4,Donnerstag,False,2
+2026-02-13,Ersteintritte,Mostelberg,639,313.0,2026-11-29 10:15:23.926666700+00:00,5,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",2,3,326.0,326.0,104.2,Freitag,False,2
+2026-02-14,Ersteintritte,Mostelberg,597,351.0,2026-11-29 10:15:23.926666700+00:00,4,0,Teilweise bewölkt mit Cirrus-Wolken,19,44,246.0,246.0,70.1,Samstag,True,2
+2026-02-15,Ersteintritte,Mostelberg,787,681.0,2026-11-29 10:15:23.926666700+00:00,1,-3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,23,106.0,106.0,15.6,Sonntag,True,2
+2026-02-16,Ersteintritte,Mostelberg,133,214.0,2026-11-29 10:15:23.926666700+00:00,2,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,23,-81.0,81.0,-37.9,Montag,False,2
+2026-02-17,Ersteintritte,Mostelberg,289,207.0,2026-11-29 10:15:23.926666700+00:00,0,-3,Teilweise bewölkt mit Cirrus-Wolken,1,3,82.0,82.0,39.6,Dienstag,False,2
+2026-02-18,Ersteintritte,Mostelberg,342,274.0,2026-11-29 10:15:23.926666700+00:00,2,-5,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",2,3,68.0,68.0,24.8,Mittwoch,False,2
+2026-02-19,Ersteintritte,Mostelberg,125,223.0,2026-11-29 10:15:23.926666700+00:00,4,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",4,19,-98.0,98.0,-43.9,Donnerstag,False,2
+2026-02-20,Ersteintritte,Mostelberg,124,236.0,2026-11-29 10:15:23.926666700+00:00,1,-1,Teilweise bewölkt mit Cirrus-Wolken,2,3,-112.0,112.0,-47.5,Freitag,False,2
+2026-02-21,Ersteintritte,Mostelberg,367,421.0,2026-11-29 10:15:23.926666700+00:00,3,0,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",23,92,-54.0,54.0,-12.8,Samstag,True,2
+2026-02-22,Ersteintritte,Mostelberg,740,1014.0,2026-11-29 10:15:23.926666700+00:00,7,2,Klar mit Cirrus-Wolken,4,13,-274.0,274.0,-27.0,Sonntag,True,2
+2026-02-23,Ersteintritte,Mostelberg,170,161.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,9.0,9.0,5.6,Montag,False,2
+2026-02-24,Ersteintritte,Mostelberg,230,151.0,2026-11-29 10:15:23.926666700+00:00,8,4,Nebel/niedere Schichtwolken,0,0,79.0,79.0,52.3,Dienstag,False,2
+2026-02-25,Ersteintritte,Mostelberg,709,362.0,2026-11-29 10:15:23.926666700+00:00,13,7,"Klar, wolkenlos",3,26,347.0,347.0,95.9,Mittwoch,False,2
+2026-02-26,Ersteintritte,Mostelberg,659,319.0,2026-11-29 10:15:23.926666700+00:00,14,8,"Klar, wolkenlos",0,0,340.0,340.0,106.6,Donnerstag,False,2
+2026-02-27,Ersteintritte,Mostelberg,885,278.0,2026-11-29 10:15:23.926666700+00:00,16,8,"Klar, wolkenlos",1,9,607.0,607.0,218.3,Freitag,False,2
+2026-02-28,Ersteintritte,Mostelberg,367,648.0,2026-11-29 10:15:23.926666700+00:00,11,6,Nebel/niedere Schichtwolken,23,66,-281.0,281.0,-43.4,Samstag,True,2
+2026-03-01,Ersteintritte,Mostelberg,898,439.0,2026-11-29 10:15:23.926666700+00:00,7,3,Nebel/niedere Schichtwolken,3,28,459.0,459.0,104.6,Sonntag,True,3
+2026-03-02,Ersteintritte,Mostelberg,166,133.0,2026-11-29 10:15:23.926666700+00:00,11,3,"Klar, vereinzelt Cirrus-Wolken",0,0,33.0,33.0,24.8,Montag,False,3
+2026-03-03,Ersteintritte,Mostelberg,191,150.0,2026-11-29 10:15:23.926666700+00:00,10,5,"Klar, wolkenlos",0,0,41.0,41.0,27.3,Dienstag,False,3
+2026-03-04,Ersteintritte,Mostelberg,294,187.0,2026-11-29 10:15:23.926666700+00:00,11,4,"Klar, wolkenlos",0,0,107.0,107.0,57.2,Mittwoch,False,3
+2026-03-05,Ersteintritte,Mostelberg,243,136.0,2026-11-29 10:15:23.926666700+00:00,13,6,"Klar, vereinzelt Cirrus-Wolken",0,0,107.0,107.0,78.7,Donnerstag,False,3
+2026-03-06,Ersteintritte,Mostelberg,201,257.0,2026-11-29 10:15:23.926666700+00:00,14,8,"Klar, vereinzelt Cirrus-Wolken",1,93,-56.0,56.0,-21.8,Freitag,False,3
+2026-03-07,Ersteintritte,Mostelberg,667,529.0,2026-11-29 10:15:23.926666700+00:00,13,8,"Klar, vereinzelt Cirrus-Wolken",3,6,138.0,138.0,26.1,Samstag,True,3
+2026-03-08,Ersteintritte,Mostelberg,844,687.0,2026-11-29 10:15:23.926666700+00:00,12,7,"Klar, vereinzelt Cirrus-Wolken",5,16,157.0,157.0,22.9,Sonntag,True,3
+2026-04-18,Ersteintritte,Mostelberg,398,746.0,2026-11-29 10:15:23.926666700+00:00,17,7,Wechselnd bewölkt,6,39,-348.0,348.0,-46.6,Samstag,True,4
+2026-04-19,Ersteintritte,Mostelberg,218,182.0,2026-11-29 10:15:23.926666700+00:00,13,9,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,3,36.0,36.0,19.8,Sonntag,True,4
+2026-04-20,Ersteintritte,Mostelberg,192,119.0,2026-11-29 10:15:23.926666700+00:00,12,6,"Klar, aber dunstig mit einigen Cirrus-Wolken",0,0,73.0,73.0,61.3,Montag,False,4
+2026-04-21,Ersteintritte,Mostelberg,152,198.0,2026-11-29 10:15:23.926666700+00:00,10,4,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,49,-46.0,46.0,-23.2,Dienstag,False,4
+2026-04-22,Ersteintritte,Mostelberg,263,261.0,2026-11-29 10:15:23.926666700+00:00,11,3,"Klar, wolkenlos",2,57,2.0,2.0,0.8,Mittwoch,False,4
+2026-04-23,Ersteintritte,Mostelberg,327,297.0,2026-11-29 10:15:23.926666700+00:00,13,5,"Klar, wolkenlos",0,0,30.0,30.0,10.1,Donnerstag,False,4
+2026-04-24,Ersteintritte,Mostelberg,281,357.0,2026-11-29 10:15:23.926666700+00:00,14,9,"Klar, wolkenlos",1,33,-76.0,76.0,-21.3,Freitag,False,4
+2026-04-25,Ersteintritte,Mostelberg,444,761.0,2026-11-29 10:15:23.926666700+00:00,16,10,"Klar, wolkenlos",1,21,-317.0,317.0,-41.7,Samstag,True,4
+2026-04-26,Ersteintritte,Mostelberg,372,1071.0,2026-11-29 10:15:23.926666700+00:00,15,10,"Klar, vereinzelt Cirrus-Wolken",4,24,-699.0,699.0,-65.3,Sonntag,True,4
+2026-04-27,Ersteintritte,Mostelberg,236,245.0,2026-11-29 10:15:23.926666700+00:00,17,9,"Klar, vereinzelt Cirrus-Wolken",0,0,-9.0,9.0,-3.7,Montag,False,4
+2026-04-28,Ersteintritte,Mostelberg,246,142.0,2026-11-29 10:15:23.926666700+00:00,16,12,Klar mit einigen niederen Wolken,0,0,104.0,104.0,73.2,Dienstag,False,4
+2026-04-29,Ersteintritte,Mostelberg,238,72.0,2026-11-29 10:15:23.926666700+00:00,13,11,Nebel/niedere Schichtwolken,1,17,166.0,166.0,230.6,Mittwoch,False,4
+2026-04-30,Ersteintritte,Mostelberg,514,427.0,2026-11-29 10:15:23.926666700+00:00,15,8,"Klar, wolkenlos",0,0,87.0,87.0,20.4,Donnerstag,False,4
+2026-05-01,Ersteintritte,Mostelberg,635,1465.0,2026-11-29 10:15:23.926666700+00:00,17,8,"Klar, wolkenlos",5,79,-830.0,830.0,-56.7,Freitag,False,5
+2026-05-02,Ersteintritte,Mostelberg,591,1419.0,2026-11-29 10:15:23.926666700+00:00,19,13,"Klar, vereinzelt Cirrus-Wolken",4,28,-828.0,828.0,-58.4,Samstag,True,5
+2026-05-03,Ersteintritte,Mostelberg,478,1405.0,2026-11-29 10:15:23.926666700+00:00,18,12,Klar mit Cirrus-Wolken,6,19,-927.0,927.0,-66.0,Sonntag,True,5
+2026-05-04,Ersteintritte,Mostelberg,181,369.0,2026-11-29 10:15:23.926666700+00:00,17,9,Klar mit Cirrus-Wolken,1,26,-188.0,188.0,-50.9,Montag,False,5
+2026-05-05,Ersteintritte,Mostelberg,126,226.0,2026-11-29 10:15:23.926666700+00:00,15,8,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,90,-100.0,100.0,-44.2,Dienstag,False,5
+2026-05-06,Ersteintritte,Mostelberg,90,50.0,2026-11-29 10:15:23.926666700+00:00,10,6,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,40.0,40.0,80.0,Mittwoch,False,5
+2026-05-07,Ersteintritte,Mostelberg,115,177.0,2026-11-29 10:15:23.926666700+00:00,11,8,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-62.0,62.0,-35.0,Donnerstag,False,5
+2026-05-08,Ersteintritte,Mostelberg,244,485.0,2026-11-29 10:15:23.926666700+00:00,15,6,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-241.0,241.0,-49.7,Freitag,False,5
+2026-05-09,Ersteintritte,Mostelberg,330,1133.0,2026-11-29 10:15:23.926666700+00:00,17,10,"Klar, vereinzelt Cirrus-Wolken",4,49,-803.0,803.0,-70.9,Samstag,True,5
+2026-05-10,Ersteintritte,Mostelberg,366,1174.0,2026-11-29 10:15:23.926666700+00:00,18,11,Nebel/niedere Schichtwolken,15,114,-808.0,808.0,-68.8,Sonntag,True,5
+2026-05-11,Ersteintritte,Mostelberg,73,37.0,2026-11-29 10:15:23.926666700+00:00,10,8,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,36.0,36.0,97.3,Montag,False,5
+2026-05-12,Ersteintritte,Mostelberg,97,62.0,2026-11-29 10:15:23.926666700+00:00,6,1,"Wechselhaft, vereinzelt Gewitter möglich",0,0,35.0,35.0,56.5,Dienstag,False,5
+2026-05-13,Ersteintritte,Mostelberg,235,176.0,2026-11-29 10:15:23.926666700+00:00,10,3,Nebel/niedere Schichtwolken,0,0,59.0,59.0,33.5,Mittwoch,False,5
+2026-05-14,Ersteintritte,Mostelberg,251,277.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",3,17,-26.0,26.0,-9.4,Donnerstag,False,5
+2026-05-15,Ersteintritte,Mostelberg,159,104.0,2026-11-29 10:15:23.926666700+00:00,6,3,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",0,0,55.0,55.0,52.9,Freitag,False,5
+2026-05-16,Ersteintritte,Mostelberg,227,210.0,2026-11-29 10:15:23.926666700+00:00,6,1,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",2,2,17.0,17.0,8.1,Samstag,True,5
+2026-05-17,Ersteintritte,Mostelberg,621,1437.0,2026-11-29 10:15:23.926666700+00:00,13,3,Klar mit Cirrus-Wolken,3,29,-816.0,816.0,-56.8,Sonntag,True,5
+2026-05-18,Ersteintritte,Mostelberg,105,102.0,2026-11-29 10:15:23.926666700+00:00,11,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",4,56,3.0,3.0,2.9,Montag,False,5
+2026-05-19,Ersteintritte,Mostelberg,194,436.0,2026-11-29 10:15:23.926666700+00:00,13,6,Nebel/niedere Schichtwolken,8,258,-242.0,242.0,-55.5,Dienstag,False,5
+2026-05-20,Ersteintritte,Mostelberg,191,157.0,2026-11-29 10:15:23.926666700+00:00,13,11,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,46,34.0,34.0,21.7,Mittwoch,False,5
+2026-05-21,Ersteintritte,Mostelberg,385,416.0,2026-11-29 10:15:23.926666700+00:00,19,9,"Klar, vereinzelt Cirrus-Wolken",8,192,-31.0,31.0,-7.5,Donnerstag,False,5
+2026-05-22,Ersteintritte,Mostelberg,430,442.0,2026-11-29 10:15:23.926666700+00:00,21,13,"Klar, wolkenlos",2,22,-12.0,12.0,-2.7,Freitag,False,5
+2026-05-23,Ersteintritte,Mostelberg,661,1195.0,2026-11-29 10:15:23.926666700+00:00,22,16,"Klar, wolkenlos",3,15,-534.0,534.0,-44.7,Samstag,True,5
+2026-05-24,Ersteintritte,Mostelberg,1018,2479.0,2026-11-29 10:15:23.926666700+00:00,24,17,"Klar, wolkenlos",5,34,-1461.0,1461.0,-58.9,Sonntag,True,5
+2026-05-25,Ersteintritte,Mostelberg,753,2017.0,2026-11-29 10:15:23.926666700+00:00,25,18,"Klar, vereinzelt Cirrus-Wolken",4,11,-1264.0,1264.0,-62.7,Montag,False,5
+2026-05-26,Ersteintritte,Mostelberg,445,418.0,2026-11-29 10:15:23.926666700+00:00,25,19,"Klar, vereinzelt Cirrus-Wolken",5,113,27.0,27.0,6.5,Dienstag,False,5
+2026-05-27,Ersteintritte,Mostelberg,344,358.0,2026-11-29 10:15:23.926666700+00:00,24,20,"Klar, vereinzelt Cirrus-Wolken",0,0,-14.0,14.0,-3.9,Mittwoch,False,5
+2026-05-28,Ersteintritte,Mostelberg,434,843.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",9,638,-409.0,409.0,-48.5,Donnerstag,False,5
+2026-05-29,Ersteintritte,Mostelberg,621,462.0,2026-11-29 10:15:23.926666700+00:00,24,16,"Klar, wolkenlos",7,125,159.0,159.0,34.4,Freitag,False,5
+2026-05-30,Ersteintritte,Mostelberg,577,771.0,2026-11-29 10:15:23.926666700+00:00,25,17,Klar mit Cirrus-Wolken,19,42,-194.0,194.0,-25.2,Samstag,True,5
+2026-05-31,Ersteintritte,Mostelberg,497,784.0,2026-11-29 10:15:23.926666700+00:00,24,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,45,-287.0,287.0,-36.6,Sonntag,True,5
+2026-06-01,Ersteintritte,Mostelberg,386,302.0,2026-11-29 10:15:23.926666700+00:00,18,13,Wechselnd bewölkt,6,112,84.0,84.0,27.8,Montag,False,6
+2026-06-02,Ersteintritte,Mostelberg,185,318.0,2026-11-29 10:15:23.926666700+00:00,19,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,7,199,-133.0,133.0,-41.8,Dienstag,False,6
+2026-06-03,Ersteintritte,Mostelberg,80,110.0,2026-11-29 10:15:23.926666700+00:00,14,10,"Klar, aber dunstig mit einigen Cirrus-Wolken",5,259,-30.0,30.0,-27.3,Mittwoch,False,6
+2026-06-04,Ersteintritte,Mostelberg,344,623.0,2026-11-29 10:15:23.926666700+00:00,18,9,"Klar, aber dunstig mit einigen Cirrus-Wolken",4,52,-279.0,279.0,-44.8,Donnerstag,False,6
+2026-06-05,Ersteintritte,Mostelberg,160,233.0,2026-11-29 10:15:23.926666700+00:00,12,7,Nebel/niedere Schichtwolken,0,0,-73.0,73.0,-31.3,Freitag,False,6
+2026-06-06,Ersteintritte,Mostelberg,334,1003.0,2026-11-29 10:15:23.926666700+00:00,16,10,Nebel/niedere Schichtwolken,5,16,-669.0,669.0,-66.7,Samstag,True,6
+2026-06-07,Ersteintritte,Mostelberg,441,1645.0,2026-11-29 10:15:23.926666700+00:00,17,12,Klar mit Cirrus-Wolken,10,116,-1204.0,1204.0,-73.2,Sonntag,True,6
+2026-06-08,Ersteintritte,Mostelberg,458,433.0,2026-11-29 10:15:23.926666700+00:00,22,14,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,110,25.0,25.0,5.8,Montag,False,6
+2026-06-09,Ersteintritte,Mostelberg,141,64.0,2026-11-29 10:15:23.926666700+00:00,14,10,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,110,77.0,77.0,120.3,Dienstag,False,6
+2026-06-10,Ersteintritte,Mostelberg,145,110.0,2026-11-29 10:15:23.926666700+00:00,11,7,"Klar, aber dunstig mit einigen Cirrus-Wolken",5,96,35.0,35.0,31.8,Mittwoch,False,6
+2026-06-11,Ersteintritte,Mostelberg,310,261.0,2026-11-29 10:15:23.926666700+00:00,12,7,Nebel/niedere Schichtwolken,2,52,49.0,49.0,18.8,Donnerstag,False,6
+2026-06-12,Ersteintritte,Mostelberg,211,170.0,2026-11-29 10:15:23.926666700+00:00,13,9,Nebel/niedere Schichtwolken,2,37,41.0,41.0,24.1,Freitag,False,6
+2026-06-13,Ersteintritte,Mostelberg,621,853.0,2026-11-29 10:15:23.926666700+00:00,22,13,"Klar, vereinzelt Cirrus-Wolken",3,24,-232.0,232.0,-27.2,Samstag,True,6
+2026-06-14,Ersteintritte,Mostelberg,782,1591.0,2026-11-29 10:15:23.926666700+00:00,20,15,"Klar, vereinzelt Cirrus-Wolken",7,62,-809.0,809.0,-50.8,Sonntag,True,6
+2026-06-15,Ersteintritte,Mostelberg,440,749.0,2026-11-29 10:15:23.926666700+00:00,19,11,"Klar, vereinzelt Cirrus-Wolken",15,431,-309.0,309.0,-41.3,Montag,False,6
+2026-06-16,Ersteintritte,Mostelberg,458,883.0,2026-11-29 10:15:23.926666700+00:00,23,14,Klar mit Cirrus-Wolken,23,563,-425.0,425.0,-48.1,Dienstag,False,6
+2026-06-17,Ersteintritte,Mostelberg,399,525.0,2026-11-29 10:15:23.926666700+00:00,24,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,25,-126.0,126.0,-24.0,Mittwoch,False,6
+2026-06-18,Ersteintritte,Mostelberg,452,818.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",19,479,-366.0,366.0,-44.7,Donnerstag,False,6
+2026-06-19,Ersteintritte,Mostelberg,356,428.0,2026-11-29 10:15:23.926666700+00:00,28,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,9,177,-72.0,72.0,-16.8,Freitag,False,6
+2026-06-20,Ersteintritte,Mostelberg,571,599.0,2026-11-29 10:15:23.926666700+00:00,27,20,"Klar, vereinzelt Cirrus-Wolken",3,52,-28.0,28.0,-4.7,Samstag,True,6
+2026-06-21,Ersteintritte,Mostelberg,592,949.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",7,95,-357.0,357.0,-37.6,Sonntag,True,6
+2026-06-22,Ersteintritte,Mostelberg,455,479.0,2026-11-29 10:15:23.926666700+00:00,28,22,"Klar, vereinzelt Cirrus-Wolken",11,218,-24.0,24.0,-5.0,Montag,False,6
+2026-06-23,Ersteintritte,Mostelberg,490,543.0,2026-11-29 10:15:23.926666700+00:00,28,23,"Klar, vereinzelt Cirrus-Wolken",11,281,-53.0,53.0,-9.8,Dienstag,False,6
+2026-06-24,Ersteintritte,Mostelberg,427,322.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",2,79,105.0,105.0,32.6,Mittwoch,False,6
+2026-06-25,Ersteintritte,Mostelberg,552,579.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",10,283,-27.0,27.0,-4.7,Donnerstag,False,6
+2026-06-26,Ersteintritte,Mostelberg,453,247.0,2026-11-29 10:15:23.926666700+00:00,29,23,"Klar, vereinzelt Cirrus-Wolken",1,22,206.0,206.0,83.4,Freitag,False,6
+2026-06-27,Ersteintritte,Mostelberg,491,577.0,2026-11-29 10:15:23.926666700+00:00,30,24,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,32,165,-86.0,86.0,-14.9,Samstag,True,6
+2026-06-28,Ersteintritte,Mostelberg,456,686.0,2026-11-29 10:15:23.926666700+00:00,29,25,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,15,-230.0,230.0,-33.5,Sonntag,True,6
+2026-06-29,Ersteintritte,Mostelberg,260,318.0,2026-11-29 10:15:23.926666700+00:00,25,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,144,-58.0,58.0,-18.2,Montag,False,6
+2026-06-30,Ersteintritte,Mostelberg,469,321.0,2026-11-29 10:15:23.926666700+00:00,24,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,80,148.0,148.0,46.1,Dienstag,False,6
+2026-07-01,Ersteintritte,Mostelberg,318,96.0,2026-11-29 10:15:23.926666700+00:00,18,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,29,222.0,222.0,231.2,Mittwoch,False,7
+2026-07-02,Ersteintritte,Mostelberg,395,423.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit Cirrus-Wolken,4,86,-28.0,28.0,-6.6,Donnerstag,False,7
+2026-07-03,Ersteintritte,Mostelberg,359,342.0,2026-11-29 10:15:23.926666700+00:00,20,15,Wechselnd bewölkt,3,163,17.0,17.0,5.0,Freitag,False,7
+2026-07-04,Ersteintritte,Mostelberg,719,936.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",1,10,-217.0,217.0,-23.2,Samstag,True,7
+2026-07-05,Ersteintritte,Mostelberg,728,1199.0,2026-11-29 10:15:23.926666700+00:00,24,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,26,-471.0,471.0,-39.3,Sonntag,True,7
+2026-07-06,Ersteintritte,Mostelberg,264,487.0,2026-11-29 10:15:23.926666700+00:00,24,16,Klar mit Cirrus-Wolken,4,55,-223.0,223.0,-45.8,Montag,False,7
+2026-07-07,Ersteintritte,Mostelberg,370,572.0,2026-11-29 10:15:23.926666700+00:00,27,18,"Klar, vereinzelt Cirrus-Wolken",5,106,-202.0,202.0,-35.3,Dienstag,False,7
+2026-07-08,Ersteintritte,Mostelberg,329,580.0,2026-11-29 10:15:23.926666700+00:00,25,20,Klar mit Cirrus-Wolken,0,0,-251.0,251.0,-43.3,Mittwoch,False,7
+2026-07-09,Ersteintritte,Mostelberg,423,546.0,2026-11-29 10:15:23.926666700+00:00,25,17,"Klar, vereinzelt Cirrus-Wolken",4,54,-123.0,123.0,-22.5,Donnerstag,False,7
+2026-07-10,Ersteintritte,Mostelberg,610,537.0,2026-11-29 10:15:23.926666700+00:00,27,18,"Klar, vereinzelt Cirrus-Wolken",1,11,73.0,73.0,13.6,Freitag,False,7
+2026-07-11,Ersteintritte,Mostelberg,585,798.0,2026-11-29 10:15:23.926666700+00:00,27,20,"Klar, vereinzelt Cirrus-Wolken",7,61,-213.0,213.0,-26.7,Samstag,True,7
+2026-07-12,Ersteintritte,Mostelberg,797,1057.0,2026-11-29 10:15:23.926666700+00:00,26,20,"Klar, wolkenlos",5,40,-260.0,260.0,-24.6,Sonntag,True,7
+2026-07-13,Ersteintritte,Mostelberg,515,765.0,2026-11-29 10:15:23.926666700+00:00,28,19,Klar mit Cirrus-Wolken,3,157,-250.0,250.0,-32.7,Montag,False,7
+2026-07-14,Ersteintritte,Mostelberg,505,615.0,2026-11-29 10:15:23.926666700+00:00,27,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,49,-110.0,110.0,-17.9,Dienstag,False,7
+2026-07-15,Ersteintritte,Mostelberg,393,350.0,2026-11-29 10:15:23.926666700+00:00,25,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,43.0,43.0,12.3,Mittwoch,False,7
+2026-07-16,Ersteintritte,Mostelberg,523,834.0,2026-11-29 10:15:23.926666700+00:00,26,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,83,-311.0,311.0,-37.3,Donnerstag,False,7
+2026-07-17,Ersteintritte,Mostelberg,320,350.0,2026-11-29 10:15:23.926666700+00:00,23,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-30.0,30.0,-8.6,Freitag,False,7
+2026-07-18,Ersteintritte,Mostelberg,489,513.0,2026-11-29 10:15:23.926666700+00:00,21,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,10,-24.0,24.0,-4.7,Samstag,True,7
+2026-07-19,Ersteintritte,Mostelberg,498,755.0,2026-11-29 10:15:23.926666700+00:00,19,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,8,-257.0,257.0,-34.0,Sonntag,True,7
+2026-07-20,Ersteintritte,Mostelberg,423,816.0,2026-11-29 10:15:23.926666700+00:00,21,13,Klar mit Cirrus-Wolken,1,26,-393.0,393.0,-48.2,Montag,False,7
+2026-07-21,Ersteintritte,Mostelberg,617,961.0,2026-11-29 10:15:23.926666700+00:00,19,12,Klar mit Cirrus-Wolken,2,39,-344.0,344.0,-35.8,Dienstag,False,7
+2026-07-22,Ersteintritte,Mostelberg,528,1064.0,2026-11-29 10:15:23.926666700+00:00,21,12,"Klar, vereinzelt Cirrus-Wolken",2,55,-536.0,536.0,-50.4,Mittwoch,False,7
+2026-07-23,Ersteintritte,Mostelberg,534,941.0,2026-11-29 10:15:23.926666700+00:00,20,14,"Klar, vereinzelt Cirrus-Wolken",1,3,-407.0,407.0,-43.3,Donnerstag,False,7
+2026-07-24,Ersteintritte,Mostelberg,581,1028.0,2026-11-29 10:15:23.926666700+00:00,22,12,"Klar, vereinzelt Cirrus-Wolken",1,30,-447.0,447.0,-43.5,Freitag,False,7
+2026-07-25,Ersteintritte,Mostelberg,486,1244.0,2026-11-29 10:15:23.926666700+00:00,26,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,31,-758.0,758.0,-60.9,Samstag,True,7
+2026-07-26,Ersteintritte,Mostelberg,414,631.0,2026-11-29 10:15:23.926666700+00:00,19,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,20,-217.0,217.0,-34.4,Sonntag,True,7
+2026-07-27,Ersteintritte,Mostelberg,292,651.0,2026-11-29 10:15:23.926666700+00:00,20,17,Nebel/niedere Schichtwolken,1,2,-359.0,359.0,-55.1,Montag,False,7
+2026-07-28,Ersteintritte,Mostelberg,696,1172.0,2026-11-29 10:15:23.926666700+00:00,26,15,"Klar, vereinzelt Cirrus-Wolken",2,7,-476.0,476.0,-40.6,Dienstag,False,7
+2026-07-29,Ersteintritte,Mostelberg,635,971.0,2026-11-29 10:15:23.926666700+00:00,29,22,"Klar, vereinzelt Cirrus-Wolken",1,30,-336.0,336.0,-34.6,Mittwoch,False,7
+2026-07-30,Ersteintritte,Mostelberg,650,743.0,2026-11-29 10:15:23.926666700+00:00,31,22,"Klar, vereinzelt Cirrus-Wolken",2,16,-93.0,93.0,-12.5,Donnerstag,False,7
+2026-07-31,Ersteintritte,Mostelberg,564,588.0,2026-11-29 10:15:23.926666700+00:00,30,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,1,-24.0,24.0,-4.1,Freitag,False,7
+2026-08-01,Ersteintritte,Mostelberg,432,794.0,2026-11-29 10:15:23.926666700+00:00,23,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,16,88,-362.0,362.0,-45.6,Samstag,True,8
+2026-08-02,Ersteintritte,Mostelberg,692,1284.0,2026-11-29 10:15:23.926666700+00:00,26,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,17,-592.0,592.0,-46.1,Sonntag,True,8
+2026-08-03,Ersteintritte,Mostelberg,429,695.0,2026-11-29 10:15:23.926666700+00:00,30,24,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,-266.0,266.0,-38.3,Montag,False,8
+2026-08-04,Ersteintritte,Mostelberg,810,858.0,2026-11-29 10:15:23.926666700+00:00,29,23,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,51,-48.0,48.0,-5.6,Dienstag,False,8
+2026-08-05,Ersteintritte,Mostelberg,333,854.0,2026-11-29 10:15:23.926666700+00:00,24,18,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,120,-521.0,521.0,-61.0,Mittwoch,False,8
+2026-08-06,Ersteintritte,Mostelberg,535,904.0,2026-11-29 10:15:23.926666700+00:00,22,19,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,2,-369.0,369.0,-40.8,Donnerstag,False,8
+2026-08-07,Ersteintritte,Mostelberg,556,1031.0,2026-11-29 10:15:23.926666700+00:00,22,16,"Klar, vereinzelt Cirrus-Wolken",3,37,-475.0,475.0,-46.1,Freitag,False,8
+2026-08-08,Ersteintritte,Mostelberg,755,1107.0,2026-11-29 10:15:23.926666700+00:00,25,17,"Klar, vereinzelt Cirrus-Wolken",5,33,-352.0,352.0,-31.8,Samstag,True,8
+2026-08-09,Ersteintritte,Mostelberg,739,1302.0,2026-11-29 10:15:23.926666700+00:00,29,21,"Klar, vereinzelt Cirrus-Wolken",7,56,-563.0,563.0,-43.2,Sonntag,True,8
+2026-08-10,Ersteintritte,Mostelberg,444,514.0,2026-11-29 10:15:23.926666700+00:00,27,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,13,-70.0,70.0,-13.6,Montag,False,8
+2026-08-11,Ersteintritte,Mostelberg,565,742.0,2026-11-29 10:15:23.926666700+00:00,26,19,"Klar, vereinzelt Cirrus-Wolken",1,40,-177.0,177.0,-23.9,Dienstag,False,8
+2026-08-12,Ersteintritte,Mostelberg,554,615.0,2026-11-29 10:15:23.926666700+00:00,27,19,"Klar, wolkenlos",2,17,-61.0,61.0,-9.9,Mittwoch,False,8
+2026-08-13,Ersteintritte,Mostelberg,627,680.0,2026-11-29 10:15:23.926666700+00:00,27,20,"Klar, wolkenlos",4,82,-53.0,53.0,-7.8,Donnerstag,False,8
+2026-08-14,Ersteintritte,Mostelberg,577,792.0,2026-11-29 10:15:23.926666700+00:00,29,23,"Klar, wolkenlos",8,223,-215.0,215.0,-27.1,Freitag,False,8
+2026-08-15,Ersteintritte,Mostelberg,562,1293.0,2026-11-29 10:15:23.926666700+00:00,28,22,"Klar, vereinzelt Cirrus-Wolken",6,150,-731.0,731.0,-56.5,Samstag,True,8
+2026-08-16,Ersteintritte,Mostelberg,358,1241.0,2026-11-29 10:15:23.926666700+00:00,25,21,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,11,153,-883.0,883.0,-71.2,Sonntag,True,8
+2026-08-17,Ersteintritte,Mostelberg,149,57.0,2026-11-29 10:15:23.926666700+00:00,21,16,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,92.0,92.0,161.4,Montag,False,8
+2026-08-18,Ersteintritte,Mostelberg,318,462.0,2026-11-29 10:15:23.926666700+00:00,21,16,Nebel/niedere Schichtwolken,6,98,-144.0,144.0,-31.2,Dienstag,False,8
+2026-08-19,Ersteintritte,Mostelberg,553,663.0,2026-11-29 10:15:23.926666700+00:00,25,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,51,-110.0,110.0,-16.6,Mittwoch,False,8
+2026-08-20,Ersteintritte,Mostelberg,313,191.0,2026-11-29 10:15:23.926666700+00:00,22,17,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,43,122.0,122.0,63.9,Donnerstag,False,8
+2026-08-21,Ersteintritte,Mostelberg,190,129.0,2026-11-29 10:15:23.926666700+00:00,18,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,2,75,61.0,61.0,47.3,Freitag,False,8
+2026-08-22,Ersteintritte,Mostelberg,286,883.0,2026-11-29 10:15:23.926666700+00:00,16,10,Nebel/niedere Schichtwolken,7,105,-597.0,597.0,-67.6,Samstag,True,8
+2026-08-23,Ersteintritte,Mostelberg,905,2218.0,2026-11-29 10:15:23.926666700+00:00,19,11,"Klar, vereinzelt Cirrus-Wolken",6,173,-1313.0,1313.0,-59.2,Sonntag,True,8
+2026-08-24,Ersteintritte,Mostelberg,353,441.0,2026-11-29 10:15:23.926666700+00:00,23,13,"Klar, vereinzelt Cirrus-Wolken",2,39,-88.0,88.0,-20.0,Montag,False,8
+2026-08-25,Ersteintritte,Mostelberg,264,361.0,2026-11-29 10:15:23.926666700+00:00,21,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,6,129,-97.0,97.0,-26.9,Dienstag,False,8
+2026-08-26,Ersteintritte,Mostelberg,552,721.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",3,66,-169.0,169.0,-23.4,Mittwoch,False,8
+2026-08-27,Ersteintritte,Mostelberg,437,574.0,2026-11-29 10:15:23.926666700+00:00,26,20,Klar mit Cirrus-Wolken,3,76,-137.0,137.0,-23.9,Donnerstag,False,8
+2026-08-28,Ersteintritte,Mostelberg,167,134.0,2026-11-29 10:15:23.926666700+00:00,23,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,0,0,33.0,33.0,24.6,Freitag,False,8
+2026-08-29,Ersteintritte,Mostelberg,531,1348.0,2026-11-29 10:15:23.926666700+00:00,19,13,Klar mit Cirrus-Wolken,9,201,-817.0,817.0,-60.6,Samstag,True,8
+2026-08-30,Ersteintritte,Mostelberg,788,2085.0,2026-11-29 10:15:23.926666700+00:00,21,14,Klar mit Cirrus-Wolken,8,19,-1297.0,1297.0,-62.2,Sonntag,True,8
+2026-08-31,Ersteintritte,Mostelberg,298,279.0,2026-11-29 10:15:23.926666700+00:00,17,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,103,19.0,19.0,6.8,Montag,False,8
+2026-09-01,Ersteintritte,Mostelberg,463,751.0,2026-11-29 10:15:23.926666700+00:00,20,12,"Klar, vereinzelt Cirrus-Wolken",15,458,-288.0,288.0,-38.3,Dienstag,False,9
+2026-09-02,Ersteintritte,Mostelberg,387,577.0,2026-11-29 10:15:23.926666700+00:00,21,13,"Klar, vereinzelt Cirrus-Wolken",6,157,-190.0,190.0,-32.9,Mittwoch,False,9
+2026-09-03,Ersteintritte,Mostelberg,404,711.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",10,286,-307.0,307.0,-43.2,Donnerstag,False,9
+2026-09-04,Ersteintritte,Mostelberg,505,567.0,2026-11-29 10:15:23.926666700+00:00,25,16,"Klar, wolkenlos",6,104,-62.0,62.0,-10.9,Freitag,False,9
+2026-09-05,Ersteintritte,Mostelberg,474,833.0,2026-11-29 10:15:23.926666700+00:00,20,16,Klar mit Cirrus-Wolken,4,122,-359.0,359.0,-43.1,Samstag,True,9
+2026-09-06,Ersteintritte,Mostelberg,934,1987.0,2026-11-29 10:15:23.926666700+00:00,23,14,"Klar, vereinzelt Cirrus-Wolken",8,217,-1053.0,1053.0,-53.0,Sonntag,True,9
+2026-09-07,Ersteintritte,Mostelberg,276,269.0,2026-11-29 10:15:23.926666700+00:00,25,20,Klar mit Cirrus-Wolken,0,0,7.0,7.0,2.6,Montag,False,9
+2026-09-08,Ersteintritte,Mostelberg,487,516.0,2026-11-29 10:15:23.926666700+00:00,26,20,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,3,90,-29.0,29.0,-5.6,Dienstag,False,9
+2026-09-09,Ersteintritte,Mostelberg,171,100.0,2026-11-29 10:15:23.926666700+00:00,16,10,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,5,101,71.0,71.0,71.0,Mittwoch,False,9
+2026-09-10,Ersteintritte,Mostelberg,135,292.0,2026-11-29 10:15:23.926666700+00:00,14,9,Klar mit Cirrus-Wolken,8,135,-157.0,157.0,-53.8,Donnerstag,False,9
+2026-09-11,Ersteintritte,Mostelberg,378,360.0,2026-11-29 10:15:23.926666700+00:00,16,9,Klar mit Cirrus-Wolken,1,10,18.0,18.0,5.0,Freitag,False,9
+2026-09-12,Ersteintritte,Mostelberg,627,1478.0,2026-11-29 10:15:23.926666700+00:00,18,10,"Klar, vereinzelt Cirrus-Wolken",11,295,-851.0,851.0,-57.6,Samstag,True,9
+2026-09-13,Ersteintritte,Mostelberg,1114,2039.0,2026-11-29 10:15:23.926666700+00:00,20,13,Wechselnd bewölkt,11,63,-925.0,925.0,-45.4,Sonntag,True,9
+2026-09-14,Ersteintritte,Mostelberg,317,322.0,2026-11-29 10:15:23.926666700+00:00,18,12,Wechselnd bewölkt,0,0,-5.0,5.0,-1.6,Montag,False,9
+2026-09-15,Ersteintritte,Mostelberg,537,598.0,2026-11-29 10:15:23.926666700+00:00,22,14,"Klar, vereinzelt Cirrus-Wolken",3,64,-61.0,61.0,-10.2,Dienstag,False,9
+2026-09-16,Ersteintritte,Mostelberg,194,134.0,2026-11-29 10:15:23.926666700+00:00,20,11,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,4,91,60.0,60.0,44.8,Mittwoch,False,9
+2026-09-17,Ersteintritte,Mostelberg,273,294.0,2026-11-29 10:15:23.926666700+00:00,16,9,Nebel/niedere Schichtwolken,3,28,-21.0,21.0,-7.1,Donnerstag,False,9
+2026-09-18,Ersteintritte,Mostelberg,201,341.0,2026-11-29 10:15:23.926666700+00:00,15,11,Klar mit Cirrus-Wolken,1,60,-140.0,140.0,-41.1,Freitag,False,9
+2026-09-19,Ersteintritte,Mostelberg,767,1105.0,2026-11-29 10:15:23.926666700+00:00,17,10,"Klar, vereinzelt Cirrus-Wolken",9,83,-338.0,338.0,-30.6,Samstag,True,9
+2026-09-20,Ersteintritte,Mostelberg,887,2155.0,2026-11-29 10:15:23.926666700+00:00,20,14,"Klar, vereinzelt Cirrus-Wolken",4,89,-1268.0,1268.0,-58.8,Sonntag,True,9
+2026-09-21,Ersteintritte,Mostelberg,278,286.0,2026-11-29 10:15:23.926666700+00:00,16,12,Klar mit Cirrus-Wolken,0,0,-8.0,8.0,-2.8,Montag,False,9
+2026-09-22,Ersteintritte,Mostelberg,460,592.0,2026-11-29 10:15:23.926666700+00:00,15,9,"Klar, vereinzelt Cirrus-Wolken",8,203,-132.0,132.0,-22.3,Dienstag,False,9
+2026-09-23,Ersteintritte,Mostelberg,523,795.0,2026-11-29 10:15:23.926666700+00:00,18,10,"Klar, wolkenlos",6,110,-272.0,272.0,-34.2,Mittwoch,False,9
+2026-09-24,Ersteintritte,Mostelberg,233,488.0,2026-11-29 10:15:23.926666700+00:00,17,13,Klar mit Cirrus-Wolken,5,170,-255.0,255.0,-52.3,Donnerstag,False,9
+2026-09-25,Ersteintritte,Mostelberg,395,505.0,2026-11-29 10:15:23.926666700+00:00,17,9,"Klar, vereinzelt Cirrus-Wolken",0,0,-110.0,110.0,-21.8,Freitag,False,9
+2026-09-26,Ersteintritte,Mostelberg,724,1226.0,2026-11-29 10:15:23.926666700+00:00,20,14,"Klar, wolkenlos",6,93,-502.0,502.0,-40.9,Samstag,True,9
+2026-09-27,Ersteintritte,Mostelberg,868,2032.0,2026-11-29 10:15:23.926666700+00:00,21,15,"Klar, wolkenlos",13,93,-1164.0,1164.0,-57.3,Sonntag,True,9
+2026-09-28,Ersteintritte,Mostelberg,491,878.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",1,23,-387.0,387.0,-44.1,Montag,False,9
+2026-09-29,Ersteintritte,Mostelberg,536,1006.0,2026-11-29 10:15:23.926666700+00:00,23,17,"Klar, vereinzelt Cirrus-Wolken",1,19,-470.0,470.0,-46.7,Dienstag,False,9
+2026-09-30,Ersteintritte,Mostelberg,432,1007.0,2026-11-29 10:15:23.926666700+00:00,23,16,"Klar, vereinzelt Cirrus-Wolken",3,44,-575.0,575.0,-57.1,Mittwoch,False,9
+2026-10-01,Ersteintritte,Mostelberg,405,398.0,2026-11-29 10:15:23.926666700+00:00,21,15,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,15,172,7.0,7.0,1.8,Donnerstag,False,10
+2026-10-02,Ersteintritte,Mostelberg,381,348.0,2026-11-29 10:15:23.926666700+00:00,16,11,Nebel/niedere Schichtwolken,5,148,33.0,33.0,9.5,Freitag,False,10
+2026-10-03,Ersteintritte,Mostelberg,714,1053.0,2026-11-29 10:15:23.926666700+00:00,18,11,"Klar, vereinzelt Cirrus-Wolken",26,98,-339.0,339.0,-32.2,Samstag,True,10
+2026-10-04,Ersteintritte,Mostelberg,826,1379.0,2026-11-29 10:15:23.926666700+00:00,18,13,Klar mit Cirrus-Wolken,5,57,-553.0,553.0,-40.1,Sonntag,True,10
+2026-10-05,Ersteintritte,Mostelberg,382,528.0,2026-11-29 10:15:23.926666700+00:00,17,13,Teilweise bewölkt mit vereinzelt Cirrus-Wolken,1,1,-146.0,146.0,-27.7,Montag,False,10
+2026-10-06,Ersteintritte,Mostelberg,530,1068.0,2026-11-29 10:15:23.926666700+00:00,17,11,"Klar, vereinzelt Cirrus-Wolken",3,7,-538.0,538.0,-50.4,Dienstag,False,10
+2026-10-07,Ersteintritte,Mostelberg,469,809.0,2026-11-29 10:15:23.926666700+00:00,19,14,Klar mit Cirrus-Wolken,1,1,-340.0,340.0,-42.0,Mittwoch,False,10
+2026-10-08,Ersteintritte,Mostelberg,151,20.0,2026-11-29 10:15:23.926666700+00:00,14,7,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,0,0,131.0,131.0,655.0,Donnerstag,False,10
+2026-10-09,Ersteintritte,Mostelberg,208,273.0,2026-11-29 10:15:23.926666700+00:00,9,6,Klar mit einigen niederen Wolken,5,23,-65.0,65.0,-23.8,Freitag,False,10
+2026-10-10,Ersteintritte,Mostelberg,168,101.0,2026-11-29 10:15:23.926666700+00:00,10,8,"Klar, aber dunstig mit einigen Cirrus-Wolken",9,28,67.0,67.0,66.3,Samstag,True,10
+2026-10-11,Ersteintritte,Mostelberg,263,610.0,2026-11-29 10:15:23.926666700+00:00,9,6,Nebel/niedere Schichtwolken,7,48,-347.0,347.0,-56.9,Sonntag,True,10
+2026-10-12,Ersteintritte,Mostelberg,452,488.0,2026-11-29 10:15:23.926666700+00:00,12,6,"Klar, vereinzelt Cirrus-Wolken",1,3,-36.0,36.0,-7.4,Montag,False,10
+2026-10-13,Ersteintritte,Mostelberg,333,563.0,2026-11-29 10:15:23.926666700+00:00,14,9,Nebel/niedere Schichtwolken,3,53,-230.0,230.0,-40.9,Dienstag,False,10
+2026-10-14,Ersteintritte,Mostelberg,538,478.0,2026-11-29 10:15:23.926666700+00:00,15,11,Klar mit Cirrus-Wolken,2,6,60.0,60.0,12.6,Mittwoch,False,10
+2026-10-15,Ersteintritte,Mostelberg,524,718.0,2026-11-29 10:15:23.926666700+00:00,17,11,"Klar, vereinzelt Cirrus-Wolken",3,11,-194.0,194.0,-27.0,Donnerstag,False,10
+2026-10-16,Ersteintritte,Mostelberg,372,919.0,2026-11-29 10:15:23.926666700+00:00,17,12,Klar mit Cirrus-Wolken,5,10,-547.0,547.0,-59.5,Freitag,False,10
+2026-10-17,Ersteintritte,Mostelberg,190,228.0,2026-11-29 10:15:23.926666700+00:00,13,8,"Klar, aber dunstig mit einigen Cirrus-Wolken",8,42,-38.0,38.0,-16.7,Samstag,True,10
+2026-10-18,Ersteintritte,Mostelberg,214,232.0,2026-11-29 10:15:23.926666700+00:00,10,7,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,7,42,-18.0,18.0,-7.8,Sonntag,True,10
+2026-10-19,Ersteintritte,Mostelberg,302,108.0,2026-11-29 10:15:23.926666700+00:00,14,8,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,194.0,194.0,179.6,Montag,False,10
+2026-10-20,Ersteintritte,Mostelberg,187,426.0,2026-11-29 10:15:23.926666700+00:00,16,12,Klar mit Cirrus-Wolken,4,132,-239.0,239.0,-56.1,Dienstag,False,10
+2026-10-21,Ersteintritte,Mostelberg,138,64.0,2026-11-29 10:15:23.926666700+00:00,8,5,Klar mit einigen niederen Wolken sowie Cirrus-Wolken,1,23,74.0,74.0,115.6,Mittwoch,False,10
+2026-10-22,Ersteintritte,Mostelberg,266,335.0,2026-11-29 10:15:23.926666700+00:00,7,2,"Klar, vereinzelt Cirrus-Wolken",4,58,-69.0,69.0,-20.6,Donnerstag,False,10
+2026-10-23,Ersteintritte,Mostelberg,142,84.0,2026-11-29 10:15:23.926666700+00:00,10,5,Nebel/niedere Schichtwolken,0,0,58.0,58.0,69.0,Freitag,False,10
+2026-10-24,Ersteintritte,Mostelberg,200,113.0,2026-11-29 10:15:23.926666700+00:00,3,2,"Wechselhaft, vereinzelt Cirrus-Wolken und Gewitter möglich",1,40,87.0,87.0,77.0,Samstag,True,10
+2026-10-25,Ersteintritte,Mostelberg,333,92.0,2026-11-29 10:15:23.926666700+00:00,11,6,"Klar, aber dunstig mit einigen Cirrus-Wolken",1,22,241.0,241.0,262.0,Sonntag,True,10
+2026-10-26,Ersteintritte,Mostelberg,148,163.0,2026-11-29 10:15:23.926666700+00:00,9,2,Klar mit Cirrus-Wolken,0,0,-15.0,15.0,-9.2,Montag,False,10
+2026-10-27,Ersteintritte,Mostelberg,408,434.0,2026-11-29 10:15:23.926666700+00:00,16,11,"Klar, vereinzelt Cirrus-Wolken",1,2,-26.0,26.0,-6.0,Dienstag,False,10
+2026-10-28,Ersteintritte,Mostelberg,141,47.0,2026-11-29 10:15:23.926666700+00:00,11,6,Nebel/niedere Schichtwolken,0,0,94.0,94.0,200.0,Mittwoch,False,10
+2026-10-29,Ersteintritte,Mostelberg,157,133.0,2026-11-29 10:15:23.926666700+00:00,10,6,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,0,0,24.0,24.0,18.0,Donnerstag,False,10
+2026-10-30,Ersteintritte,Mostelberg,166,156.0,2026-11-29 10:15:23.926666700+00:00,8,3,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,1,2,10.0,10.0,6.4,Freitag,False,10
+2026-10-31,Ersteintritte,Mostelberg,187,334.0,2026-11-29 10:15:23.926666700+00:00,7,4,Klar mit einigen niederen Wolken sowie vereinzelt Cirrus-Wolken,2,23,-147.0,147.0,-44.0,Samstag,True,10
+2026-11-01,Ersteintritte,Mostelberg,260,714.0,2026-11-29 10:15:23.926666700+00:00,4,2,Klar mit Cirrus-Wolken,3,26,-454.0,454.0,-63.6,Sonntag,True,11
+2026-11-08,Ersteintritte,Mostelberg,0,730.0,2026-11-29 10:15:23.926666700+00:00,8,2,Klar mit Cirrus-Wolken,0,0,-730.0,730.0,-100.0,Sonntag,True,11
+2026-11-14,Ersteintritte,Mostelberg,0,332.0,2026-11-29 10:15:23.926666700+00:00,6,0,"Klar, vereinzelt Cirrus-Wolken",0,0,-332.0,332.0,-100.0,Samstag,True,11
+2026-11-15,Ersteintritte,Mostelberg,479,219.0,2026-11-29 10:15:23.926666700+00:00,9,6,Wechselnd bewölkt,0,0,260.0,260.0,118.7,Sonntag,True,11

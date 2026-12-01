@@ -70,15 +70,18 @@ Das Skript `Daten.py` erledigt folgende Schritte:
 | `fehler` | Prognose minus tatsächlicher Wert (positiv = Prognose zu hoch) |
 | `abweichung_abs` | Absoluter Prognosefehler |
 | `abweichung_prozent` | Absoluter Fehler in Prozent des tatsächlichen Werts |
+| `wochentag` | Wochentag aus `datum` abgeleitet (Montag bis Sonntag) |
+| `wochenende` | `True` für Samstag und Sonntag, sonst `False` |
+| `monat` | Monat aus `datum` abgeleitet (1 bis 12) |
 
-Der Wochentag wird bei Bedarf aus `datum` abgeleitet.
+Wochentag, Wochenende und Monat werden im Skript direkt aus `datum` abgeleitet.
 
 ## Methoden
 
 1. **Deskriptive Auswertung:** Vergleich von Prognose und tatsächlichem Wert, Bias, MAE, RMSE, grafische Darstellung.
 2. **Hypothesentest:** Prüfung, ob die mittlere Differenz von null abweicht. Vorher wird die Normalverteilung geprüft.
 3. **Regressionsmodelle:**
-   - **OLS:** Der Fehler oder der tatsächliche Wert wird durch Wochentag, Temperatur, Wetter und Anzahl Reservationen erklärt.
+   - **OLS:** Der Fehler oder der tatsächliche Wert wird durch Wochentag, Wochenende, Monat, Temperatur, Wetter und Anzahl Reservationen erklärt.
    - **GLM:** Poisson- oder Negativ-Binomial-Modell für Zähldaten, mit Prüfung auf Überdispersion.
 
 Die Modelle werden anhand von Residualdiagnostik, Signifikanz der Koeffizienten und Modellgüte verglichen.

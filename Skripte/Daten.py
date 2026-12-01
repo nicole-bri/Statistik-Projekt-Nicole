@@ -54,13 +54,20 @@ df["prognoseZeit"] = pd.to_datetime(df["prognoseZeit"], utc=True)
 
 df["fehler"] = df["prognose"] - df["tatsaechlicherWert"]
 df["abweichung_abs"] = df["fehler"].abs()
-df["abweichung_prozent"] = (df["fehler"] / df["tatsaechlicherWert"] * 100).round(1)
+df["abweichung_prozent"] = (df["fehler"].abs() / df["tatsaechlicherWert"] * 100).round(1)
 
 df = (
     df.sort_values("prognoseZeit")
       .drop_duplicates(subset=["ort", "bezeichnung", "datum"], keep="last")
       .sort_values("datum")
 )
+
+df["datum"] = pd.to_datetime(df["datum"])
+
+wochentage = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+df["wochentag"] = df["datum"].dt.dayofweek.map(lambda i: wochentage[i])
+df["wochenende"] = df["datum"].dt.dayofweek >= 5
+df["monat"] = df["datum"].dt.month
 
 ausgabe = ausgabe_ordner / "prognose_vs_tatsaechlich.csv"
 df.to_csv(ausgabe, index=False, encoding="utf-8-sig")
