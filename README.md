@@ -107,25 +107,30 @@ Noch offen:
 
 ```text
 Statistik-Projekt-Nicole/
-├── Daten.py                        # Datenaufbereitung und Kennzahlen
-├── prognose_vs_tatsaechlich.csv    # bereinigter Datensatz (665 Tage)
-├── README.md
-└── .gitignore                      # schliesst die lokalen Rohdaten aus
+├── Daten/
+│   └── prognose_vs_tatsaechlich.csv
+├── Skripte/
+│   └── Daten.py
+├── Projekt Dateien/        (lokal, nicht im Repository)
+├── .gitignore
+└── README.md
 ```
+
+`Projekt Dateien/` enthält die Rohdaten und wird über die `.gitignore` vom Repository ausgeschlossen.
 
 ## Reproduzierbarkeit
 
-Um `Daten.py` selbst auszuführen, braucht man die lokalen Rohdaten. Sie liegen nicht im Repository.
+Um `Skripte/Daten.py` selbst auszuführen, braucht man die lokalen Rohdaten. Sie liegen nicht im Repository.
 
-1. Die 106 Dateien in einen Ordner `Projekt Dateien` neben `Daten.py` legen
+1. Die 106 Dateien in einen Ordner `Projekt Dateien` im Hauptordner des Projekts legen (neben `Skripte/`)
 2. `pip install pandas`
-3. `python Daten.py`
+3. `python Skripte/Daten.py`
 
 Ohne Rohdaten kann die Analyse direkt mit `prognose_vs_tatsaechlich.csv` nachvollzogen werden. Die CSV verwendet Kommas als Trennzeichen. In Excel daher über `Daten` → `Aus Text/CSV` importieren.
 
 ## Arbeitsweise
 
-Ab dem Zusammenfügen der Daten arbeite ich mit Git. Jede Woche hat einen eigenen Branch (aktuell `woche-1`). Die Commits dokumentieren die einzelnen Arbeitsschritte. Die Schritte davor, das Einlesen und Zusammenfügen der Rohdaten, geschahen lokal und sind in `Daten.py` festgehalten.
+Ab dem Zusammenfügen der Daten arbeite ich mit Git. Jede Woche hat einen eigenen Branch (aktuell `woche-1`). Die Commits dokumentieren die einzelnen Arbeitsschritte. Die Schritte davor, das Einlesen und Zusammenfügen der Rohdaten, geschahen lokal und sind in `Skripte/Daten.py` festgehalten.
 
 ## Limitationen
 
