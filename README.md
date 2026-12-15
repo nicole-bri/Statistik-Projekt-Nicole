@@ -39,7 +39,7 @@ Die Abweichung ist definiert als `fehler = prognose - tatsaechlicherWert`. Ein p
 
 ## Daten
 
-Zeitraum: 02.09.2024 bis 15.11.2026, 665 Betriebstage mit Prognose und Ist-Wert. Es handelt sich um eine Reihe (`bezeichnung` = Ersteintritte, `ort` = Mostelberg). Zwischen den Betriebsphasen gibt es saisonale Lücken, etwa im November sowie im März und April. Tage mit `keinBetrieb = true` wurden entfernt. Im Datensatz fehlen keine Werte.
+Zeitraum: 02.09.2024 bis 15.11.2026, 665 Betriebstage mit Prognose und Ist-Wert. Es handelt sich um eine Reihe (`bezeichnung` = Ersteintritte, `ort` = Mostelberg). Zwischen den Betriebsphasen gibt es saisonale Lücken, etwa im November sowie im März und April. Tage mit `keinBetrieb = true` wurden entfernt. Im Datensatz fehlen keine Werte. Für die Modelle wurden 4 Tage mit Prognose = 0 ausgeschlossen (661 Tage), weil der relative und der standardisierte Fehler dort nicht definiert sind.
 
 | Datei | Inhalt |
 |---|---|
@@ -77,22 +77,21 @@ Datenaufbereitung (`Skripte/Daten.py`): Es werden die JSON-Rohdateien der Progno
 
 ## Methodik
 
-1. **Plausibilitätsprüfung und explorative Analyse:** fehlende Werte, Duplikate, Ausreisser und Lücken in der Zeitreihe. Visualisierung von Prognose und Ist (Zeitreihe, Streudiagramm), der Fehlerverteilung sowie des Fehlers nach Wochentag, Ferien, Wetter und Monat. Kennzahlen: Bias, MAE, RMSE.
-2. **Hypothesentest zum Bias (H1):** Normalitätsprüfung der Fehler (QQ-Plot, Shapiro-Wilk). Danach t-Test oder Wilcoxon-Test.
-3. **Transformation der Zielvariable:** Bei hohen Prognosen sind grössere Abweichungen zu erwarten (Heteroskedastizität). Diese wird mit Residuen gegen Prognose geprüft. Bei Bedarf wird die Zielvariable transformiert, etwa relativer Fehler, standardisierter Fehler (Ist minus Prognose, geteilt durch Wurzel der Prognose) oder Log-Verhältnis. Verglichen werden die Plots vor und nach der Transformation.
-4. **OLS-Regression (H2):** Fehler (transformiert) ~ Wochenende + Schulferien + Feiertag + Wetterkategorie + Temperatur + Saison. Prüfung der Multikollinearität (VIF), da sich die Schulferien der Kantone stark überlappen. Deshalb werden sie zu einer Variablen zusammengefasst, etwa der Anzahl Kantone mit Ferien.
-5. **Residuendiagnostik und Autokorrelation (H3):** QQ-Plot, Residuen gegen angepasste Werte, einflussreiche Punkte (Cook's Distance), ACF-Plot und Durbin-Watson-Test. Bei Autokorrelation werden Prädiktoren ergänzt oder robuste Standardfehler (HAC) verwendet.
+1. **Plausibilitätsprüfung und explorative Analyse:** fehlende Werte, Duplikate, Nullen, negative Werte, Ausreisser und Lücken in der Zeitreihe. Visualisierung von Prognose und Ist (Zeitreihe, Streudiagramm), der Fehlerverteilung sowie des Fehlers nach Wochentag, Ferien, Wetter, Saison, Feiertag und Temperatur. Kennzahlen: Bias, MAE, RMSE. Vier Tage mit Prognose = 0 werden für die weitere Analyse ausgeschlossen (661 Tage), weil Prognose im Nenner des relativen und des standardisierten Fehlers steht.
+2. **Hypothesentest zum Bias (H1):** Normalitätsprüfung der Fehler (QQ-Plot, Shapiro-Wilk). Danach t-Test und Wilcoxon-Vorzeichen-Rang-Test.
+3. **Transformation der Zielvariable:** Bei hohen Prognosen sind grössere Abweichungen zu erwarten (Heteroskedastizität). Diese wird mit Streuung je Prognose-Quartil, Spearman-Korrelation, Residuen gegen Prognose und dem Breusch-Pagan-Test geprüft. Verglichen werden vier Zielvariablen: Fehler (Prognose minus Ist), relativer Fehler (Fehler / Prognose), standardisierter Fehler (Fehler / Wurzel der Prognose) und das Log-Verhältnis log((Prognose+1)/(Ist+1)). Gewählt wurde das Log-Verhältnis, weil Über- und Unterschätzung symmetrisch behandelt werden und die Streuung gegenüber der Rohabweichung deutlich gleichmässiger ist.
+4. **OLS-Regression (H2):** Log-Verhältnis ~ Wochenende + Anzahl Kantone mit Schulferien + Feiertag + Wetterkategorie (Referenz: Klar) + Gewitter möglich + mittlere Temperatur + Saison (Referenz: Sommer). Die Schulferien der vier Kantone überlappen stark und werden deshalb zu einer Variablen zusammengefasst. Multikollinearität wird mit dem VIF geprüft.
+5. **Residuendiagnostik und Autokorrelation (H3):** QQ-Plot, Residuen gegen angepasste Werte, einflussreiche Punkte (Cook's Distance), ACF-Plot, Durbin-Watson-Test und Ljung-Box-Test. Bei Autokorrelation wird ein Lag-Term (Fehler des Vortages) als Prädiktor ergänzt, und es werden robuste Standardfehler (HAC, Newey-West) verwendet.
+6. **Robustheit:** Wiederholung der Regression mit HAC-Standardfehlern mit 14 statt 7 Lags, ohne einflussreiche Punkte und mit dem standardisierten Fehler als Zielvariable.
 
-Hinweis: Der Durbin-Watson-Test und HAC-Standardfehler wurden in der Vorlesung nicht behandelt. Sie werden im Notebook kurz theoretisch erläutert.
+Hinweis: Shapiro-Wilk, ACF, Breusch-Pagan, Durbin-Watson, Ljung-Box, Cook's Distance, Lag-Term und HAC-Standardfehler wurden in der Vorlesung nicht behandelt. Sie werden im Notebook kurz theoretisch erläutert.
 
 ## Ergebnisse
 
-Wird nach Abschluss der Analyse ergänzt:
-
-- Ergebnis des Tests zum Bias (H1)
-- Gewählte Transformation und Begründung
-- Signifikante Einflussfaktoren im OLS-Modell (H2)
-- Ergebnis zur Autokorrelation der Residuen (H3)
+- **H1 (Bias):** Der mittlere Fehler beträgt −12.7 Eintritte (95-%-KI [−38.4, 13.0]). Der t-Test (p ≈ 0.33) und der Wilcoxon-Test (p ≈ 0.42) verwerfen H0 nicht. Es gibt keinen Hinweis auf einen systematischen Bias im Mittel. MAE ≈ 231, RMSE ≈ 337.
+- **Streuung:** Die Abweichung wächst mit der Prognose (Spearman ρ ≈ 0.62). Als Zielvariable wird das log-Verhältnis Prognose/Ist verwendet.
+- **H2 (Faktoren):** Das OLS-Modell ist signifikant (F-Test p < 0.001, R² ≈ 0.27). Mit HAC-Standardfehlern sind Niederschlag, Bedeckt/Nebel, Wochenende, Feiertag, Temperatur, Schulferien und Frühling signifikant. Bei Niederschlag und Bedeckt/Nebel überschätzt die Prognose stärker. Am Wochenende, an Feiertagen, bei höherer Temperatur, in den Ferien und im Frühling überschätzt sie weniger. H0 wird verworfen.
+- **H3 (Autokorrelation):** Durbin-Watson ≈ 1.76, der Ljung-Box-Test ist signifikant. Der Vortagsfehler ist signifikant (Koeffizient ≈ 0.15), danach liegt Durbin-Watson bei ≈ 2.05. Der Prognose fehlen also noch Effekte.
 
 ## Limitationen
 
@@ -107,11 +106,12 @@ Wird nach Abschluss der Analyse ergänzt:
 
 1. Repository klonen.
 2. Pakete installieren: `pip install pandas numpy matplotlib seaborn scipy statsmodels holidays`
-3. Das Notebook `projekt_nicole.ipynb` von oben nach unten ausführen. Es liest die Dateien im Ordner `Daten/`.
-4. Optional: Die Daten werden mit `Skripte/externe_daten.py` und `Skripte/Daten.py` erzeugt. Python-Version: [z. B. 3.11].
+3. Das Notebook `projekt_nicole.ipynb` von oben nach unten ausführen. Es liest die Dateien im Ordner `Daten/` und enthält die gesamte Analyse.
+4. Optional: Die CSV-Dateien wurden mit `Skripte/externe_daten.py` und `Skripte/Daten.py` erzeugt. Die Rohdateien der Prognosen sind nicht Teil des Repositories. Für das Notebook genügt `Daten/prognose_vs_tatsaechlich.csv`.
 
 ## Projektstruktur
 
+- `projekt_nicole.ipynb`: Notebook mit der gesamten Analyse
 - `Daten/`: CSV-Dateien (Prognose, externe Daten, Feiertage, Schulferien)
 - `Skripte/`: Datenaufbereitung (`Daten.py`, `externe_daten.py`)
 - `README.md`: diese Datei
