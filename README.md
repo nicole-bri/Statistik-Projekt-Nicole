@@ -1,80 +1,123 @@
+Hier ist das gesamte README als Text. Ich habe es in einen einzigen Block gesetzt und alle inneren Codeblöcke entfernt, damit nichts abbricht. Ersetze `[Notebookname]` und `[z. B. 3.11]` selbst.
+
+~~~~markdown
 # Statistik-Projekt-Nicole
- individuelle Projektarbeit Statistik 2
-# Vorhersage der Einzeleintritte bei der Bergbahn Sattel Hochstuckli
+
+Individuelle Projektarbeit im Modul Statistik 2 (EDS STAT02, HS26), Hochschule Luzern.
+
+# Prognosegüte der Ersteintritte bei der Bergbahn Sattel Hochstuckli
 
 ## Kurzbeschreibung
 
-Dieses Projekt untersucht, wie zuverlässig ein Prognoseprogramm die Anzahl der Einzeleintritte bei der Bergbahn Sattel Hochstuckli vorhersagt. Dazu werden die prognostizierten Werte mit den tatsächlich gezählten Einzeleintritten verglichen.
+Das Projekt untersucht, wie gut das Prognoseprogramm der Bergbahn Sattel Hochstuckli die tägliche Anzahl Ersteintritte vorhersagt und wovon die Abweichung zwischen Prognose und Realität abhängt. Die bestehende Prognose dient als Referenz. Es wird kein eigenes Prognosemodell (z. B. Poisson-GLM) geschätzt. Zielvariable ist die Abweichung zwischen Prognose und tatsächlichem Wert.
 
-Im Zentrum steht die Frage, ob die Vorhersage systematisch von der Realität abweicht. Die Analyse kombiniert einen Hypothesentest mit Regressionsmodellen (OLS und GLM) und ordnet das Projekt damit thematisch in die Vorlesung ein.
+Methodisch verankert ist die Arbeit in der Vorlesung durch Hypothesentests, OLS-Regression und Residuendiagnostik.
 
 ## Fragestellung
 
-Die Arbeit geht von folgenden Fragen aus:
-
-1. Unterscheidet sich die vorhergesagte Anzahl Einzeleintritte systematisch von der tatsächlich beobachteten Anzahl?
-2. Wie gross sind die Abweichungen im Durchschnitt, und streuen sie stark?
-3. Welche Faktoren erklären die Abweichungen, zum Beispiel Wochentag, Ferien, Feiertage, Wetter oder Saison?
-4. Eignet sich ein GLM für Zähldaten besser als ein klassisches OLS-Modell?
+1. Weicht die Prognose im Mittel systematisch von den tatsächlichen Ersteintritten ab (Bias)?
+2. Wie gross sind die Abweichungen (MAE, RMSE), und wächst ihre Streuung mit der Höhe der Prognose?
+3. Welche Faktoren erklären die Abweichung: Wochentag/Wochenende, Schulferien, Feiertage, Wetter, Temperatur, Saison?
+4. Sind die Abweichungen aufeinanderfolgender Tage ähnlich (Autokorrelation)? Das würde auf Effekte hinweisen, die in der Prognose noch fehlen.
 
 ## Hypothesen
 
-Für den Hypothesentest wird die Differenz zwischen Vorhersage und tatsächlichem Wert betrachtet:
+Die Abweichung ist definiert als `fehler = prognose - tatsaechlicherWert`. Ein positiver Wert bedeutet, dass die Prognose den tatsächlichen Wert überschätzt.
 
-- **Nullhypothese \(H_0\):** Der mittlere Unterschied zwischen Prognose und tatsächlichem Wert ist null. Die Vorhersage ist also im Mittel unverzerrt.
-- **Alternativhypothese \(H_1\):** Der mittlere Unterschied ist ungleich null. Die Vorhersage weicht systematisch vom tatsächlichen Wert ab.
-
-Je nach Verteilung der Differenzen wird ein gepaarter t-Test oder ein Wilcoxon-Vorzeichen-Rang-Test verwendet. Zusätzlich werden Bias, MAE und RMSE berechnet, um die Prognosegüte zu beschreiben.
+- **H1 (Bias):**
+  - H0: Der mittlere Fehler ist null.
+  - H1: Der mittlere Fehler ist ungleich null.
+  - Test: t-Test auf dem Fehler (gepaarter t-Test von Prognose und IST). Bei schiefer Verteilung zusätzlich Wilcoxon-Vorzeichen-Rang-Test.
+- **H2 (Einflussfaktoren):**
+  - H0: Wochenende, Schulferien, Feiertage, Wetter und Temperatur haben keinen Einfluss auf die Abweichung.
+  - H1: Mindestens ein Faktor beeinflusst die Abweichung.
+  - Test: OLS-Regression der (transformierten) Abweichung mit t-Tests der Koeffizienten und F-Test des Gesamtmodells.
+- **H3 (Autokorrelation):**
+  - H0: Die Residuen aufeinanderfolgender Tage sind unkorreliert.
+  - H1: Es besteht Autokorrelation.
+  - Test: ACF-Plot und Durbin-Watson-Test.
 
 ## Daten
 
-Der Datensatz enthält pro Tag mindestens folgende Variablen:
+Zeitraum: 02.09.2024 bis 15.11.2026, 665 Betriebstage mit Prognose und Ist-Wert. Es handelt sich um eine Reihe (`bezeichnung` = Ersteintritte, `ort` = Mostelberg). Zwischen den Betriebsphasen gibt es saisonale Lücken, etwa im November sowie im März und April. Tage mit `keinBetrieb = true` wurden entfernt. Im Datensatz fehlen keine Werte.
+
+| Datei | Inhalt |
+|---|---|
+| `Daten/prognose_vs_tatsaechlich.csv` | Tagesdaten: Prognose, Ist-Wert, Wetter, Reservationen, Fehlermasse, Zeit-, Feiertags- und Ferienmerkmale |
+| `Daten/externe_daten.csv` | Kalender mit Feiertagen und Schulferien der Kantone SZ, ZH, ZG, LU (ab 02.09.2024) |
+| `Daten/feiertage_kantone.csv` | Feiertage pro Kanton (Python-Paket `holidays`) |
+| `Daten/schulferien_kantone.csv` | Schulferien pro Kanton (Start, Ende, Ferienart) |
+
+Wichtige Variablen:
 
 | Variable | Beschreibung |
 |---|---|
 | `datum` | Tag der Beobachtung |
-| `prognose` | Vom Programm vorhergesagte Anzahl Einzeleintritte |
-| `ist` | Tatsächlich gezählte Anzahl Einzeleintritte |
-| `differenz` | Differenz zwischen Prognose und IST |
-| `wochentag` | Wochentag |
-| `ferien` | Ferienzeit ja/nein |
-| `feiertag` | Feiertag ja/nein |
-| `wetter` | Wetterkategorie oder Wetterindikator |
-| `saison` | Saison oder Monat |
+| `prognose` | Prognostizierte Ersteintritte |
+| `tatsaechlicherWert` | Gezählte Ersteintritte |
+| `fehler` | Prognose minus tatsächlicher Wert |
+| `abweichung_abs`, `abweichung_prozent` | Absoluter und prozentualer Fehler |
+| `wochentag`, `wochenende`, `monat` | Zeitmerkmale |
+| `wetter`, `wetter_kategorie`, `wetter_gewitter_moeglich` | Wettertext und abgeleitete Kategorie (Niederschlag, Wechselhaft, Bedeckt/Nebel, Wolkig, Klar) |
+| `temperaturMax`, `temperaturMin`, `temperatur_mittel`, `temperatur_spanne` | Temperaturen der Wettervorhersage |
+| `anzahlReservationen`, `anzahlReservationPersonen` | Reservationen für den Tag |
+| `feiertag_xx`, `schulferien_xx` | Feiertag bzw. Schulferien in SZ, ZH, ZG, LU (0/1) |
 
-Die Daten stammen aus dem Prognoseprogramm der Bergbahn sowie aus den tatsächlichen Zählungen.
+Datenaufbereitung (`Skripte/Daten.py`): Es werden die JSON-Rohdateien der Prognosen eingelesen. Tage ohne Betrieb werden entfernt. Pro Tag wird die neueste Prognose behalten. Dazu kommen Fehlermasse, Zeit- und Wettermerkmale sowie die Kalenderdaten aus `Skripte/externe_daten.py`.
 
-## Methoden
+## Erste Befunde der Datenprüfung
 
-Die Analyse erfolgt in drei Schritten:
+- Mittlerer Fehler (Bias): ca. -15 Eintritte (Prognose liegt im Schnitt leicht unter dem Ist-Wert). MAE ca. 232, RMSE ca. 338.
+- Prognose und Ist-Wert korrelieren stark (r ca. 0.72).
+- Die Streuung des Fehlers wächst mit der Prognose: Standardabweichung ca. 115 im untersten und ca. 527 im obersten Quartil der Prognose. Das spricht für eine Transformation der Zielvariable.
+- Die Fehler sind nicht normalverteilt (Shapiro-Wilk: p < 0.001).
+- Der Fehler am Folgetag ist ähnlich (Autokorrelation 1. Ordnung ca. 0.46). Es fehlen also wahrscheinlich Effekte in der Prognose.
+- Am Wochenende ist die Streuung grösser (Standardabweichung ca. 472 gegenüber ca. 249 unter der Woche).
+- Der prozentuale Fehler ist bei kleinen Ist-Werten extrem gross (Maximum ca. 9100%). Er eignet sich deshalb nur eingeschränkt als Zielvariable.
 
-1. **Deskriptive Auswertung:** Vergleich von Prognose und IST, Berechnung von Bias, MAE und RMSE sowie grafische Darstellung der Zeitreihen und Differenzen.
-2. **Hypothesentest:** Prüfung, ob die mittlere Differenz signifikant von null abweicht. Vor dem Test wird geprüft, ob die Differenzen normalverteilt sind.
-3. **Regressionsmodelle:**
-   - **OLS:** Die Differenz oder der tatsächliche Wert wird durch Wochentag, Ferien, Feiertage, Wetter und Saison erklärt.
-   - **GLM:** Da es sich bei den Einzeleintritten um Zähldaten handelt, wird ein Poisson- oder Negativ-Binomial-Modell geschätzt. Eine Überdispersion wird geprüft und bei Bedarf durch ein Negativ-Binomial-Modell berücksichtigt.
+## Methodik
 
-Die Modelle werden anhand von Residualdiagnostik, Signifikanz der Koeffizienten und Modellgüte verglichen.
+1. **Plausibilitätsprüfung und explorative Analyse:** fehlende Werte, Duplikate, Ausreisser und Lücken in der Zeitreihe. Visualisierung von Prognose und Ist (Zeitreihe, Streudiagramm), der Fehlerverteilung sowie des Fehlers nach Wochentag, Ferien, Wetter und Monat. Kennzahlen: Bias, MAE, RMSE.
+2. **Hypothesentest zum Bias (H1):** Normalitätsprüfung der Fehler (QQ-Plot, Shapiro-Wilk). Danach t-Test oder Wilcoxon-Test.
+3. **Transformation der Zielvariable:** Bei hohen Prognosen sind grössere Abweichungen zu erwarten (Heteroskedastizität). Diese wird mit Residuen gegen Prognose geprüft. Bei Bedarf wird die Zielvariable transformiert, etwa relativer Fehler, standardisierter Fehler (Ist minus Prognose, geteilt durch Wurzel der Prognose) oder Log-Verhältnis. Verglichen werden die Plots vor und nach der Transformation.
+4. **OLS-Regression (H2):** Fehler (transformiert) ~ Wochenende + Schulferien + Feiertag + Wetterkategorie + Temperatur + Saison. Prüfung der Multikollinearität (VIF), da sich die Schulferien der Kantone stark überlappen. Deshalb werden sie zu einer Variablen zusammengefasst, etwa der Anzahl Kantone mit Ferien.
+5. **Residuendiagnostik und Autokorrelation (H3):** QQ-Plot, Residuen gegen angepasste Werte, einflussreiche Punkte (Cook's Distance), ACF-Plot und Durbin-Watson-Test. Bei Autokorrelation werden Prädiktoren ergänzt oder robuste Standardfehler (HAC) verwendet.
+
+Hinweis: Der Durbin-Watson-Test und HAC-Standardfehler wurden in der Vorlesung nicht behandelt. Sie werden im Notebook kurz theoretisch erläutert.
 
 ## Ergebnisse
 
-Die zentralen Ergebnisse werden hier nach Abschluss der Analyse ergänzt:
+Wird nach Abschluss der Analyse ergänzt:
 
-- Mittlere Differenz zwischen Prognose und IST
-- p-Wert des Hypothesentests und Interpretation
-- MAE und RMSE der Prognose
-- Signifikante Einflussfaktoren im OLS-Modell
-- Vergleich zwischen Poisson-, Negativ-Binomial- und OLS-Modell
+- Ergebnis des Tests zum Bias (H1)
+- Gewählte Transformation und Begründung
+- Signifikante Einflussfaktoren im OLS-Modell (H2)
+- Ergebnis zur Autokorrelation der Residuen (H3)
 
 ## Limitationen
 
-Die Analyse ist beobachtend. Wetter, kurzfristige Events, Ausfälle von Anlagen oder Änderungen am Prognoseprogramm können die tatsächlichen Einzeleintritte beeinflussen und die Ergebnisse verzerren. Zudem hängt die Aussagekraft davon ab, wie vollständig und konsistent die Prognose- und Zähldaten vorliegen.
+- Die Analyse ist beobachtend, die Ergebnisse sind keine Kausalaussagen.
+- Das Wetter stammt aus der Wettervorhersage (Ort Mostelberg), nicht aus Messungen.
+- Pro Tag wird die neueste Prognose verwendet. Der Prognosehorizont kann deshalb variieren.
+- An wenigen Tagen ist die Prognose 0 (z. B. 08.11.2025, 09.11.2025, 08.11.2026, 14.11.2026). Der relative Fehler ist dort nicht definiert.
+- Events, Anlagenausfälle oder Änderungen am Prognoseprogramm sind nicht erfasst.
+- Schulferien stammen aus einer manuell erstellten Tabelle, Feiertage aus dem Paket `holidays`.
 
-## Kontext
+## Ausführung
 
-Das Projekt entsteht im Rahmen des Moduls Statistik 2 an der Hochschule Luzern. Es ist thematisch in den Bereichen Hypothesentest, OLS und GLM verankert.
+1. Repository klonen.
+2. Pakete installieren: `pip install pandas numpy matplotlib seaborn scipy statsmodels holidays`
+3. Das Notebook `projekt_nicole.ipynb` von oben nach unten ausführen. Es liest die Dateien im Ordner `Daten/`.
+4. Optional: Die Daten werden mit `Skripte/externe_daten.py` und `Skripte/Daten.py` erzeugt. Python-Version: [z. B. 3.11].
 
-## Autorinnen und Autoren
+## Projektstruktur
+
+- `Daten/`: CSV-Dateien (Prognose, externe Daten, Feiertage, Schulferien)
+- `Skripte/`: Datenaufbereitung (`Daten.py`, `externe_daten.py`)
+- `README.md`: diese Datei
+
+## Autorin und Betreuung
 
 - Nicole Briggen
-- Projektpartner: Curdin Derungs
+- Betreuung: Curdin Derungs, Hochschule Luzern
+~~~~
